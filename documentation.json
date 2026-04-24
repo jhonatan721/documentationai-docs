@@ -102,8 +102,12 @@
             "expandable": false,
             "pages": [
               {
-                "title": "Setup Project",
+                "title": "Create a Unit",
                 "path": "help-center/guides/setup-project"
+              },
+              {
+                "title": "Edit Units",
+                "path": "edit-units"
               }
             ]
           }
