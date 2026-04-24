@@ -1,0 +1,126 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and fixes in PROtect to stay informed about new features and changes.
+---
+
+## Recent Updates
+
+PROtect releases follow semantic versioning. You receive notifications for new versions through the dashboard at `https://dashboard.example.com`. Check the tags below for breaking changes that require action.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time threat detection dashboard with live metrics and alerts.
+- Introduced webhook support for custom integrations at `https://your-webhook-url.com/webhook`.
+
+## Improvements
+
+- Enhanced data shielding performance by `>30%` during high-traffic periods.
+- Updated UI with brand color `#3B82F6` for better visibility.
+
+## Bug Fixes
+
+- Fixed intermittent failures in SHIELD data loading process.
+- Resolved configuration sync issues across environments.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Support for multi-factor authentication (MFA) in API requests.
+- New analytics export to CSV from the protection dashboard.
+
+## Bug Fixes
+
+- Corrected token expiration handling in long-running sessions.
+- Patched vulnerability in query parameter validation.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## Breaking Changes
+
+- Updated API endpoint from `/v1/protect` to `/v2/shield`—update your integrations.
+
+## New Features
+
+- Core SHIELD protection engine with data loading and real-time monitoring.
+- Initial dashboard setup at `https://dashboard.example.com`.
+
+## Initial Setup
+
+- Basic API protection rules and logging.
+
+</Update>
+
+## Migration Guide
+
+Follow these steps to upgrade PROtect smoothly.
+
+<Steps>
+  <Step title="Backup Configuration" icon="database">
+    Export your current settings:
+
+````bash
+curl -H "Authorization: Bearer YOUR_API_KEY" \
+  https://api.example.com/v2/config/export > backup.json
+````
+
+  </Step>
+  <Step title="Update Client" icon="download">
+    Install the latest version:
+
+````bash
+npm install protect@latest
+````
+
+  </Step>
+  <Step title="Run Migration" icon="settings">
+    Execute the migration script:
+
+````javascript
+const protect = require('protect');
+await protect.migrate({ version: '1.2.0' });
+````
+
+  </Step>
+  <Step title="Verify" icon="check-circle">
+    Test your endpoint:
+
+````bash
+curl https://api.example.com/v2/shield/status
+````
+
+  </Step>
+</Steps>
+
+<Callout kind="alert">
+  For v1.2.0, update all `{API_KEY}` references to the new format if using legacy auth.
+</Callout>
+
+## Upcoming Features
+
+<Expandable title="Preview: v1.3.0" default-open="true">
+  - AI-powered anomaly detection.
+  - Zero-trust network integration.
+  - Enhanced SHIELD loading with progress indicators beyond `10%`.
+</Expandable>
+
+## Resources
+
+<Columns cols={2}>
+  <Card title="GitHub Releases" icon="github" href="https://github.com/example/protect/releases" target="_blank">
+    View full release notes and download assets.
+  </Card>
+  <Card title="Support Forum" icon="message-circle" href="https://dashboard.example.com/support" horizontal>
+    Discuss updates and get help from the community.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Subscribe to notifications in your dashboard to stay ahead. Customize this changelog to match your PROtect deployment.
+</Callout>

@@ -1,0 +1,138 @@
+---
+title: Getting Started with PROtect
+description: Set up your PROtect account and create your first documentation space in just a few minutes to begin organizing your projects.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+<Callout kind="info">
+
+- A valid email address for account creation
+- Team member emails ready for invitations
+- Project files prepared (Markdown, PDFs, images)
+- Modern browser: Chrome, Firefox, or Safari
+
+</Callout>
+
+## Create Your PROtect Account
+
+Sign up quickly to access your dashboard. PROtect uses secure email verification.
+
+<Steps>
+  <Step title="Visit Signup Page" icon="external-link">
+    Navigate to `https://protect.com/signup` and enter your email and password.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for the verification link from PROtect and click to activate.
+  </Step>
+  <Step title="Complete Profile" icon="user">
+    Add your name and team details. Skip optional fields for now.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use a strong password. Enable two-factor authentication in your account settings later.
+</Callout>
+
+## Invite Team Members
+
+Collaborate by adding your team. Choose the method that fits your workflow.
+
+<Tabs>
+  <Tab title="Email Invites" icon="mail">
+    In the dashboard, go to **Team** > **Invite Members**. Enter emails separated by commas.
+
+    ```
+    team@example.com, dev@company.com, designer@company.com
+    ```
+
+    Set roles: Admin, Editor, or Viewer.
+  </Tab>
+  <Tab title="Shareable Link" icon="link">
+    Generate a magic link from **Team** > **Share Workspace**.
+
+    Share via Slack or email:
+
+    ```
+    Join our PROtect space: https://protect.com/invite/your-team-link-here
+    ```
+
+    Members claim seats without email verification.
+  </Tab>
+</Tabs>
+
+## Set Up Your First Documentation Space
+
+Organize projects into spaces for better management.
+
+<Steps>
+  <Step title="Create Space" icon="folder-plus">
+    Click **New Space** in the dashboard. Name it `My Project Docs` and add a description.
+  </Step>
+  <Step title="Add Folders" icon="folder">
+    Create subfolders: `API Reference`, `Guides`, `Changelog`.
+  </Step>
+  <Step title="Upload Initial Files" icon="upload">
+    Drag and drop your Markdown files or use the upload button. PROtect auto-parses MDX.
+  </Step>
+</Steps>
+
+For your first document, create a sample `README.mdx`:
+
+<CodeGroup tabs="MDX,Bash">
+  ```mdx
+  ---
+  title: Project Overview
+  description: Welcome to the project.
+  ---
+
+  ## Quickstart
+
+  Get started in minutes.
+  ```
+  ```bash
+  # Upload via CLI (optional)
+  protect-cli upload README.mdx --space "My Project Docs"
+  ```
+</CodeGroup>
+
+## Navigate the Dashboard
+
+Familiarize yourself with key areas. SHIELD loads your data securely—hang tight!
+
+<Columns cols={3}>
+  <Card title="Spaces" icon="folder" href="#">
+    Manage documentation spaces and search content.
+  </Card>
+  <Card title="Team" icon="users" href="#">
+    View members, roles, and activity logs.
+  </Card>
+  <Card title="Settings" icon="settings" href="#">
+    Configure integrations, themes, and backups.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="shield" href="/authentication" horizontal>
+    Secure your spaces with API keys and SSO.
+  </Card>
+  <Card title="Advanced Configuration" icon="settings" href="/configuration" horizontal>
+    Customize themes, webhooks, and permissions.
+  </Card>
+</Columns>
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+
+- **Slow loading?** Clear browser cache or check network.
+- **Upload fails?** Verify file size `<50MB` and format (MD, MDX, PDF).
+- **Invite not received?** Check spam folder.
+
+</Expandable>
+
+<Callout kind="success">
+  Congratulations! Your first PROtect space is ready. Customize content to match your projects.
+</Callout>

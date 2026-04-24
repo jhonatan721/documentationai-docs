@@ -1,0 +1,132 @@
+---
+title: Core Features of PROtect
+description: Explore the essential tools and capabilities in PROtect that enable effective documentation organization and collaboration.
+---
+
+## Overview
+
+PROtect provides a comprehensive suite of tools for managing your project documentation. You can create, edit, and organize pages effortlessly while collaborating with your team. Key features include intuitive page creation, built-in version control, real-time collaboration, powerful search, and flexible export options. These capabilities ensure your documentation stays current and accessible.
+
+<Columns cols={3}>
+  <Card title="Page Creation" icon="edit-3" href="#">
+    Build new documentation pages in seconds with rich text editing.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#">
+    Track changes and revert to previous versions easily.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#">
+    Invite team members and edit documents together in real time.
+  </Card>
+  <Card title="Search & Organization" icon="search" href="#">
+    Find content quickly with advanced search and tagging.
+  </Card>
+  <Card title="Export Options" icon="download" href="#">
+    Export your docs to PDF, HTML, or Markdown formats.
+  </Card>
+  <Card title="SHIELD Loading" icon="shield" href="#">
+    Secure data loading with progress indicators for large projects.
+  </Card>
+</Columns>
+
+## Creating and Editing Documentation Pages
+
+Start building your documentation by creating new pages. PROtect supports Markdown and rich text editing, making it simple to add headings, lists, code blocks, and embeds.
+
+<Steps>
+  <Step title="Create a New Page" icon="plus">
+    Navigate to the dashboard and click the `{New Page}` button. Enter a title like `API Reference`.
+  </Step>
+  <Step title="Edit Content" icon="edit-3">
+    Use the editor toolbar to format text. Add code blocks with triple backticks:
+
+````markdown
+```javascript
+console.log('Hello, PROtect!');
+```
+````
+  </Step>
+  <Step title="Preview and Publish" icon="eye">
+    Switch to preview mode to check rendering, then click `{Publish}` to make it live.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Save drafts automatically as you edit. Use keyboard shortcuts like <kbd>Ctrl</kbd>+<kbd>S</kbd> for manual saves.
+</Callout>
+
+## Version Control for Documents
+
+PROtect includes Git-like version control. Every edit creates a new version, allowing you to compare changes and restore previous states.
+
+View history via the page menu. Revert with one click or create branches for experiments.
+
+<CodeGroup tabs="CLI,UI">
+````bash
+# CLI: Commit changes
+protect commit -m "Update API docs" -p api-reference.mdx
+````
+
+````javascript
+// API: Fetch versions
+const versions = await protect.versions.get('api-reference');
+console.log(versions[0].diff);
+````
+</CodeGroup>
+
+## Collaboration Tools for Teams
+
+Invite teammates to collaborate seamlessly. PROtect supports real-time editing, comments, and permissions.
+
+<Tabs>
+  <Tab title="Real-time Editing" icon="edit-3">
+    Multiple users edit simultaneously with live cursors and conflict resolution.
+  </Tab>
+  <Tab title="Comments & @Mentions" icon="message-circle">
+    Add inline comments and @mention users: `@team-member review this section`.
+  </Tab>
+  <Tab title="Permissions" icon="shield">
+    Set roles like `{Viewer}`, `{Editor}`, or `{Admin}` per page or workspace.
+  </Tab>
+</Tabs>
+
+## Search and Organization Features
+
+Quickly locate content with full-text search across your workspace. Organize using tags, folders, and custom hierarchies.
+
+| Feature | Description | Example |
+|---------|-------------|---------|
+| Global Search | Searches titles, content, and tags | `API endpoints` |
+| Tag System | Add tags like `{feature}`, `{bugfix}` | Filter by tag |
+| Folders | Nest pages in folders | `/docs/api/` |
+| Starred Pages | Pin frequently used pages | Quick access sidebar |
+
+<Expandable title="Advanced Search Filters" default-open="false">
+  Combine filters: `status:published tag:api after:2024-01-01`.
+</Expandable>
+
+## Exporting Documentation
+
+Export your documentation for sharing or archiving. Choose formats like PDF for print or Markdown for GitHub.
+
+<CodeGroup tabs="PDF,Markdown,HTML">
+````bash
+# Export to PDF
+protect export --format=pdf --pages=all output.pdf
+````
+
+````bash
+# Export to Markdown
+protect export --format=md --page=api-reference docs/
+````
+
+````bash
+# HTML site export
+protect export --format=html --theme=dark dist/
+````
+</CodeGroup>
+
+<Callout kind="success">
+  Exports preserve formatting, images, and interactive elements where supported.
+</Callout>
+
+Ready to dive deeper? Check the [quickstart](/quickstart) for hands-on setup.

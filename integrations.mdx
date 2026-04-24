@@ -1,0 +1,200 @@
+---
+title: Integrations and Extensions
+description: Connect PROtect with third-party services to enhance your documentation workflow and automate data management.
+---
+
+## Overview
+
+PROtect supports seamless integrations with popular services to streamline your documentation processes. You can automate content updates, sync data from repositories, and trigger notifications via webhooks. This guide covers essential integrations including GitHub, cloud storage, webhooks, API access, and project management tools.
+
+<Callout kind="info">
+  Enable integrations in your PROtect dashboard at `https://dashboard.example.com/settings/integrations`.
+</Callout>
+
+## Popular Integrations
+
+Discover key integrations that extend PROtect's capabilities.
+
+<Columns cols={3}>
+  <Card title="GitHub" icon="github" href="#github-integration">
+    Sync repositories and automate documentation updates from code changes.
+  </Card>
+  <Card title="Cloud Storage" icon="cloud" href="#cloud-storage">
+    Connect to S3, Google Cloud, or Azure for file-based documentation.
+  </Card>
+  <Card title="Webhooks" icon="zap" href="#webhooks">
+    Receive real-time notifications for events like page updates.
+  </Card>
+  <Card title="API Access" icon="code" href="#api-access">
+    Build custom integrations using PROtect's REST API.
+  </Card>
+  <Card title="Project Tools" icon="settings" href="#project-tools">
+    Sync with Jira, Trello, or Asana for task-linked docs.
+  </Card>
+</Columns>
+
+## GitHub Integration
+
+Connect your GitHub repositories to automatically generate or update documentation from README files and code comments.
+
+<Steps>
+  <Step title="Authorize GitHub" icon="github">
+    Navigate to Integrations > GitHub in your dashboard.
+    
+    Click "Connect GitHub" and authorize PROtect to access selected repositories.
+  </Step>
+  <Step title="Select Repositories" icon="package">
+    Choose repositories to sync.
+    
+````javascript
+// Example sync configuration
+{
+  "repo": "your-org/your-repo",
+  "branch": "main",
+  "paths": ["/docs", "/README.md"]
+}
+````
+  </Step>
+  <Step title="Enable Auto-Sync" icon="zap">
+    Toggle auto-sync for pull requests and pushes.
+    
+    Test the connection with a manual sync button.
+  </Step>
+</Steps>
+
+## Cloud Storage Connections
+
+Use Tabs to switch between providers for setup instructions.
+
+<Tabs>
+  <Tab title="AWS S3" icon="cloud">
+    <Steps>
+      <Step title="Create IAM User">
+        Generate access keys with S3 read permissions.
+      </Step>
+      <Step title="Configure in PROtect">
+````bash
+# Add to PROtect settings
+AWS_ACCESS_KEY_ID=your-access-key
+AWS_SECRET_ACCESS_KEY=your-secret-key
+S3_BUCKET=your-bucket
+````
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Google Cloud Storage" icon="cloud">
+    Create a service account key and upload the JSON file to PROtect.
+    
+    Set bucket name and project ID in the integration form.
+  </Tab>
+</Tabs>
+
+## Webhooks for Notifications
+
+Set up webhooks to receive PROtect events like document updates or user actions.
+
+<CodeGroup tabs="cURL,JavaScript">
+```bash
+curl -X POST https://api.example.com/v1/webhooks \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -d '{
+    "url": "https://your-webhook-url.com/protect",
+    "events": ["doc.updated", "user.login"]
+  }'
+```
+
+````javascript
+const response = await fetch('https://api.example.com/v1/webhooks', {
+  method: 'POST',
+  headers: {
+    'Authorization': 'Bearer YOUR_API_KEY',
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify({
+    url: 'https://your-webhook-url.com/protect',
+    events: ['doc.updated', 'user.login']
+  })
+});
+````
+</CodeGroup>
+
+Example incoming payload:
+
+````json
+{
+  "event": "doc.updated",
+  "data": {
+    "doc_id": "123",
+    "title": "Updated Guide"
+  },
+  "timestamp": "2024-01-15T10:30:00Z"
+}
+````
+
+## Custom API Integrations
+
+Access PROtect's API for advanced customizations.
+
+<ParamField path="webhook_id" param-type="string" required="true">
+  Unique webhook identifier.
+</ParamField>
+
+<ParamField header="Authorization" param-type="string" required="true">
+  Bearer token: `Bearer YOUR_API_KEY`.
+</ParamField>
+
+<Request tabs="cURL,JavaScript">
+```bash
+curl https://api.example.com/v1/integrations \
+  -H "Authorization: Bearer YOUR_API_KEY"
+```
+
+````javascript
+const integrations = await fetch('https://api.example.com/v1/integrations', {
+  headers: { 'Authorization': 'Bearer YOUR_API_KEY' }
+}).then(res => res.json());
+````
+</Request>
+
+<Response tabs="200">
+```json
+{
+  "integrations": [
+    {
+      "id": "gh_123",
+      "type": "github",
+      "status": "active"
+    }
+  ]
+}
+```
+</Response>
+
+## Project Management Sync
+
+<Expandable title="Sync with Jira or Asana" default-open="true">
+  Link issues and tasks to documentation pages.
+  
+  1. Add your tool's API token in PROtect settings.
+  2. Map projects: e.g., Jira project key `PROJ-123` to doc section.
+  
+  <Callout kind="tip">
+    Use labels like `docs-needed` in tasks to auto-generate stubs.
+  </Callout>
+</Expandable>
+
+```mermaid
+sequenceDiagram
+  participant U as User
+  participant P as PROtect
+  participant G as GitHub
+  participant W as Webhook
+  U->>P: Update Doc
+  P->>G: Sync Changes
+  P->>W: Send Notification
+  W->>U: Alert
+```
+
+<Callout kind="tip">
+  Monitor integration logs in your dashboard for troubleshooting.
+</Callout>
