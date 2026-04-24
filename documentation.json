@@ -102,11 +102,11 @@
             "expandable": false,
             "pages": [
               {
-                "title": "Create an Asset",
+                "title": "Create Assets",
                 "path": "create-an-asset"
               },
               {
-                "title": "Create a Unit",
+                "title": "Create Units",
                 "path": "help-center/guides/setup-project"
               },
               {
@@ -114,7 +114,7 @@
                 "path": "edit-units"
               },
               {
-                "title": "Delete a Unit",
+                "title": "Delete Units",
                 "path": "delete-a-unit"
               }
             ]
