@@ -1,27 +1,37 @@
 ---
 title: Dashboard Not Loading
-description: Resolve issues with loading the PROtect dashboard.
+description: Resolve issues when the SHIELD dashboard does not load correctly.
 ---
-
 ## Symptoms
-
 - Dashboard stuck at "SHIELD is loading your data"
 - Infinite spinner or blank screen
-
+- Widgets/charts not rendering after selecting project scope
 ## Solution
-
 <Steps>
+  <Step title="Validate project/site scope">
+    ````
+    - Confirm company, area, and phase filters are selected correctly
+    - Re-select the project/site context
+    - Refresh the page after updating filters
+    ````
+  </Step>
   <Step title="Clear browser cache">
     ````
-    - Go to browser settings
-    - Clear cache & cookies
-    - Reload protect.com
+    - Open browser settings
+    - Clear cached files and cookies
+    - Reload your SHIELD URL
     ````
   </Step>
   <Step title="Try a different browser">
-    Use Chrome or Firefox to test.
+    Test in Chrome, Edge, or Firefox to rule out browser-specific issues.
   </Step>
   <Step title="Disable browser extensions">
-    Extensions may block content. Try disabling ad blockers.
+    Ad blockers or script/privacy extensions may block SHIELD assets.
+  </Step>
+  <Step title="Check network/API availability">
+    Confirm VPN connectivity (if required) and verify SHIELD API endpoints are reachable.
   </Step>
 </Steps>
+<Callout kind="tip">
+  If the issue persists, capture a screenshot plus browser console/network errors and share them with SHIELD support.
+</Callout>

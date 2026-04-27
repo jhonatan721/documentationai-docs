@@ -1,26 +1,42 @@
 ---
 title: Delete Units
 description: >-
-  Learn how to permanently delete a unit from the system. Note that this action
-  is irreversible and all associated data will be lost.
+  Learn how to permanently delete a unit in SHIELD Mechanical Integrity. This
+  action is irreversible and may remove associated integrity records.
 ---
----
+## Delete a Unit
 
-**Step 1.** Click "Settings".
+**Step 1.** Click **Admin**.
 
 <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/9a8be9ff-7a61-487e-acf5-cee8a756d64b/screenshot_62e4f1fba3fb41e9bb5c29966158cd46_text_export.jpeg" width="560" height="400" alt="Click Settings" />
 
-**Step 2.** Click "Units".
+**Step 2.** Click **Units**.
 
 <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/178f1574-b7b5-49c5-859e-d26a8d942352/user_cropped_screenshot_dc55584f84c24bdc8175722a337711b6_text_export.jpeg" width="560" height="400" alt="Click Units" />
 
-**Step 3.** Click on the Trash Can for the Unit you wish to delete.
+**Step 3.** Click the **Trash Can** icon for the unit you want to delete.
 
-<Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/1a1c83cb-ec80-43fc-b82c-44db6b2561f0/screenshot_3233e1b023e043d4b8f05acfa24a92c4_text_export.jpeg" width="560" height="400" alt="Click the Trash Can icon" />
+<Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/1a1c83cb-ec80-43fc-b82c-44db6b2561f0/screenshot_3233e1b023e043d4b8f05acfa24a92c4_text_export.jpeg" width="560" height="400" alt="Click delete icon on unit row" />
 
-**Step 4.** Confirm deletion.
+**Step 4.** Confirm deletion in the prompt.
 
-> ⚠️ **CAUTION** — all unit data will be deleted and cannot be recovered.
+<Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/aa55043b-9774-415e-b9ef-782b3f1f887d/user_cropped_screenshot_83483de0ad3b4a9289b94d84fbf208be_text_export.jpeg" width="560" height="400" alt="Confirm unit deletion" />
 
-<Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-28/aa55043b-9774-415e-b9ef-782b3f1f887d/user_cropped_screenshot_83483de0ad3b4a9289b94d84fbf208be_text_export.jpeg" width="560" height="400" alt="Confirm deletion" />
+<Callout kind="warning" collapsed="false">
+  Deleting a unit is permanent. Related Mechanical Integrity data (assets, history, links, and reporting context under that unit) may be removed or become unavailable based on your SHIELD data rules.
+</Callout>
+
+## Recommended Safety Checks Before Deleting
+
+- Verify the unit is not actively used in inspections, schedules, or dashboards.
+
+- Export or archive any required historical records first.
+
+- Confirm with your MI/data governance owner.
+
+- If the unit is only temporarily out of service, consider setting it to **Inactive** instead of deleting.
+
+<Callout kind="tip" collapsed="false">
+  In most Mechanical Integrity programs, **Inactivate** is safer than **Delete** for preserving traceability and audit history.
+</Callout>
 

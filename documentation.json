@@ -40,17 +40,6 @@
                 "icon": "file-text"
               }
             ]
-          },
-          {
-            "group": "Advanced",
-            "icon": "package",
-            "pages": [
-              {
-                "title": "Integrations",
-                "path": "integrations",
-                "icon": "plug"
-              }
-            ]
           }
         ]
       },
@@ -97,27 +86,50 @@
             ]
           },
           {
-            "group": "Guides",
+            "group": "SHIELD Guides",
             "icon": "book-open",
             "expandable": false,
             "pages": [
               {
-                "title": "Create Assets",
-                "path": "create-an-asset"
-              },
-              {
-                "title": "Create Units",
-                "path": "help-center/guides/setup-project"
-              },
-              {
-                "title": "Edit Units",
-                "path": "edit-units"
-              },
-              {
-                "title": "Delete Units",
-                "path": "delete-a-unit"
+                "group": "Mechanical Integrity",
+                "pages": [
+                  {
+                    "group": "IDMS",
+                    "pages": [
+                      {
+                        "title": "Create Units",
+                        "path": "help-center/guides/setup-project"
+                      },
+                      {
+                        "title": "Edit Units",
+                        "path": "edit-units"
+                      },
+                      {
+                        "title": "Delete Units",
+                        "path": "delete-a-unit"
+                      },
+                      {
+                        "title": "Create Assets",
+                        "path": "create-an-asset"
+                      }
+                    ]
+                  },
+                  {
+                    "group": "CHEMTRACK",
+                    "pages": []
+                  },
+                  {
+                    "group": "RBI",
+                    "pages": []
+                  }
+                ]
               }
             ]
+          },
+          {
+            "group": "SHIELD Inspections (iOS)",
+            "pages": [],
+            "icon": "book-open-icon"
           }
         ]
       },

@@ -1,132 +1,180 @@
 ---
-title: Core Features of PROtect
-description: Explore the essential tools and capabilities in PROtect that enable effective documentation organization and collaboration.
+title: Core Features of SHIELD
+description: >-
+  Explore the core capabilities in SHIELD Mechanical Integrity for managing
+  assets, inspections, IOWs, and integrity performance.
 ---
-
 ## Overview
 
-PROtect provides a comprehensive suite of tools for managing your project documentation. You can create, edit, and organize pages effortlessly while collaborating with your team. Key features include intuitive page creation, built-in version control, real-time collaboration, powerful search, and flexible export options. These capabilities ensure your documentation stays current and accessible.
+SHIELD Mechanical Integrity provides an end-to-end toolkit to manage integrity programs across assets and process systems. Teams can configure equipment context, define IOW limits, generate inspection work, execute field activities, and monitor performance through dashboards. The module is built to keep inspection data **accurate, traceable, and actionable**.
 
-<Columns cols={3}>
-  <Card title="Page Creation" icon="edit-3" href="#">
-    Build new documentation pages in seconds with rich text editing.
+<Columns cols="3">
+  <Card title="Asset Context" href="#" icon="factory" horizontal="false">
+    Organize assets, equipment metadata, and hierarchy used by all MI workflows.
   </Card>
-  <Card title="Version Control" icon="git-branch" href="#">
-    Track changes and revert to previous versions easily.
+
+  <Card title="Process Mapping" href="#" icon="git-branch" horizontal="false">
+    Connect assets to process circuits and streams for accurate integrity scope.
   </Card>
-  <Card title="Team Collaboration" icon="users" href="#">
-    Invite team members and edit documents together in real time.
+
+  <Card title="IOW Management" href="#" icon="sliders" horizontal="false">
+    Define and monitor Integrity Operating Windows with unit-aware thresholds.
   </Card>
-  <Card title="Search & Organization" icon="search" href="#">
-    Find content quickly with advanced search and tagging.
+
+  <Card title="Inspection Scheduling" href="#" icon="calendar-clock" horizontal="false">
+    Build recurring schedules and generate inspection tasks in Task Master.
   </Card>
-  <Card title="Export Options" icon="download" href="#">
-    Export your docs to PDF, HTML, or Markdown formats.
+
+  <Card title="Execution & Evidence" href="#" icon="clipboard-check" horizontal="false">
+    Capture inspection outcomes, findings, and supporting attachments.
   </Card>
-  <Card title="SHIELD Loading" icon="shield" href="#">
-    Secure data loading with progress indicators for large projects.
+
+  <Card title="Integrity Dashboards" href="#" icon="bar-chart-3" horizontal="false">
+    Track completion, backlog, and performance trends in real time.
   </Card>
 </Columns>
 
-## Creating and Editing Documentation Pages
+---
 
-Start building your documentation by creating new pages. PROtect supports Markdown and rich text editing, making it simple to add headings, lists, code blocks, and embeds.
+## Configuring Mechanical Integrity Data
+
+Start by building the baseline used by all MI execution and reporting flows.
+
+<Callout kind="warning" collapsed="false">
+  Configure your **scope first** — company, area, phase, and site — before creating any records. Misaligned scope is the most common cause of missing data in lists, tasks, and dashboards.
+</Callout>
 
 <Steps>
-  <Step title="Create a New Page" icon="plus">
-    Navigate to the dashboard and click the `{New Page}` button. Enter a title like `API Reference`.
+  <Step title="Set Up Assets" title-type="p">
+    Create or validate assets and required equipment metadata for your selected site and project scope. Include asset ID, equipment type, service class, and location hierarchy.
   </Step>
-  <Step title="Edit Content" icon="edit-3">
-    Use the editor toolbar to format text. Add code blocks with triple backticks:
 
-````markdown
-```javascript
-console.log('Hello, PROtect!');
-```
-````
+  <Step title="Map Circuits and Streams" title-type="p">
+    Associate process circuits and streams to assets so inspection logic aligns with process reality. Correct circuit mapping enables corrosion loop views and risk-context alignment.
   </Step>
-  <Step title="Preview and Publish" icon="eye">
-    Switch to preview mode to check rendering, then click `{Publish}` to make it live.
+
+  <Step title="Define IOW Limits" title-type="p">
+    Add operating limits, units of measure, and expected ranges for condition monitoring. Properly configured IOWs drive breach detection, alert behavior, and corrective action workflows.
   </Step>
 </Steps>
 
-<Callout kind="tip">
-  Save drafts automatically as you edit. Use keyboard shortcuts like <kbd>Ctrl</kbd>+<kbd>S</kbd> for manual saves.
+---
+
+## Task Master and Inspection Scheduling
+
+Use Task Master to convert MI requirements into executable work. Create schedules with defined frequencies, then generate inspection activities from those schedules. Generated tasks form your operational queue for execution and compliance tracking.
+
+<Steps>
+  <Step title="Create a Schedule" title-type="p">
+    Define the inspection type, interval (fixed or RBI-driven), and assign it to the relevant asset or circuit scope.
+  </Step>
+
+  <Step title="Assign Scope and Frequency" title-type="p">
+    Set the responsible party, compliance window, and recurrence logic. Ensure the schedule is marked active before generating tasks.
+  </Step>
+
+  <Step title="Generate Inspection Activities" title-type="p">
+    Trigger task generation from the schedule. Verify tasks appear in the correct queue and are scoped to the right assets.
+  </Step>
+
+  <Step title="Execute Inspections" title-type="p">
+    Complete tasks from tablet or web workflows. Attach findings, thickness readings, and field evidence to each record.
+  </Step>
+
+  <Step title="Review Completion Metrics" title-type="p">
+    Monitor execution status in the Dashboard. Review completion rates, exceptions, and overdue activity counts to track program health.
+  </Step>
+</Steps>
+
+**Operational checklist — recommended cadence:**
+
+| Frequency   | Action                                                              |
+| ----------- | ------------------------------------------------------------------- |
+| **Daily**   | Validate overdue inspections and unassigned tasks                   |
+| **Weekly**  | Review completion rates, exceptions, and IOW breach status          |
+| **Monthly** | Assess backlog trends, high-risk open items, and schedule adherence |
+
+---
+
+## Team Collaboration and Operational Governance
+
+SHIELD supports multi-role workflows across inspectors, engineers, and reliability teams. Each role operates within scoped context with clear accountability for MI tasks.
+
+| Role                 | Responsibilities                                                       |
+| -------------------- | ---------------------------------------------------------------------- |
+| **Inspector**        | Complete scheduled activities, capture readings, attach field evidence |
+| **Engineer**         | Review deviations, assess severity, route corrective actions           |
+| **Reliability Lead** | Monitor trends, validate IOW performance, approve schedule changes     |
+| **Administrator**    | Manage user roles, scope configuration, and system settings            |
+
+---
+
+## Search and Organization in MI Workflows
+
+Find and manage MI data quickly using scoped filters and structured views. Start broad at site or project level, then narrow by company, area, or phase before drilling into asset or task-level records.
+
+| Feature                      | Description                                 | Example            |
+| ---------------------------- | ------------------------------------------- | ------------------ |
+| **Scope Filters**            | Filter by company, area, phase, or site     | Company A + Area 2 |
+| **Asset Views**              | Navigate by asset and equipment context     | Tank-101           |
+| **Circuit / Stream Context** | Group by process system                     | Circuit C-12       |
+| **Inspection Status**        | Track pending, overdue, and completed tasks | Overdue this week  |
+
+---
+
+## Dashboards and Performance Tracking
+
+SHIELD dashboards provide real-time visibility into execution status and MI health signals. Dashboards become most valuable when schedules, scopes, and IOW definitions are consistently maintained.
+
+<Columns cols="2">
+  <Card title="Execution View" href="#" icon="clipboard-check" horizontal="false">
+    **Daily operations monitoring:**
+
+    - Total inspections due vs. completed
+
+    - Overdue activities by area
+
+    - Asset-level backlog
+
+    - IOW deviations and recurring exceptions
+  </Card>
+
+  <Card title="Trend View" href="#" icon="trending-up" horizontal="false">
+    **Program health over time:**
+
+    - Weekly completion rate by area
+
+    - High-risk equipment with open tasks
+
+    - Late completion trends over 30 / 60 / 90 days
+
+
+  </Card>
+</Columns>
+
+<Callout kind="tip" collapsed="false">
+  Dashboard metrics are only as reliable as the underlying data. Consistently maintain your schedule configurations, asset scope, and IOW thresholds to ensure accurate performance signals.
 </Callout>
 
-## Version Control for Documents
+---
 
-PROtect includes Git-like version control. Every edit creates a new version, allowing you to compare changes and restore previous states.
+## Ready to Continue?
 
-View history via the page menu. Revert with one click or create branches for experiments.
+<Columns cols="2">
+  <Card title="Run Your First MI Cycle" href="/getting-started" icon="zap" horizontal="false">
+    Follow the Getting Started guide to set up scope, generate your first schedule, and complete a test inspection end-to-end.
+  </Card>
 
-<CodeGroup tabs="CLI,UI">
-````bash
-# CLI: Commit changes
-protect commit -m "Update API docs" -p api-reference.mdx
-````
+  <Card title="IDMS Module Reference" href="/idms" icon="layers" horizontal="false">
+    Deep-dive documentation for all four IDMS dashboards — Equipment, Inspections, Recommendations, and QAQC.
+  </Card>
 
-````javascript
-// API: Fetch versions
-const versions = await protect.versions.get('api-reference');
-console.log(versions[0].diff);
-````
-</CodeGroup>
+  <Card title="IOW Configuration Guide" href="/idms/iow" icon="sliders" horizontal="false">
+    Configure limits, units, alert behavior, and breach response workflows for your process circuits.
+  </Card>
 
-## Collaboration Tools for Teams
+  <Card title="Task Master Guide" href="/idms/taskmaster" icon="calendar-clock" horizontal="false">
+    Standardize inspection cadence, ownership, and SLAs across your full asset inventory.
+  </Card>
+</Columns>
 
-Invite teammates to collaborate seamlessly. PROtect supports real-time editing, comments, and permissions.
-
-<Tabs>
-  <Tab title="Real-time Editing" icon="edit-3">
-    Multiple users edit simultaneously with live cursors and conflict resolution.
-  </Tab>
-  <Tab title="Comments & @Mentions" icon="message-circle">
-    Add inline comments and @mention users: `@team-member review this section`.
-  </Tab>
-  <Tab title="Permissions" icon="shield">
-    Set roles like `{Viewer}`, `{Editor}`, or `{Admin}` per page or workspace.
-  </Tab>
-</Tabs>
-
-## Search and Organization Features
-
-Quickly locate content with full-text search across your workspace. Organize using tags, folders, and custom hierarchies.
-
-| Feature | Description | Example |
-|---------|-------------|---------|
-| Global Search | Searches titles, content, and tags | `API endpoints` |
-| Tag System | Add tags like `{feature}`, `{bugfix}` | Filter by tag |
-| Folders | Nest pages in folders | `/docs/api/` |
-| Starred Pages | Pin frequently used pages | Quick access sidebar |
-
-<Expandable title="Advanced Search Filters" default-open="false">
-  Combine filters: `status:published tag:api after:2024-01-01`.
-</Expandable>
-
-## Exporting Documentation
-
-Export your documentation for sharing or archiving. Choose formats like PDF for print or Markdown for GitHub.
-
-<CodeGroup tabs="PDF,Markdown,HTML">
-````bash
-# Export to PDF
-protect export --format=pdf --pages=all output.pdf
-````
-
-````bash
-# Export to Markdown
-protect export --format=md --page=api-reference docs/
-````
-
-````bash
-# HTML site export
-protect export --format=html --theme=dark dist/
-````
-</CodeGroup>
-
-<Callout kind="success">
-  Exports preserve formatting, images, and interactive elements where supported.
-</Callout>
-
-Ready to dive deeper? Check the [quickstart](/quickstart) for hands-on setup.

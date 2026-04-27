@@ -1,126 +1,353 @@
 ---
 title: Changelog
-description: Track the latest updates, improvements, and fixes in PROtect to stay informed about new features and changes.
+description: Track the latest SHIELD updates, improvements, and fixes across the Web App and Inspection App iOS.
 ---
-
 ## Recent Updates
-
-PROtect releases follow semantic versioning. You receive notifications for new versions through the dashboard at `https://dashboard.example.com`. Check the tags below for breaking changes that require action.
-
-<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
-
-## New Features
-
-- Added real-time threat detection dashboard with live metrics and alerts.
-- Introduced webhook support for custom integrations at `https://your-webhook-url.com/webhook`.
-
+SHIELD release notes are published by version and platform.  
+Use tags to quickly identify **features**, **fixes**, **performance**, **security**, and **breaking** updates.
+<Update label="2026-01-26" description="SHIELD Web App v128" tags={["improvement", "ui"]}>
 ## Improvements
-
-- Enhanced data shielding performance by `>30%` during high-traffic periods.
-- Updated UI with brand color `#3B82F6` for better visibility.
-
+- Refactored Add/Edit forms for:
+  - Process Circuit Asset
+  - Process Circuit IOW
+  - Process Stream IOW
+  - Qualitative Assessment
+  - Process Circuit
+  - Process Stream
+- Improved form consistency and usability across Mechanical Integrity workflows.
+</Update>
+<Update label="2026-01-26" description="SHIELD Web App v127" tags={["improvement", "bugfix", "ui"]}>
+## Improvements
+- Refactored Recommendation Add/Edit form to Kendo components.
+- Fixed navigation menu highlighting to correctly reflect active URL section.
 ## Bug Fixes
-
-- Fixed intermittent failures in SHIELD data loading process.
-- Resolved configuration sync issues across environments.
-
+- Fixed empty asset list results for **Piping** and **Pipeline** with **MI Relevant** filter enabled.
+- Fixed equipment dashboard pop-up data mismatch with chart values.
+- Fixed activity attachment import issue where some rows failed to recognize **Activity Date**.
 </Update>
-
-<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
-
+<Update label="2026-01-26" description="SHIELD Inspection App iOS v3.13" tags={["improvement"]}>
+## Improvements
+- Added Hess logo rendering when generating reports from Hess domain.
+</Update>
+<Update label="2026-01-14" description="SHIELD Web App v126" tags={["feature", "improvement", "ui"]}>
 ## New Features
-
-- Support for multi-factor authentication (MFA) in API requests.
-- New analytics export to CSV from the protection dashboard.
-
+- Enabled Project Manager support for **Advanced Tank** inspection projects.
+## Improvements
+- Refactored Add/Edit Activity form using Kendo components for cleaner UI.
+</Update>
+<Update label="2026-01-14" description="SHIELD Web App v125" tags={["improvement", "bugfix", "ui"]}>
+## Improvements
+- Refactored Add/Edit Schedule form to Kendo components.
 ## Bug Fixes
-
-- Corrected token expiration handling in long-running sessions.
-- Patched vulnerability in query parameter validation.
-
+- Fixed inspection dashboard pop-up forms to properly respect active/inactive schedule filters.
+- Fixed Project Manager Status Details grid issue where some completed dates showed incorrect year.
 </Update>
-
-<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
-
-## Breaking Changes
-
-- Updated API endpoint from `/v1/protect` to `/v2/shield`—update your integrations.
-
+<Update label="2025-12-30" description="SHIELD Web App v124" tags={["feature", "improvement", "bugfix"]}>
 ## New Features
-
-- Core SHIELD protection engine with data loading and real-time monitoring.
-- Initial dashboard setup at `https://dashboard.example.com`.
-
-## Initial Setup
-
-- Basic API protection rules and logging.
-
+- Added Settings filter icon with options:
+  - Show PSM Assets
+  - Show Non-PSM Assets
+  - Show Active Assets
+  - Show Inactive Assets
+  - Show MI Relevant Assets
+  - Show MI Not Relevant Assets
+## Bug Fixes
+- Fixed attachment import validation when importing both **Asset Attachments** and **Activity Attachments** from the same Excel file.
 </Update>
-
-## Migration Guide
-
-Follow these steps to upgrade PROtect smoothly.
-
+<Update label="2025-12-30" description="SHIELD Web App v123" tags={["security"]}>
+## Security
+- Implemented PM access security layout using:
+  - email domain validation, or
+  - approved authorized-user list.
+</Update>
+<Update label="2025-12-10" description="SHIELD Web App v122" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added **MI Relevant** switch to asset forms.
+- Added **Comment** field to CML history.
+- Added **View** field to CML table (visible when CML Type = RT).
+- Added CML creation as an inspection schedule trigger.
+## Improvements
+- Improved long method-name display in Task Master Add/Edit.
+## Bug Fixes
+- Corrected Turnaround dashboard Equipment by Status chart.
+</Update>
+<Update label="2025-12-10" description="SHIELD Web App v121" tags={["feature", "improvement", "bugfix", "security"]}>
+## New Features
+- Enabled **mass deletion of CMLs**.
+- Added **Export All IDMS Unit Data** option.
+- Added **Select All Tags** on Reports page.
+- Added dashboard chart overflow slide bars.
+- Added collapsible asset list option on Asset page.
+## Improvements
+- Added loading indicator for Task Master infinite scrolling.
+- Updated Recommendation Scorecard chart to horizontal bar.
+## Security
+- Removed `Files.Read.All` permission.
+## Bug Fixes
+- Fixed Company Configuration App Version display issue.
+</Update>
+<Update label="2025-12-10" description="SHIELD Web App v120" tags={["improvement", "feature"]}>
+## New Features
+- Added CML Type field to CML table.
+## Improvements
+- Refined PIR Assessment page formatting.
+- Updated Contact Us page with latest PROtect contact details.
+- Applied backend/frontend stability and performance refinements.
+</Update>
+<Update label="2025-11-13" description="SHIELD Web App v119" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added Chemtrack dashboard pop-up list drilldown with redirect to Sample Dashboard and pre-selected contaminant.
+## Improvements
+- Improved TAR dashboard overflow handling.
+## Bug Fixes
+- Corrected TAR Project List Project Status value.
+</Update>
+<Update label="2025-11-13" description="SHIELD Web App v118" tags={["improvement", "bugfix"]}>
+## Improvements
+- Enhanced asset selector behavior on Task Master Activity/Schedule forms.
+## Bug Fixes
+- Fixed copy-asset-in-same-unit tag list refresh issue.
+- Fixed diameter unit display bug when using millimeters.
+- Fixed TAR project builder issue when adding tasks to builders with pre-added equipment.
+</Update>
+<Update label="2025-11-13" description="SHIELD Inspection App iOS v3.10" tags={["feature", "bugfix"]}>
+## New Features
+- Added POET UTT report cover page and enhancements.
+- Added fields for:
+  - Instruments: Manufacturer
+  - Transducers: Manufacturer, Size, Frequency
+  - Calibration Blocks: Temperature
+## Bug Fixes
+- Fixed iOS 18 keyboard Done button issue in image description entry.
+</Update>
+<Update label="2025-11-13" description="SHIELD Inspection App iOS v3.9" tags={["improvement"]}>
+## Improvements
+- Enabled environment configuration support for `bpx-prod`.
+</Update>
+<Update label="2025-11-06" description="SHIELD Web App v116" tags={["bugfix", "improvement"]}>
+## Improvements
+- Updated user group retrieval to Graph API for users in many groups.
+## Bug Fixes
+- Fixed attachment error on unsaved activities.
+- Improved inspections dashboard categories chart space usage.
+- Corrected progress forecast to use **Expected Delivery Date** instead of End Date.
+</Update>
+<Update label="2025-11-06" description="SHIELD Web App v115" tags={["improvement"]}>
+## Improvements
+- Added turnaround module fixes and performance improvements.
+</Update>
+<Update label="2025-11-06" description="SHIELD Web App v114" tags={["feature", "bugfix"]}>
+## New Features
+- Added **Turnaround Tracker** module.
+## Bug Fixes
+- Fixed incorrect license warning in import tool.
+</Update>
+<Update label="2025-11-06" description="SHIELD Inspection App iOS v3.8" tags={["feature", "bugfix", "improvement"]}>
+## New Features
+- Added multi-file select/delete management.
+- Enabled environment support for `bpx-dev`.
+## Bug Fixes
+- Fixed floating roof annual inspection image classification and PDF rendering issues.
+## Improvements
+- Recompiled app for iOS 26.
+</Update>
+<Update label="2025-10-27" description="SHIELD Web App v113" tags={["improvement", "bugfix"]}>
+## Improvements
+- Added thickness unit label to CML last-thickness values.
+- Corrosion rate now supports up to 4 decimals when using millimeters.
+## Bug Fixes
+- Fixed future inspection date issue when CML below retirement.
+</Update>
+<Update label="2025-10-27" description="SHIELD Web App v112" tags={["feature"]}>
+## New Features
+- Added **ChemTrack** module for real-time chemical sample monitoring and compliance support.
+</Update>
+<Update label="2025-10-01" description="SHIELD Web App v111" tags={["bugfix"]}>
+## Bug Fixes
+- Fixed Pressure Vessel import template issue for Diameter and Length numeric entry.
+</Update>
+<Update label="2025-10-01" description="SHIELD Web App v109–110" tags={["feature", "bugfix"]}>
+## New Features
+- Added RBI Process Circuit **H2S Region** field calculation and Task Master rule availability.
+## Bug Fixes
+- Fixed rule creation bug where changing asset type cleared name field.
+</Update>
+<Update label="2025-09-22" description="SHIELD Web App v108" tags={["bugfix"]}>
+## Bug Fixes
+- Fixed equipment reimport issue removing process circuit assets and assessments.
+- Fixed Task Master recommendation/activities asset tag hyperlinks redirect behavior.
+</Update>
+<Update label="2025-09-16" description="SHIELD Web App v108" tags={["improvement", "bugfix", "ui"]}>
+## Improvements
+- Improved asset accordion list layout and usability.
+- Updated RBI/Project Manager/User grids and column sorting.
+- Replaced Asset Dashboard Activity **Approved By** with **Approved (Y/N)**.
+</Update>
+<Update label="2025-09-16" description="SHIELD Inspection App iOS v3.5" tags={["feature", "improvement"]}>
+## New Features
+- Added **Platform** access method option for Pressure Vessel report forms.
+- Checklist pictures now default description to checklist title.
+- Added asset activities file download option.
+## Improvements
+- Thickness Survey form displays T-Min (visible on iPhone in horizontal orientation).
+</Update>
+<Update label="2025-09-09" description="SHIELD Web App v104–105" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added **Platform** option for Pressure Vessel access method.
+- Added file existence validation (import/manual attach) against SharePoint.
+## Improvements
+- Improved Task Master and Settings grids and sorting.
+- Improved navigation bar behavior.
+## Bug Fixes
+- Fixed inspection dashboard categories grid item-list popup issue.
+</Update>
+<Update label="2025-08-20" description="SHIELD Web App v103" tags={["bugfix"]}>
+## Bug Fixes
+- Corrected tank asset component list columns display.
+</Update>
+<Update label="2025-08-20" description="SHIELD Web App v102" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added dashboard personalization (pick/rearrange charts).
+- Added bulk select/delete activities on Project Manager Add/Edit.
+- Made project attachment directory required in Project Manager forms.
+## Improvements
+- Updated asset dashboard/components/CML list look, speed, and natural sorting.
+## Bug Fixes
+- Fixed large project publishing freeze; now shows clear missing-file message.
+</Update>
+<Update label="2025-07-31" description="SHIELD Web App v101" tags={["bugfix"]}>
+## Bug Fixes
+- Fixed CML history template import Verified column behavior (optional, defaults to No verified).
+</Update>
+<Update label="2025-07-30" description="SHIELD Web App v100" tags={["feature"]}>
+## New Features
+- Added waveform data support.
+</Update>
+<Update label="2025-07-30" description="SHIELD Inspection App iOS v3.2" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added report image reordering.
+- Added waveform supplemental report support and Validated field for significant thickness changes.
+## Improvements
+- Reduced lag when entering report text.
+## Bug Fixes
+- Fixed intermittent auth loss with user prompt.
+- Fixed MDMT @ MAWP alignment in specific PDF reports.
+- Fixed sync project tool file save issue.
+</Update>
+<Update label="2025-07-20" description="SHIELD Web App v99" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added tank design code option: **STI SP001**.
+## Improvements
+- Upgraded platform to Angular 18.
+## Bug Fixes
+- Fixed cleanup of incomplete project activities after asset deletion.
+- Corrected next inspection due date rule to ignore inactive CMLs.
+</Update>
+<Update label="2025-05-30" description="SHIELD Web App v96" tags={["feature", "improvement"]}>
+## New Features
+- Added CML export filters:
+  - Corrosion Rate (min/max)
+  - Remaining Life (min/max)
+  - Retirement Date (from/to)
+  - Next Inspection Date (from/to)
+  - Last Thickness Date (from/to)
+  - CMLs with No Historic Readings
+- Added Next Inspection Date column to CML export template.
+- Added rule due-date option: **Next CML Due Date**.
+## Improvements
+- Enhanced SharePoint view/download/upload/publish reliability.
+- Set Show Non-PSM Assets default to true on login.
+</Update>
+<Update label="2025-05-21" description="SHIELD Web App v95" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added overdue-open slice to recommendation pie chart.
+- Added attachment type options: Data Plate, Engineering Drawing, U1A.
+- Added CML fields: Injection Point, Dead Leg, Insulated, Access.
+- Added CML list columns: Next Inspection Date, Component, T-Min.
+## Improvements
+- File view now opens by clicking row, not only view icon.
+- Asset export defaults to asset value.
+- Expanded CML export details.
+## Bug Fixes
+- Fixed tablet inspection activities CML view rendering.
+- Added attachment-name special-character validation for imports.
+</Update>
+<Update label="2025-05-08" description="SHIELD Web App v92" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added select/unselect all components on Asset Dashboard list.
+- Added Project Builder missing drawing/inspection plan activity detection.
+- Added validation requiring correct inspection-plan attachment type before approval.
+## Bug Fixes
+- Fixed one-time activity form tag list population bug.
+</Update>
+<Update label="2025-04-30" description="SHIELD Web App v91" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added required Site Contact Email(s) field with multi-email validation.
+- Added attachment type column to Activities, Inspection Activities, and Asset Forms.
+## Improvements
+- Improved Project Manager status detail navigation to retain filters.
+## Bug Fixes
+- Fixed recommendation condition export.
+- Fixed user list counter display.
+- Fixed task type update issue.
+</Update>
+<Update label="2025-04-16" description="SHIELD Web App v90" tags={["feature", "bugfix"]}>
+## New Features
+- Added import-page **Skip** button for already submitted templates.
+- Added Inspection Report attachment type option in import templates (optional column).
+## Bug Fixes
+- Fixed disappearing bar-graph top counters.
+</Update>
+<Update label="2025-04-15" description="SHIELD Web App v89" tags={["feature", "improvement", "branding"]}>
+## New Features
+- Added **Show Non-PSM Assets** filter across dashboards, asset lists, Task Master, and schedule-generated project activities.
+## Improvements
+- Introduced updated SHIELD branding and blue theme.
+- Repositioned bar-graph counters for readability.
+</Update>
+<Update label="2025-04-14" description="SHIELD Web App v88" tags={["feature", "improvement", "bugfix"]}>
+## New Features
+- Added attachment type column to import/export templates.
+- Added Site Departure Date to Project Builder.
+- Added multi-file FTP export for SD card datalogger workflows.
+## Improvements
+- Renamed Drawing labels: Drawing -> P&ID, CAD Drawing -> Isometric Drawing.
+- Improved project publishing missing-file flow with actionable popup.
+## Bug Fixes
+- Improved file view behavior for filenames with spaces.
+</Update>
+<Update label="2025-04-08" description="SHIELD Web App v87" tags={["performance"]}>
+## Performance
+- Improved Project Manager page load time by ~55%.
+</Update>
+<Update label="2025-04-01" description="SHIELD Web App v86" tags={["improvement"]}>
+## Improvements
+- Removed upload file size limit (supports files larger than 30MB).
+</Update>
+<Update label="2025-03-31" description="SHIELD Web App v85" tags={["bugfix"]}>
+## Bug Fixes
+- Fixed file view for filenames containing commas/spaces.
+- Fixed insulation code selector on Task Master Rule page.
+</Update>
+<Update label="2025-03-31" description="SHIELD Web App v84" tags={["improvement"]}>
+## Improvements
+- Added API/Web App enhancements to support future iOS drawing inspection release.
+</Update>
+## Migration / Upgrade Notes
 <Steps>
-  <Step title="Backup Configuration" icon="database">
-    Export your current settings:
-
-````bash
-curl -H "Authorization: Bearer YOUR_API_KEY" \
-  https://api.example.com/v2/config/export > backup.json
-````
-
+  <Step title="Review Platform-Specific Updates" icon="list-checks">
+    Separate updates by Web App vs Inspection App iOS before rollout.
   </Step>
-  <Step title="Update Client" icon="download">
-    Install the latest version:
-
-````bash
-npm install protect@latest
-````
-
+  <Step title="Validate Critical Flows" icon="activity">
+    Test imports, attachments, dashboards, Task Master schedule behavior, and file-view functions after each upgrade.
   </Step>
-  <Step title="Run Migration" icon="settings">
-    Execute the migration script:
-
-````javascript
-const protect = require('protect');
-await protect.migrate({ version: '1.2.0' });
-````
-
+  <Step title="Update Training Materials" icon="book-open">
+    Share attached how-to PDFs with inspectors and planners for version-specific changes.
   </Step>
-  <Step title="Verify" icon="check-circle">
-    Test your endpoint:
-
-````bash
-curl https://api.example.com/v2/shield/status
-````
-
+  <Step title="Communicate Action Items" icon="mail">
+    Notify impacted teams when updates include security, required field validation, or behavior changes.
   </Step>
 </Steps>
-
-<Callout kind="alert">
-  For v1.2.0, update all `{API_KEY}` references to the new format if using legacy auth.
-</Callout>
-
-## Upcoming Features
-
-<Expandable title="Preview: v1.3.0" default-open="true">
-  - AI-powered anomaly detection.
-  - Zero-trust network integration.
-  - Enhanced SHIELD loading with progress indicators beyond `10%`.
-</Expandable>
-
-## Resources
-
-<Columns cols={2}>
-  <Card title="GitHub Releases" icon="github" href="https://github.com/example/protect/releases" target="_blank">
-    View full release notes and download assets.
-  </Card>
-  <Card title="Support Forum" icon="message-circle" href="https://dashboard.example.com/support" horizontal>
-    Discuss updates and get help from the community.
-  </Card>
-</Columns>
-
 <Callout kind="tip">
-  Subscribe to notifications in your dashboard to stay ahead. Customize this changelog to match your PROtect deployment.
+  Keep this changelog grouped by version and platform. It makes field support and audit traceability much easier.
 </Callout>
