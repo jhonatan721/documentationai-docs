@@ -1,138 +1,166 @@
 ---
-title: Getting Started with PROtect
-description: Set up your PROtect account and create your first documentation space in just a few minutes to begin organizing your projects.
+title: Getting Started with SHIELD Mechanical Integrity
+description: >-
+  Set up SHIELD Mechanical Integrity quickly and start tracking assets,
+  circuits, IOWs, and inspections from day one.
+---
+## Overview
+
+SHIELD Mechanical Integrity (MI) provides a structured workflow for managing the full lifecycle of asset inspections—from equipment setup and IOW configuration through task execution, QA/QC, and dashboard reporting. This guide walks you through your initial setup and first inspection cycle.
+
+<Callout kind="tip" collapsed="false">
+  **Before you dive in:** Most MI lists, charts, and dashboards are context-driven. Always confirm your site, company, and area filters before adding data or generating tasks.
+</Callout>
+
 ---
 
 ## Prerequisites
 
-Before you begin, ensure you have:
+Before you begin, ensure you have the following in place:
 
-<Callout kind="info">
-
-- A valid email address for account creation
-- Team member emails ready for invitations
-- Project files prepared (Markdown, PDFs, images)
-- Modern browser: Chrome, Firefox, or Safari
-
-</Callout>
-
-## Create Your PROtect Account
-
-Sign up quickly to access your dashboard. PROtect uses secure email verification.
-
-<Steps>
-  <Step title="Visit Signup Page" icon="external-link">
-    Navigate to `https://protect.com/signup` and enter your email and password.
-  </Step>
-  <Step title="Verify Email" icon="mail">
-    Check your inbox for the verification link from PROtect and click to activate.
-  </Step>
-  <Step title="Complete Profile" icon="user">
-    Add your name and team details. Skip optional fields for now.
-  </Step>
-</Steps>
-
-<Callout kind="tip">
-  Use a strong password. Enable two-factor authentication in your account settings later.
-</Callout>
-
-## Invite Team Members
-
-Collaborate by adding your team. Choose the method that fits your workflow.
-
-<Tabs>
-  <Tab title="Email Invites" icon="mail">
-    In the dashboard, go to **Team** > **Invite Members**. Enter emails separated by commas.
-
-    ```
-    team@example.com, dev@company.com, designer@company.com
-    ```
-
-    Set roles: Admin, Editor, or Viewer.
-  </Tab>
-  <Tab title="Shareable Link" icon="link">
-    Generate a magic link from **Team** > **Share Workspace**.
-
-    Share via Slack or email:
-
-    ```
-    Join our PROtect space: https://protect.com/invite/your-team-link-here
-    ```
-
-    Members claim seats without email verification.
-  </Tab>
-</Tabs>
-
-## Set Up Your First Documentation Space
-
-Organize projects into spaces for better management.
-
-<Steps>
-  <Step title="Create Space" icon="folder-plus">
-    Click **New Space** in the dashboard. Name it `My Project Docs` and add a description.
-  </Step>
-  <Step title="Add Folders" icon="folder">
-    Create subfolders: `API Reference`, `Guides`, `Changelog`.
-  </Step>
-  <Step title="Upload Initial Files" icon="upload">
-    Drag and drop your Markdown files or use the upload button. PROtect auto-parses MDX.
-  </Step>
-</Steps>
-
-For your first document, create a sample `README.mdx`:
-
-<CodeGroup tabs="MDX,Bash">
-  ```mdx
-  ---
-  title: Project Overview
-  description: Welcome to the project.
-  ---
-
-  ## Quickstart
-
-  Get started in minutes.
-  ```
-  ```bash
-  # Upload via CLI (optional)
-  protect-cli upload README.mdx --space "My Project Docs"
-  ```
-</CodeGroup>
-
-## Navigate the Dashboard
-
-Familiarize yourself with key areas. SHIELD loads your data securely—hang tight!
-
-<Columns cols={3}>
-  <Card title="Spaces" icon="folder" href="#">
-    Manage documentation spaces and search content.
+<Columns cols="2">
+  <Card title="Account & Access" icon="lock" horizontal="false">
+    An active SHIELD user account with access to your site or business unit. SSO credentials ready if your organization requires it.
   </Card>
-  <Card title="Team" icon="users" href="#">
-    View members, roles, and activity logs.
+
+  <Card title="Scope & Context" icon="map-pin" horizontal="false">
+    Your project or site scope selected—company, area, and phase filters configured as required by your facility structure.
   </Card>
-  <Card title="Settings" icon="settings" href="#">
-    Configure integrations, themes, and backups.
+
+  <Card title="Asset Data" icon="layers" horizontal="false">
+    Equipment list ready: asset IDs, equipment types, process circuit assignments, and inspection class designations.
+  </Card>
+
+  <Card title="Inspection Data" icon="clipboard" horizontal="false">
+    IOW limits, inspection schedules, and baseline interval data prepared for import or manual entry.
+
+
   </Card>
 </Columns>
+
+---
+
+## Step 1 — Access SHIELD
+
+<Steps>
+  <Step title="Log In to SHIELD" title-type="p">
+    Navigate to your SHIELD instance and log in with your credentials. Complete any SSO prompts required by your organization.
+  </Step>
+
+  <Step title="Select Your Location & Context" title-type="p">
+    Choose the correct **business unit**, **site**, and **area/phase** from the context selector. All MI data, lists, and charts are scoped to this selection.
+  </Step>
+
+  <Step title="Navigate to MI Workflows" title-type="p">
+    From the main menu, access the Mechanical Integrity areas: `Assets`, `RBI`, `Task Master`, and `Dashboard`. Bookmark these for quick access during daily operations.
+  </Step>
+</Steps>
+
+<Callout kind="warning" collapsed="false">
+  Confirm your filter and scope **before** adding records or generating tasks. Mismatched context is the most common cause of missing data in charts and lists.
+</Callout>
+
+---
+
+## Step 2 — Configure Core MI Data
+
+Set up your foundational records in the order below. Each step depends on the previous one being complete.
+
+<Steps>
+  <Step title="Add Assets & Equipment Metadata" title-type="p">
+    In the `Assets` module, create your equipment records. Include asset ID, equipment type (piping, pressure vessel, storage tank, etc.), service classification, and location hierarchy.
+  </Step>
+
+  <Step title="Link Assets to Process Circuits" title-type="p">
+    Associate assets with their process circuits or streams. This enables inspection grouping, corrosion loop views, and risk-context alignment across the MI program.
+  </Step>
+
+  <Step title="Configure Integrity Operating Windows (IOWs)" title-type="p">
+    Define IOW limits for each circuit—set minimum and maximum thresholds, units of measure, and alert behavior. Properly configured IOWs drive breach detection and corrective action workflows.
+  </Step>
+
+  <Step title="Set Up Task Master Schedules" title-type="p">
+    Use `Task Master` to configure recurring inspection schedules tied to your assets. Define interval type (fixed or RBI-driven), responsible party, and compliance tracking parameters.
+  </Step>
+</Steps>
+
+---
+
+## Step 3 — Run Your First Inspection Cycle
+
+<Steps>
+  <Step title="Generate Inspection Tasks" title-type="p">
+    From `Task Master`, trigger task generation for your configured schedules. Verify that tasks are scoped to the correct assets and appear in the inspection queue.
+  </Step>
+
+  <Step title="Complete Inspections" title-type="p">
+    Execute inspections from the tablet or web workflow. Attach findings, thickness readings, visual observations, and any supporting documentation to each task record.
+  </Step>
+
+  <Step title="Investigate Exceptions" title-type="p">
+    Review IOW breaches, overdue tasks, and missing inspections flagged in the dashboard. Assign corrective actions and document findings for audit traceability.
+  </Step>
+
+  <Step title="Capture QA/QC Records" title-type="p">
+    Log QA/QC notes, inspector certifications, and supporting attachments. Ensure all required sign-offs are completed before closing inspection records.
+  </Step>
+</Steps>
+
+---
+
+## Quick Navigation Guide
+
+| Area            | What You'll Find                                                                 |
+| --------------- | -------------------------------------------------------------------------------- |
+| **Assets**      | Asset hierarchy, equipment details, and process circuit linkage                  |
+| **RBI**         | Risk context, corrosion/process views, and IOW-driven inspection decisions       |
+| **Task Master** | Schedule configuration, task generation, and execution status tracking           |
+| **Dashboard**   | MI health indicators, backlog trends, completion rates, and IOW breach summaries |
+
+---
+
+---
+
+## Troubleshooting
+
+| Symptom                             | Likely Cause                                  | Resolution                                             |
+| ----------------------------------- | --------------------------------------------- | ------------------------------------------------------ |
+| No data in charts or lists          | Incorrect project/site/area filter            | Recheck and reapply context filters                    |
+| Tasks not generating                | Schedule inactive or not scoped to assets     | Verify schedule is active and assets are linked        |
+| IOW values not evaluating           | Units or thresholds not configured            | Confirm min/max values and unit of measure per circuit |
+| Inspection completion not reflected | Stale context or incomplete status transition | Refresh context and validate status workflow steps     |
+| Missing assets in task queue        | Asset not linked to an active schedule        | Link asset to schedule in `Task Master`                |
+
+---
 
 ## Next Steps
 
-<Columns cols={2}>
-  <Card title="Authentication" icon="shield" href="/authentication" horizontal>
-    Secure your spaces with API keys and SSO.
+You now have a clean MI baseline in SHIELD. Continue building your program with these resources:
+
+<Columns cols="2">
+  <Card title="SHIELD-IDMS Module Guide" href="/idms" icon="layers" horizontal="false">
+    Deep-dive training for all four IDMS dashboards—Equipment, Inspections, Recommendations, and QAQC.
   </Card>
-  <Card title="Advanced Configuration" icon="settings" href="/configuration" horizontal>
-    Customize themes, webhooks, and permissions.
+
+  <Card title="Task Master Configuration" href="/idms/taskmaster" icon="check-square" horizontal="false">
+    Standardize inspection cadence, ownership, and completion SLAs across your full asset inventory.
+  </Card>
+
+  <Card title="IOW Management" href="/idms/iow" icon="activity" horizontal="false">
+    Configure and maintain Integrity Operating Windows, alert behavior, and breach response workflows.
+  </Card>
+
+  <Card title="MI Dashboard & Reporting" href="/idms/dashboard" icon="bar-chart" horizontal="false">
+    Monitor backlog, execution trends, and MI health indicators across your facility.
+
+
   </Card>
 </Columns>
 
-<Expandable title="Troubleshooting Common Issues" default-open="false">
+<Callout kind="info" collapsed="false">
+  **Need support?** Contact the PROtect team for onboarding assistance, data migration help, or a live walkthrough of your first inspection cycle.
 
-- **Slow loading?** Clear browser cache or check network.
-- **Upload fails?** Verify file size `<50MB` and format (MD, MDX, PDF).
-- **Invite not received?** Check spam folder.
-
-</Expandable>
-
-<Callout kind="success">
-  Congratulations! Your first PROtect space is ready. Customize content to match your projects.
+  📧 **Email:** [support@protect.llc](mailto:support@protect.llc)
+  📞 **Phone:** [316.927.4290](tel:+13169274290)
 </Callout>
+
