@@ -80,6 +80,10 @@
             "expandable": false,
             "pages": [
               {
+                "title": "Allow Pop Ups",
+                "path": "allow-pop-ups"
+              },
+              {
                 "title": "Dashboard Not Loading",
                 "path": "help-center/troubleshooting/dashboard-not-loading"
               }

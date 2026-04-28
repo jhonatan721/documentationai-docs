@@ -1,0 +1,105 @@
+---
+title: Allow Pop-ups for SHIELD
+description: >-
+  Configure your browser to allow pop-ups and redirects from SHIELD so the
+  application loads correctly after sign-in.
+---
+## Overview
+
+SHIELD uses pop-ups and redirects as part of its authentication flow. If your browser blocks these by default, the application may fail to load after signing in. This guide walks you through enabling pop-ups for SHIELD in Chrome.
+
+<Callout kind="info" collapsed="false">
+  This is a one-time browser configuration. Once allowed, SHIELD will load correctly on every subsequent visit.
+</Callout>
+
+---
+
+## Prerequisites
+
+- Google Chrome browser (steps may vary slightly for other browsers)
+
+- Access to your SHIELD URL (e.g., `https://app.shieldmi.com`)
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open SHIELD" title-type="p">
+    Navigate to your SHIELD URL in Chrome. You will land on the login page at a URL ending in `/#/login`.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/40a39df9-6f42-4976-8339-0a4cff5af3d0/user_cropped_screenshot_380ada9ae2cb4601ac70d35d2e9840c4_text_export.jpeg" width="1376" height="769" alt="Open SHIELD login page" />
+  </Step>
+
+  <Step title="Remove the Login Path from the URL" title-type="p">
+    Click into the browser address bar and delete the `/#/login` portion from the end of the URL, leaving only the base domain (e.g., `https://app.shieldmi.com`).
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/cad9e060-f849-41f1-a947-70cb24d24eda/ascreenshot_a0887b07502b460c96dfc33d0704f652_text_export.jpeg" width="860" height="480" alt="Remove /#/login from the URL" />
+  </Step>
+
+  <Step title="Press Enter to Load the Base URL" title-type="p">
+    Press `Enter` to navigate to the base domain. Chrome will attempt to load the page and trigger the pop-up block notification in the address bar.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/d679a6bd-f76d-4050-9332-076ed0d90907/user_cropped_screenshot_8f061c5307444b4fb42a1b3037a75cc3_text_export.jpeg" width="1238" height="692" alt="Press Enter to navigate" />
+  </Step>
+
+  <Step title="Click the Pop-up Blocked Icon" title-type="p">
+    Look for the **Pop-up blocked** icon in the top-right corner of the Chrome address bar. Click it to open the pop-up permission prompt.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/b42d9274-9e4b-4129-a399-720e08bb345f/ascreenshot_f78026c573a647fba5a57c883a68d8f0_text_export.jpeg" width="1719" height="961" alt="Click the pop-up blocked icon" />
+  </Step>
+
+  <Step title="Allow Pop-ups from SHIELD" title-type="p">
+    Select **"Always allow pop-ups and redirects from&#x20;**[**https://shieldmi.com**](https://shieldmi.com)**"** from the prompt. This grants permanent permission so you won't need to repeat this step.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/473fb739-a8d1-402f-8899-87a4f46e7e58/ascreenshot_996e2d9ae0984a89b22e4d2110ca1846_text_export.jpeg" width="860" height="480" alt="Select always allow pop-ups" />
+  </Step>
+
+  <Step title="Click Done" title-type="p">
+    Click **Done** to save the browser permission and dismiss the prompt.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/28ab3e36-d113-458f-b12c-753c07c8d6eb/ascreenshot_d3d2fbcbb3b741f0bdc2e09a3cfcadae_text_export.jpeg" width="860" height="480" alt="Click Done" />
+  </Step>
+
+  <Step title="Click the Address Bar Again" title-type="p">
+    Click back into the browser address bar. The page needs to be reloaded from the base domain to apply the new pop-up permission.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/c12b17ee-cffe-4319-9f7f-01e5ce1eabd6/ascreenshot_a1f0edaedba745e2857f44445311d19e_text_export.jpeg" width="1376" height="769" alt="Click the address bar" />
+  </Step>
+
+  <Step title="Remove the Login Path Again" title-type="p">
+    Delete `/#/login` from the end of the URL, leaving only the base domain. This ensures the page reloads cleanly with pop-ups now permitted.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/b5373f6a-673d-4eff-b480-52333c89505a/ascreenshot_d1be63906789423b99f3fc8f4e8f707d_text_export.jpeg" width="1376" height="769" alt="Remove /#/login again" />
+  </Step>
+
+  <Step title="Press Enter to Reload" title-type="p">
+    Press `Enter` to reload from the base URL. SHIELD should now redirect correctly to the login screen without being blocked.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/dad5b9c4-4c06-4edd-83ff-425a52ef6d58/user_cropped_screenshot_b34223fbaf3747f481a131830c507b00_text_export.jpeg" width="1510" height="844" alt="Press Enter to reload" />
+  </Step>
+
+  <Step title="Sign In to Your Account" title-type="p">
+    Enter your SHIELD credentials and sign in. The application should load fully after authentication completes.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/bc3114f7-1ff1-4708-95c5-eb439246c559/user_cropped_screenshot_b61984db336a4474a38b2573467de340_text_export.jpeg" width="1511" height="845" alt="Sign in to SHIELD" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+<Callout kind="warning" collapsed="false">
+  **SHIELD doesn't load after signing in?** If the page stalls after authentication, the URL may have updated to `/#/dashboard`. Remove that path from the address bar and press `Enter` to reload.
+
+  <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/6e7c3b1f-e78b-4ced-a48e-ceb73a461378/ascreenshot_34ccc1cfdabd479a92896954baa56535_text_export.jpeg" width="1376" height="769" alt="Remove /#/dashboard and reload" />
+</Callout>
+
+| Symptom                                  | Cause                          | Fix                                                                                       |
+| ---------------------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------- |
+| Pop-up blocked icon not visible          | Browser blocked it silently    | Go to Chrome Settings → Privacy → Site Settings → Pop-ups and allow SHIELD's URL manually |
+| Page reloads to login but won't progress | Pop-up permission not saved    | Repeat Steps 4–6 and confirm **Done** was clicked                                         |
+| Blank screen after sign-in               | `/#/dashboard` appended to URL | Remove `/#/dashboard` from the URL and press `Enter`                                      |
+| Permission reverts after browser update  | Chrome reset site settings     | Repeat the allow step; add SHIELD to Chrome's managed exceptions                          |
+
