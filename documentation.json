@@ -144,8 +144,7 @@
           {
             "title": "Release History",
             "path": "changelog",
-            "icon": "history",
-            "password": true
+            "icon": "history"
           }
         ]
       }
