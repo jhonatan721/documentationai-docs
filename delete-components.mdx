@@ -1,0 +1,66 @@
+---
+title: Delete Component
+description: Permanently remove a component from an asset record in SHIELD.
+---
+## Overview
+
+Use this guide to delete a component from an asset. Deletion is permanent and also removes all **Corrosion Measurement Locations (CMLs) and CML history records** associated with that component.
+
+<Callout kind="warning" collapsed="false">
+  **Deleting a component cannot be undone.** All CMLs and CML measurement history linked to this component will be permanently deleted along with it.
+
+  If you need to retain any CML records, **reassign them to a different component before proceeding**. Once the component is deleted, that historical data cannot be recovered.
+</Callout>
+
+---
+
+## Before You Delete
+
+Review the following before proceeding:
+
+| Check                                            | Action if True                                     |
+| ------------------------------------------------ | -------------------------------------------------- |
+| Component has active CMLs                        | Reassign CMLs to another component before deleting |
+| Component has historical thickness readings      | Reassign CMLs to preserve measurement history      |
+| Component is referenced in open inspection tasks | Close or reassign those tasks first                |
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset" title-type="p">
+    Go to the **Assets** module and open the asset containing the component you want to delete. Confirm you are on the correct asset before proceeding.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/447201e1-b9b7-42b3-9de9-5f56de9ba87f/user_cropped_screenshot_20d21d528afa4f4cbd19811e83df970b_text_export.jpeg" width="860" height="481" alt="Navigate to the asset" />
+  </Step>
+
+  <Step title="Click the Edit Icon on the Components Header" title-type="p">
+    Click the **edit icon on the Components section header** to enter components editing mode and unlock the table for modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/fee61d1d-f93e-44f6-8c44-58af75a47309/user_cropped_screenshot_05f2a7674dc7461fb1310fe8b1daa6ca_text_export.jpeg" width="859" height="481" alt="Click the edit icon on the Components header" />
+  </Step>
+
+  <Step title="Click the Delete Icon for the Component" title-type="p">
+    Locate the component you want to remove and click its **delete icon**. A confirmation prompt will appear before the deletion is finalized.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/00472f32-1111-432a-b3a0-52196d745ce0/user_cropped_screenshot_5bb3c71c0d3f4ce8a3ff0c3477351060_text_export.jpeg" width="860" height="481" alt="Click the delete icon for the component" />
+  </Step>
+
+  <Step title="Confirm the Deletion" title-type="p">
+    Review the confirmation prompt carefully. Clicking **Confirm** will permanently delete the component and all associated CMLs and CML history. If you have not yet reassigned CMLs you want to keep, click **Cancel** and complete that step first.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/0ba623bf-6e40-4b3a-aef8-caf1d54bc3f5/user_cropped_screenshot_ff7ed95b61ab4dd9945bbae36c3d0924_text_export.jpeg" width="782" height="437" alt="Confirm the component deletion" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                | Cause                                 | Fix                                                                                                 |
+| -------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Delete icon not visible                | Components editing mode not activated | Click the edit icon on the Components header before attempting to delete                            |
+| Need to recover deleted CML data       | Deletion cannot be undone             | CML history cannot be recovered once deleted — contact your administrator to confirm backup options |
+| Component still showing after deletion | Page not refreshed                    | Refresh the asset record to confirm the component has been removed                                  |
+

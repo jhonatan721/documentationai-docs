@@ -1,0 +1,73 @@
+---
+title: Attach File to Assets
+description: >-
+  Link an existing file from your organization's SharePoint directory directly
+  to an asset record in SHIELD.
+---
+## Overview
+
+This guide covers linking a file that **already exists in SharePoint** to an asset record in SHIELD. Unlike uploading a new file, this process browses your mapped SharePoint directory and creates a reference link from the asset to the file — no upload or sync delay required if the file is already indexed.
+
+<Callout kind="info" collapsed="false">
+  **This is different from uploading a new file.** If you need to upload a file from your local computer to SharePoint and attach it to an asset, see [Upload Asset File Attachment](/shield-upload-asset-attachment) instead.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open the Asset Info Edit Panel" title-type="p">
+    Navigate to the asset you want to attach a file to. Click the **asset info edit button** to open the asset's detail and editing panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/acd25525-a95f-4d13-8040-9a3df9bd8de3/user_cropped_screenshot_c985a2c168b14d0d8385d6d7bcfd5f22_text_export.jpeg" width="859" height="480" alt="Open the asset info edit panel" />
+  </Step>
+
+  <Step title="Scroll to the Attachments Section and Click the File Attach Icon" title-type="p">
+    Scroll to the bottom of the asset info panel to locate the **attachments section**. Click the **file attach icon** to open the SharePoint file browser. This icon links to your organization's mapped SharePoint directory rather than your local file system.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/ffaeb9bb-deed-46cc-87a0-8e583d83ee52/user_cropped_screenshot_ebeca3948dd8461ba45d1924d712e9ea_text_export.jpeg" width="859" height="481" alt="Click the file attach icon" />
+  </Step>
+
+  <Step title="Browse the SharePoint Directory and Select a File" title-type="p">
+    Navigate through the mapped SharePoint folder structure to find the file you want to link. Select the file by clicking on it. Only files within the configured SharePoint directory will be visible here — if the file you need is not present, it must be uploaded to SharePoint first.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-07-11/75c52a7e-8f33-4194-951a-9c514a355b2b/user_cropped_screenshot_f1afb1332ad74961bc4280e1ffbce674_text_export.jpeg" width="859" height="480" alt="Browse the SharePoint directory and select the file" />
+  </Step>
+
+  <Step title="Click Open to Confirm the File Selection" title-type="p">
+    Click **Open** to confirm your selection and load the file reference into SHIELD's attachment form. The file is not yet saved to the asset — you will add a description before finalizing.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/472c0abe-f517-4bfa-a4cb-d0ede5ff5745/user_cropped_screenshot_43181e89076b488c9ab35b71d1df2509_text_export.jpeg" width="860" height="481" alt="Click Open to confirm file selection" />
+  </Step>
+
+  <Step title="Enter a File Description" title-type="p">
+    Add a **clear, descriptive label** for the attachment — for example, *"P\&ID Drawing Rev 5"* or *"Corrosion Inspection Report — Q2 2024"*. This description is displayed alongside the file link in the asset record and helps team members identify it at a glance without opening it.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/e906c3ac-f6a2-48d5-8400-37231847ab0d/user_cropped_screenshot_f208869858e341aea529983076962304_text_export.jpeg" width="1719" height="959" alt="Enter a description for the file" />
+  </Step>
+
+  <Step title="Click Save on the Attachment Form" title-type="p">
+    Click **Save** on the attachment form to confirm the file link and description. This queues the attachment to be saved when the full asset record is saved in the next step.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/ccf90c7e-4d56-469a-8b60-a72111441754/screenshot_ab63531ee231439a9b600920de75ddf1_text_export.jpeg" width="860" height="481" alt="Click Save on the attachment form" />
+  </Step>
+
+  <Step title="Click Save to Finalize the Asset Record" title-type="p">
+    Click the main **Save** button to write the attachment link to the asset record. If the file was already synced and indexed in SharePoint prior to this step, it will be **immediately available** to view from the asset. No additional delay is expected for pre-existing SharePoint files.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/be7b46f2-a6f2-496b-b93e-08073a6c93bd/user_cropped_screenshot_1296a1fd5b9b420aa568e5c165af4dab_text_export.jpeg" width="860" height="481" alt="Click Save to finalize the asset record" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                              | Cause                                        | Fix                                                                                      |
+| ---------------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| File not visible in the SharePoint browser           | File has not been uploaded to SharePoint yet | Upload the file to your SharePoint directory first, then return to this step             |
+| File present in SharePoint but not showing in SHIELD | SharePoint sync not yet complete             | Wait a few minutes for SharePoint to index the file, then try again                      |
+| Wrong file attached                                  | File selected in error                       | Delete the attachment from the asset record and repeat the process with the correct file |
+| SharePoint directory not accessible                  | SHIELD SharePoint integration not configured | Contact your SHIELD administrator to verify the SharePoint directory mapping             |
+

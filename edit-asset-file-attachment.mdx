@@ -1,0 +1,58 @@
+---
+title: Edit Asset File Attachments
+description: Update the description of a file attachment on an asset record in SHIELD.
+---
+## Overview
+
+This guide covers editing the **description label** of an existing file attachment on an asset record. Use this to correct a mislabeled attachment or add more specific identifying information without removing and re-attaching the file.
+
+<Callout kind="info" collapsed="false">
+  Editing an attachment only updates its **description** in SHIELD. The underlying file in SharePoint is not affected.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open the Asset Info Edit Panel" title-type="p">
+    Navigate to the asset with the attachment you want to edit. Click the **asset info edit button** to open the asset detail and editing panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/1da082d1-0817-4d88-b3e1-8a48ca54cfa9/user_cropped_screenshot_81cdf5f361ef44a6b9f89d2004abdd6b_text_export.jpeg" width="859" height="480" alt="Open the asset info edit panel" />
+  </Step>
+
+  <Step title="Click the Edit Arrow for the Attachment" title-type="p">
+    Scroll to the attachments section at the bottom of the panel. Locate the attachment you want to update and click its **Edit arrow** to open the attachment edit form.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/345edf4c-a473-41ab-af44-ddf0e58b77f6/user_cropped_screenshot_4dc6a53f2f854fa287ebd0be15fbfdbd_text_export.jpeg" width="860" height="481" alt="Click the Edit arrow for the attachment" />
+  </Step>
+
+  <Step title="Update the Attachment Description" title-type="p">
+    Clear the existing description and type the updated label. Use a clear, specific description — for example, *"Hydrostatic Test Report — Rev 2 Mar 2024"* — so team members can identify the file without opening it.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/82e41377-a92e-43b1-9b4b-996ab3b55c08/user_cropped_screenshot_0f7bccd4116343e2a538c2da73bfd7d1_text_export.jpeg" width="573" height="320" alt="Update the attachment description" />
+  </Step>
+
+  <Step title="Click Save on the Attachment Form" title-type="p">
+    Click **Save** on the attachment form to confirm the updated description. This queues the change to be written to the asset record when the full asset save is completed in the next step.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/bc11a4c7-dd80-4c2c-b0bf-7dcacc5a66c2/user_cropped_screenshot_6434a07ebe3e4bf59c2ab3f18b5fb036_text_export.jpeg" width="559" height="312" alt="Click Save on the attachment form" />
+  </Step>
+
+  <Step title="Click Save to Finalize the Asset Record" title-type="p">
+    Click the main **Save** button to write the updated description to the asset record. The attachment list will refresh and display the new label.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/5b307194-3f17-4ec9-bf0a-d43a10065ca0/user_cropped_screenshot_852f9d12bfa94731942da3c54b17ed8d_text_export.jpeg" width="860" height="481" alt="Click Save to finalize the asset record" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                          | Cause                                              | Fix                                                                            |
+| -------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Edit arrow not visible           | Not hovering over the correct attachment row       | Move the cursor directly over the attachment row to reveal action icons        |
+| Description reverts after saving | Main Save not clicked after the form Save          | Ensure both Save actions are completed — form Save first, then main asset Save |
+| Need to replace the file itself  | Editing only updates the description, not the file | Delete the attachment and re-attach the updated file from SharePoint           |
+

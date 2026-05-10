@@ -1,0 +1,90 @@
+---
+title: Create a CML
+description: >-
+  Add a Corrosion Measurement Location (CML) to an asset in SHIELD to define
+  specific points where wall thickness readings are taken and tracked over time.
+---
+## Overview
+
+A **Corrosion Measurement Location (CML)** is a defined point on an asset component where ultrasonic or other thickness measurements are taken during inspections. CMLs are the foundation of corrosion rate tracking and remaining life calculations in SHIELD — each CML accumulates measurement history over time to trend wall loss and predict future integrity.
+
+<Callout kind="tip" collapsed="false">
+  CMLs must be assigned to a **component**. Ensure the relevant components have already been created for the asset before adding CMLs. See [Create Components](/shield-create-components) if components are not yet in place.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset" title-type="p">
+    Go to the **Assets** module and open the asset you want to add CMLs to. Confirm you are on the correct asset and that your site and scope filters are set appropriately.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/9f26b4a3-fcd8-4797-952a-02f6b85c4a49/user_cropped_screenshot_6d2ee9bf135546a1bf178027d371a2cc_text_export.jpeg" width="860" height="481" alt="Navigate to the asset" />
+  </Step>
+
+  <Step title="Click the Edit Icon on the CMLs Header" title-type="p">
+    Locate the **CMLs** section on the asset record and click its **edit icon** to enter CML editing mode. This unlocks the CML table for new entries and modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/b65658d0-e4a2-425a-9086-741d9e7025ec/user_cropped_screenshot_f0a2b4faeee94af69a459f61ee15470b_text_export.jpeg" width="860" height="481" alt="Click the edit icon on the CMLs header" />
+  </Step>
+
+  <Step title="Click the Add Icon on the CMLs Header" title-type="p">
+    Click the **Add icon** in the CML table header to open a new CML entry row. Each click adds one new CML — repeat for each measurement location you need to define on the asset.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/4bb0d0be-7470-45d9-9339-6daed19ee37c/user_cropped_screenshot_165120991b5f4ca09ff3852d08bb1a3c_text_export.jpeg" width="859" height="480" alt="Click the Add icon on the CMLs header" />
+  </Step>
+
+  <Step title="Select the Component the CML Belongs To" title-type="p">
+    Use the **component dropdown** to assign the CML to the correct component on the asset — for example, *Shell Course 1* or *Inlet Nozzle N1*. The component assignment links the CML's measurement history to that component's corrosion rate and remaining life calculations.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/597b9ff1-81ad-4f42-b1dc-e40662a901ef/user_cropped_screenshot_11b000667ac147299f7399441144c88c_text_export.jpeg" width="860" height="480" alt="Select the component the CML belongs to" />
+  </Step>
+
+  <Step title="Enter the CML Number or ID" title-type="p">
+    Enter a unique **CML number or identifier** — for example, *CML-001* or *P-101-A-01*. This ID is used to reference the measurement location on inspection records, reports, and field data sheets. Use a consistent naming convention across your asset inventory for traceability.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/f0550152-7f6b-4689-a953-bec4e969151b/user_cropped_screenshot_598e7656749e4375b4ff88fc263aacda_text_export.jpeg" width="859" height="480" alt="Enter the CML number or ID" />
+  </Step>
+
+  <Step title="Enter the CML Description" title-type="p">
+    Enter a clear **description** of the measurement location — for example, *"6 o'clock position, 12 inches from inlet flange"* or *"Top of shell, upstream of inlet nozzle"*. A precise description helps inspectors locate the exact measurement point in the field without ambiguity.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/d6a270f2-4182-4dcc-a2e4-15843726d9e9/user_cropped_screenshot_09b5e957643c4058b8e3c55c7da74f8f_text_export.jpeg" width="1268" height="708" alt="Enter the CML description" />
+  </Step>
+
+  <Step title="Enter CML Comments or Notes (Optional)" title-type="p">
+    If applicable, add any additional **comments or notes** relevant to this CML — such as known anomalies, access restrictions, preferred measurement method, or historical context. This field is optional but useful for communicating context to field inspectors.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/f605e2cc-8409-49b9-bf19-6d968b6ba198/user_cropped_screenshot_9e15f8d5568a4865b1e2b1ee0f459896_text_export.jpeg" width="860" height="481" alt="Enter optional CML comments or notes" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to create the CML record. The CML will appear in the asset's CML table and become available for thickness measurement entry during inspections.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-17/ac012610-20c9-48cd-be57-ba4c777be81e/user_cropped_screenshot_6ca0e2044260427a9e53034152e1ef15_text_export.jpeg" width="859" height="481" alt="Click Save to create the CML" />
+  </Step>
+</Steps>
+
+---
+
+## Field Reference
+
+| Field                | Description                                             | Required   |
+| -------------------- | ------------------------------------------------------- | ---------- |
+| **Component**        | The asset component this CML is assigned to             | ✅ Yes      |
+| **CML Number / ID**  | Unique identifier for the measurement location          | ✅ Yes      |
+| **Description**      | Physical location description for field reference       | ✅ Yes      |
+| **Comments / Notes** | Additional context, access notes, or measurement method | ⬜ Optional |
+
+---
+
+## Troubleshooting
+
+| Symptom                                  | Cause                                            | Fix                                                                                    |
+| ---------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| No components available in the dropdown  | Components not yet created for the asset         | Create components first using the [Create Components](/shield-create-components) guide |
+| CML not appearing after save             | Page not refreshed                               | Refresh the asset record to confirm the CML has been added to the table                |
+| Duplicate CML IDs                        | Same ID entered more than once                   | Review the CML list before adding — IDs should be unique per asset for traceability    |
+| CML not available during inspection task | CML not linked to the correct component or scope | Verify component assignment and confirm the CML is active in the asset record          |
+

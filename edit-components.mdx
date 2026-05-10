@@ -1,0 +1,52 @@
+---
+title: Edit Components
+description: Update the details of an existing component on an asset record in SHIELD.
+---
+## Overview
+
+Use this guide to edit an existing component — for example, to correct dimensional data, update a material specification, or adjust the weld efficiency factor. Changes to component fields that feed calculations (diameter, nominal thickness, material spec, joint efficiency) will trigger a recalculation of the **minimum required wall thickness** on save.
+
+<Callout kind="warning" collapsed="false">
+  Editing core dimensional or material fields on a component will update its minimum wall thickness calculation. Review any active corrosion rate or remaining life data associated with the component after saving to confirm the values remain valid.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset and Open Components Editing Mode" title-type="p">
+    Go to the asset containing the component you want to edit. Click the **edit icon on the Components header** to enter components editing mode and unlock the table for modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/02006598-dd68-47dd-b995-d33dd88f08cd/user_cropped_screenshot_a7fd3696dca94fe2b93291474fae4025_text_export.jpeg" width="860" height="481" alt="Navigate to asset and open Components editing mode" />
+  </Step>
+
+  <Step title="Click on the Component to Edit" title-type="p">
+    Click the component row you want to update. This opens the component's detail fields inline for editing. Use the component name or type to confirm you have selected the correct record before making changes.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/5ba051ba-76be-4920-b3d9-803ec5ba805f/user_cropped_screenshot_53ae9cfbcb194ecda0a108820ff93cf6_text_export.jpeg" width="860" height="481" alt="Click the component row to edit" />
+  </Step>
+
+  <Step title="Update the Component Data" title-type="p">
+    Edit the fields that require updating — such as component name, material specification, diameter, nominal thickness, joint efficiency, or User Min Wall. See the [Create Components](/shield-create-components) field reference for a description of each field and its role in calculations.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/7b27fa24-e8b1-49bb-b665-26218410a46c/user_cropped_screenshot_bebf50e6a5c54d8d9ae59813e888a57c_text_export.jpeg" width="860" height="481" alt="Update the component fields" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to write the updated component data to the asset record. If any calculation fields were modified, the minimum required wall thickness will be recalculated and updated automatically.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/412192f7-406f-4381-9d12-c9acf6bd6b57/user_cropped_screenshot_6de4503f6c184e53adec4f82847402a1_text_export.jpeg" width="765" height="428" alt="Click Save to save the component edits" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                   | Cause                                 | Fix                                                                                           |
+| ----------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Component fields not editable             | Components editing mode not activated | Click the edit icon on the Components section header before selecting a component             |
+| Minimum thickness not updating after save | Non-calculation field edited only     | Only changes to diameter, thickness, material spec, or joint efficiency trigger recalculation |
+| Changes not visible after save            | Page not refreshed                    | Refresh the asset record to confirm the updated values are displayed                          |
+

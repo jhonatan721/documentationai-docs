@@ -1,0 +1,88 @@
+---
+title: Upload Asset File Attachment
+description: >-
+  Attach supporting documents, drawings, or records to an asset in SHIELD. Files
+  are stored in your configured SharePoint directory and linked directly to the
+  asset record.
+---
+## Overview
+
+SHIELD allows you to attach files — such as inspection reports, P\&IDs, certificates, or datasheets — directly to an asset record. Uploaded files are stored in your organization's configured SharePoint directory and become accessible from the asset within a few minutes of upload.
+
+<Callout kind="info" collapsed="false">
+  File attachments are stored in **SharePoint** and indexed after upload. The file will appear in SHIELD typically within **5 minutes** due to Microsoft SharePoint's synchronization and indexing process. This delay is expected and not an error.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open the Asset Info Edit Panel" title-type="p">
+    Navigate to the asset you want to attach a file to. Click the **asset info edit button** to open the asset's detail and editing panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/d61fa527-ff53-4687-9994-988de4e0ea65/user_cropped_screenshot_2bba3ad5379a4659bb4b584db573dce2_text_export.jpeg" width="859" height="480" alt="Open the asset info edit panel" />
+  </Step>
+
+  <Step title="Scroll to the Attachments Section and Click Upload" title-type="p">
+    Scroll to the bottom of the asset info panel to find the **attachments section**. Click the **upload icon** to open the file browser and begin the attachment process.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/0d33ecb7-eebb-4c4c-a331-3172ffe12631/user_cropped_screenshot_094db23982334813ab0aa1b646625363_text_export.jpeg" width="859" height="481" alt="Click the upload icon at the bottom of the asset info panel" />
+  </Step>
+
+  <Step title="Select the File to Upload" title-type="p">
+    Browse to the location of the file on your computer and click on it to select it. SHIELD supports common file types including PDFs, images, Word documents, and Excel spreadsheets.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/1c99af04-d921-47f6-82cc-b7053a41e510/user_cropped_screenshot_187555b74c84467e86ff21552b9aa44c_text_export.jpeg" width="859" height="480" alt="Select the file to upload" />
+  </Step>
+
+  <Step title="Click Open to Attach the File" title-type="p">
+    Click **Open** to confirm the file selection and load it into SHIELD's upload form. The file is not yet uploaded — you will have the opportunity to add a description before saving.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/f4a1b556-46f6-4b59-9030-55c51c5b623a/user_cropped_screenshot_6a984742b6954fc683ca301becf1cf81_text_export.jpeg" width="859" height="481" alt="Click Open to load the file" />
+  </Step>
+
+  <Step title="Enter a File Description" title-type="p">
+    Add a **clear, descriptive label** for the file — for example, *"Hydrostatic Test Report — Jan 2024"* or *"Isometric Drawing Rev 3"*. This description appears alongside the attachment in the asset record and helps team members identify the file without opening it.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/9d5e725e-7aeb-4c65-af52-2c7fa2a1d6b2/user_cropped_screenshot_0003c4c075294726b7ddcea3f6473e5d_text_export.jpeg" width="1720" height="961" alt="Enter a description for the file" />
+  </Step>
+
+  <Step title="Click Save on the Attachment Form" title-type="p">
+    Click **Save** on the attachment form to confirm the file and its description. This prepares the attachment to be written to the asset record when the full asset save is completed in the next step.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/7689604a-fd5b-41a5-86bb-f639289dfbfe/user_cropped_screenshot_4a527b8aa36e471a932e125b4dae6ccf_text_export.jpeg" width="860" height="481" alt="Click Save on the attachment form" />
+  </Step>
+
+  <Step title="Click Save to Upload the File to SharePoint" title-type="p">
+    Click the main **Save** button to finalize the asset record and trigger the file upload to SharePoint. Upload time depends on file size — allow up to **30 seconds** for the upload to complete. The file will be available to view in SHIELD within **5 minutes** once SharePoint has synchronized and indexed it.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/22211803-bd72-46d7-bc16-ac7a59281b5b/user_cropped_screenshot_4e9d641aefcb4ac98e9ca5ce0a0044c2_text_export.jpeg" width="860" height="481" alt="Click Save to upload the file to SharePoint" />
+  </Step>
+</Steps>
+
+---
+
+## What Happens After Upload
+
+| Timeframe            | Status                                                                       |
+| -------------------- | ---------------------------------------------------------------------------- |
+| **0–30 seconds**     | File uploading to SharePoint — do not close the browser tab                  |
+| **Within 5 minutes** | SharePoint synchronizes and indexes the file — it becomes viewable in SHIELD |
+| **After 5 minutes**  | File is fully accessible from the asset's attachments section                |
+
+<Callout kind="warning" collapsed="false">
+  If the file does not appear after **10 minutes**, verify the upload completed without a browser error and check that your organization's SharePoint directory is correctly configured in SHIELD settings.
+</Callout>
+
+---
+
+## Troubleshooting
+
+| Symptom                              | Cause                                       | Fix                                                                                     |
+| ------------------------------------ | ------------------------------------------- | --------------------------------------------------------------------------------------- |
+| File not visible after upload        | SharePoint indexing delay                   | Wait up to 5 minutes and refresh the asset record                                       |
+| Upload appears to hang               | Large file size or slow connection          | Allow up to 30 seconds; do not close the tab or navigate away                           |
+| File not appearing after 10+ minutes | SharePoint misconfiguration or upload error | Contact your SHIELD administrator to verify SharePoint directory settings               |
+| Wrong file attached                  | File selected in error                      | Delete the attachment from the asset record and repeat the upload with the correct file |
+

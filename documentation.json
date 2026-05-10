@@ -101,6 +101,74 @@
                     "group": "IDMS",
                     "pages": [
                       {
+                        "title": "Delete CML",
+                        "path": "delete-cml"
+                      },
+                      {
+                        "title": "Edit CML",
+                        "path": "edit-cml"
+                      },
+                      {
+                        "title": "Add CML",
+                        "path": "add-cml"
+                      },
+                      {
+                        "title": "Delete Components",
+                        "path": "delete-components"
+                      },
+                      {
+                        "title": "Edit Components",
+                        "path": "edit-components"
+                      },
+                      {
+                        "title": "Add Components",
+                        "path": "add-components"
+                      },
+                      {
+                        "title": "Delete Inspectors",
+                        "path": "delete-inspectors"
+                      },
+                      {
+                        "title": "Edit Inspectors",
+                        "path": "edit-inspectors"
+                      },
+                      {
+                        "title": "Add Inspectors",
+                        "path": "add-inspectors"
+                      },
+                      {
+                        "title": "Remove Asset Attachment",
+                        "path": "remove-asset-attachment"
+                      },
+                      {
+                        "title": "Edit Asset File Attachment",
+                        "path": "edit-asset-file-attachment"
+                      },
+                      {
+                        "title": "View Asset File Attachment",
+                        "path": "view-asset-file-attachment"
+                      },
+                      {
+                        "title": "Attach File to Asset",
+                        "path": "attach-file-to-asset"
+                      },
+                      {
+                        "title": "Upload Asset File Attachment",
+                        "path": "upload-asset-file-attachment"
+                      },
+                      {
+                        "title": "Complete Asset Import Template",
+                        "path": "complete-asset-import-template"
+                      },
+                      {
+                        "title": "Generate Asset Import Template",
+                        "path": "generate-asset-import-template"
+                      },
+                      {
+                        "title": "Search Assets",
+                        "path": "search-assets"
+                      },
+                      {
                         "title": "Create Units",
                         "path": "help-center/guides/setup-project"
                       },

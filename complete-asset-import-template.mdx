@@ -1,0 +1,135 @@
+---
+title: Complete Asset Import Template
+description: >-
+  Fill out and upload a completed SHIELD asset import template to create or
+  update equipment records in bulk.
+---
+## Overview
+
+Once you have generated the asset import template, this guide walks you through completing the data, validating it, and uploading it into SHIELD. The import process includes built-in validation that flags new records, updates, and errors before any data is written to the database.
+
+<Callout kind="tip" collapsed="false">
+  Complete and validate one asset type at a time. SHIELD reviews each worksheet independently — working through them one by one reduces the chance of missing errors.
+</Callout>
+
+---
+
+## Part 1 — Complete the Template in Excel
+
+<Steps>
+  <Step title="Fill In the Required Data" title-type="p">
+    Open the generated template and begin entering asset data row by row. Each row represents one asset record. Work within the pre-formatted rows to ensure data validation rules are applied correctly.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-03-18/c3d5580a-0a39-45b1-8a3b-658d5a0b1864/user_cropped_screenshot_c29f1f9e910347fbab44f95af7266340_text_export.jpeg" width="859" height="481" alt="Fill in asset data in the template" />
+  </Step>
+
+  <Step title="Follow Column Header Instructions" title-type="p">
+    Each column header contains a tooltip or label describing the field and the data format expected. Use the color coding to prioritize your data entry:
+
+    - 🟠 **Orange header** — field is **required**. The row will fail validation if left blank.
+
+    - 🔵 **Blue header** — field is **optional**. Leave blank if not applicable.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/aaa05305-a1b9-4f65-96d5-0c01d81078bd/user_cropped_screenshot_c5d5c5a84eb34472aae0a513e8772dda_text_export.jpeg" width="859" height="481" alt="Column header color coding — orange required, blue optional" />
+  </Step>
+
+  <Step title="Use Dropdown Lists for Validated Fields" title-type="p">
+    Some fields are restricted to values configured in your company's SHIELD database — for example, insulation type, corrosion allowance categories, or equipment class. These fields display a **dropdown list**. Always select from the dropdown rather than typing a value manually to avoid validation errors on import.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/0a3fecb4-8692-40bb-9b64-c9f63410c910/user_cropped_screenshot_4fc0b871269948d2ad61539a22c6ddd2_text_export.jpeg" width="860" height="481" alt="Select from dropdown lists for validated fields" />
+  </Step>
+
+  <Step title="Save the Completed File" title-type="p">
+    When all rows are complete, save the file using **Ctrl+S** (Windows) or **Cmd+S** (Mac). Keep the original filename and file format — do not save as CSV or change the extension from `.xlsx`.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/755da72c-c034-4d99-8176-c6c7cb2088e6/user_cropped_screenshot_10b4ef9bd27240a88c832d11621f809b_text_export.jpeg" width="859" height="480" alt="Save the completed template file" />
+  </Step>
+
+  <Step title="Close the File Before Importing" title-type="p">
+    **Close the Excel file completely before returning to SHIELD.** The file must not be open or locked by Excel during the import process. An open file may cause the upload to fail or result in incomplete data being read.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/152ec598-ed95-4412-842f-1577a6b966b6/user_cropped_screenshot_f1c96e120edd49e0b00d298c9b900867_text_export.jpeg" width="860" height="480" alt="Close the file before importing" />
+  </Step>
+</Steps>
+
+---
+
+## Part 2 — Import the Template into SHIELD
+
+<Steps>
+  <Step title="Return to SHIELD and Open Import/Export" title-type="p">
+    Navigate back to the **Assets** page in SHIELD and click the **Import/Export** icon in the toolbar to reopen the import panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/5502bd05-dc94-4608-882a-4795a468bd20/user_cropped_screenshot_0d178e3db38e46bfb780ef00bc435718_text_export.jpeg" width="859" height="480" alt="Click the Import/Export icon in SHIELD" />
+  </Step>
+
+  <Step title="Select Import" title-type="p">
+    In the panel, click **Import** to begin the file upload workflow.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/04ffd4ca-9534-4c1f-b8cb-0eee1771b0b6/user_cropped_screenshot_41f7a76317f84da89523df028c04e9ba_text_export.jpeg" width="859" height="480" alt="Select Import" />
+  </Step>
+
+  <Step title="Click Choose File" title-type="p">
+    Click **Choose File** to open your system's file browser and locate the completed template file you saved in Part 1.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/05dba14c-0d54-4f78-a0ba-35274f0902ba/user_cropped_screenshot_37beba41aa9d4e94bd82820649aa8669_text_export.jpeg" width="859" height="480" alt="Click Choose File" />
+  </Step>
+
+  <Step title="Select the Template File" title-type="p">
+    Browse to the location where you saved the file and click on it to select it.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/072137b7-5f55-404e-9509-1fce9cb8f193/user_cropped_screenshot_5dce99f630c94e81ae51e5522f6b8bbb_text_export.jpeg" width="859" height="480" alt="Select the template file" />
+  </Step>
+
+  <Step title="Click Open to Load the File" title-type="p">
+    Click **Open** to upload the file into SHIELD. The system will read the workbook and display each worksheet as a selectable tab across the top of the import window.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/42af9789-3bd0-4345-945c-ff8d4360d0f7/user_cropped_screenshot_8f4cde7a7b0e40d0bc2a65402a88a667_text_export.jpeg" width="859" height="481" alt="Click Open to upload the file" />
+  </Step>
+
+  <Step title="Review Worksheets by Asset Type" title-type="p">
+    Once loaded, switch between asset type worksheets using the **tab names along the top** of the import window. Review each sheet's data before proceeding to validation.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/83197bb0-3f37-444f-b3a7-91dc6b56bbe1/user_cropped_screenshot_8fae6bc2b4794ef9945d090b7aa0729e_text_export.jpeg" width="859" height="480" alt="Review worksheets by asset type" />
+  </Step>
+
+  <Step title="Review Row-Level Validation Results" title-type="p">
+    SHIELD automatically validates each data row and highlights it based on status. **All red rows must be resolved before the import can proceed.**
+
+    | Color         | Meaning                                 | Action Required                                         |
+    | ------------- | --------------------------------------- | ------------------------------------------------------- |
+    | 🟢 **Green**  | New valid record — ready to import      | None                                                    |
+    | 🟠 **Orange** | Existing record — will be updated       | Review changes before importing                         |
+    | 🔴 **Red**    | Validation failure — cannot be imported | Fix the data in Excel or delete the row, then re-upload |
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-07-26/1a65011c-d0d4-4740-8b09-05b38ba3405c/user_cropped_screenshot_4c0243df450b4b3cb45f0d67af065dd8_text_export.jpeg" width="859" height="481" alt="Row color validation — green new, orange update, red error" />
+  </Step>
+
+  <Step title="Click Upload Valid Rows" title-type="p">
+    Once all rows are green or orange (no red rows remain), click **Upload Valid Rows**. SHIELD will write the data to the database and refresh the import view.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/2cf629ad-c563-4685-9645-18f29d41c62e/screenshot_b86c020be8ce472b9cf3c2ce5606f4cb_text_export.jpeg" width="859" height="481" alt="Click Upload Valid Rows" />
+  </Step>
+
+  <Step title="Confirm Import Success and Repeat for Each Asset Type" title-type="p">
+    After the refresh, successfully imported rows will appear **orange** — confirming the asset now exists in the database. Switch to the next asset type worksheet and repeat the review and upload process until all asset types have been imported.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/1fba4415-c71c-4356-9a07-3bb117687aa7/screenshot_a672f9d22aef43d880802114bcae3ba5_text_export.jpeg" width="859" height="481" alt="Imported rows shown in orange — asset exists in database" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                             | Cause                                                  | Fix                                                                     |
+| ----------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Rows highlighted red after upload   | Required field missing or invalid value entered        | Return to Excel, correct the flagged fields, save, close, and re-upload |
+| Dropdown value not accepted         | Value typed manually instead of selected               | Reopen the template, use the dropdown to select the correct value       |
+| Orange rows after upload            | Records already exist — import treated them as updates | Expected behavior; confirm the changes are correct                      |
+| Worksheet tab not visible in SHIELD | Asset type not included in the generated template      | Regenerate the template with the missing asset type selected            |
+
+<Callout kind="warning" collapsed="false">
+  If red rows remain after corrections, the entire worksheet is blocked from importing. Every row on a worksheet must be green or orange before **Upload Valid Rows** becomes available for that sheet.
+</Callout>
+

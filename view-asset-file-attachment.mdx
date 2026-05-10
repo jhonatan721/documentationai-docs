@@ -1,0 +1,90 @@
+---
+title: View Asset File Attachments
+description: >-
+  Open and view files attached to an asset record in SHIELD. Behavior varies by
+  file type — PDFs open in the browser, Office files open in your desktop
+  application, and other formats are downloaded.
+---
+## Overview
+
+SHIELD opens attached files in different ways depending on the file type. Understanding how each file type behaves helps you know what to expect before clicking View — and how to handle first-time browser permission prompts.
+
+| File Type                    | How It Opens                                       |
+| ---------------------------- | -------------------------------------------------- |
+| **PDF, images**              | Opens in a new browser tab                         |
+| **Excel, Word, PowerPoint**  | Opens in your locally installed Office application |
+| **Other formats (e.g. DWG)** | Downloads to your computer for opening locally     |
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open the Asset Info Edit Panel" title-type="p">
+    Navigate to the asset whose attachments you want to view. Click the **asset info edit button** to open the asset detail panel where attachments are listed.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/55bb852e-0c76-45c2-a8fe-2f17d3232f07/user_cropped_screenshot_4872aa895de54ef2843a84e6658b4189_text_export.jpeg" width="859" height="480" alt="Open the asset info edit panel" />
+  </Step>
+
+  <Step title="Hover Over the File and Click the View Icon" title-type="p">
+    Scroll to the attachments section at the bottom of the panel. Hover over the file you want to open — the **View icon** will appear. Click it to open the file. The description label next to each attachment helps you identify the correct file before opening.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/d8b4bd2f-9dfe-4e8c-8655-4b92136b3134/user_cropped_screenshot_d917d9d05f5d4c639891096e2570c0de_text_export.jpeg" width="860" height="481" alt="Hover over the file and click the View icon" />
+  </Step>
+
+  <Step title="Browser-Compatible Files Open in a New Tab" title-type="p">
+    Files that your browser can render natively — such as **PDFs and images** — will open automatically in a new browser tab. No additional software or permissions are required.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/6fc7c88a-5e57-4907-bad3-74edc3892d56/user_cropped_screenshot_1b112c64861a45299a6efa59ce9bee08_text_export.jpeg" width="859" height="480" alt="PDF opens in a new browser tab" />
+  </Step>
+
+  <Step title="Microsoft Office Files Open in Your Desktop Application" title-type="p">
+    **Excel, Word, and PowerPoint** files are opened directly in your locally installed Office application. SHIELD triggers the handoff from the browser to the desktop app automatically — the file does not need to be downloaded manually first.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/83b0727b-21d5-448e-b4dc-b5e8c326a4db/user_cropped_screenshot_73ec6721d67f4eb9ba68b19507592fdf_text_export.jpeg" width="860" height="481" alt="Office file opens in desktop application" />
+  </Step>
+
+  <Step title="Allow Browser Permission to Open Desktop Applications" title-type="p">
+    The first time you open an Office file, your browser may display a prompt asking permission to launch a locally installed program. Click **Always Allow** to prevent this prompt from appearing on every subsequent file open. This is a one-time browser setting per machine.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/e5a51570-b018-434a-957d-a8725e0010a3/user_cropped_screenshot_2e477a93f995447580832b1f6021ccd6_text_export.jpeg" width="860" height="480" alt="Click Always Allow on the browser permission prompt" />
+  </Step>
+
+  <Step title="Edit and Save Directly from SharePoint" title-type="p">
+    Once open in your desktop Office application, the file is loaded directly from SharePoint. This means **multiple users can open and edit the file simultaneously** — edits are saved back to SharePoint in real time and the updated version is immediately reflected for all viewers. There is no need to re-upload after making changes.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/2ba4f91e-223f-4b98-bb00-5c8837d115c0/user_cropped_screenshot_c886e4c24158481cbd19c093ac95268e_text_export.jpeg" width="859" height="481" alt="File open in desktop with SharePoint co-authoring enabled" />
+  </Step>
+
+  <Step title="Other File Types Are Downloaded for Local Opening" title-type="p">
+    If the file is neither browser-renderable nor a Microsoft Office format — for example, **AutoCAD DWG files, specialized engineering formats, or compressed archives** — SHIELD will trigger a browser download. Once downloaded, open the file using the appropriate locally installed application on your computer.
+  </Step>
+</Steps>
+
+---
+
+## File Behavior Reference
+
+| File Format            | Opens In                   | Edits Saved To                              |
+| ---------------------- | -------------------------- | ------------------------------------------- |
+| PDF                    | New browser tab            | N/A — view only in browser                  |
+| PNG, JPG, GIF          | New browser tab            | N/A — view only in browser                  |
+| XLSX, DOCX, PPTX       | Desktop Office application | SharePoint — updates live                   |
+| DWG, and other formats | Downloaded to computer     | Local copy only — must re-attach if updated |
+
+<Callout kind="warning" collapsed="false">
+  If you download and edit a non-Office file locally, your changes are **not** automatically synced back to SHIELD or SharePoint. You must re-attach the updated file to the asset record manually.
+</Callout>
+
+---
+
+## Troubleshooting
+
+| Symptom                                             | Cause                                          | Fix                                                                   |
+| --------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------------- |
+| View icon not appearing                             | Not hovering directly over the file row        | Move the cursor over the attachment row — the icon appears on hover   |
+| Browser keeps prompting permission for Office files | "Always Allow" was not selected                | Click **Always Allow** on the next prompt to suppress future requests |
+| Office file opens as read-only                      | File opened before SharePoint finished syncing | Close and reopen the file after a few seconds                         |
+| File not found or broken link                       | File was moved or deleted in SharePoint        | Contact your SharePoint administrator to restore or re-map the file   |
+| DWG file won't open after download                  | No compatible application installed locally    | Install a DWG viewer such as AutoCAD or Autodesk DWG TrueView         |
+

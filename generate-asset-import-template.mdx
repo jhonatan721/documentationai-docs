@@ -1,0 +1,78 @@
+---
+title: Generate Assets Import Template
+description: >-
+  Download a pre-formatted Excel template from SHIELD to prepare and import
+  asset data for one or more equipment types.
+---
+## Overview
+
+The Assets Import Template is a pre-formatted Excel file generated directly from SHIELD. It includes the correct column structure, dropdown validations, and row formatting for each asset type you select—ensuring your data is import-ready before you upload it.
+
+<Callout kind="tip" collapsed="false">
+  Generate the template **after** confirming your site scope and asset types. The template is scoped to the equipment categories you select, so choosing the right types upfront avoids having to regenerate.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Click the Import/Export Icon" title-type="p">
+    From the Assets page, locate and click the **Import/Export** icon in the toolbar. This opens the import and export options panel for the Assets module.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/b8b16af7-2a5a-4b7c-a954-a13dfb6f9e6d/user_cropped_screenshot_a4ff25e6a4564cab895cd96e5d651f71_text_export.jpeg" width="859" height="480" alt="Click the Import/Export icon" />
+  </Step>
+
+  <Step title="Click Generate Template" title-type="p">
+    In the panel that opens, click **Generate Template**. This starts the template configuration workflow where you select which asset types and row counts to include.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/952a6ebb-f4a3-4d8d-84ff-df214af59043/user_cropped_screenshot_620ad984669e4bf98e77d8bdaa5df2b9_text_export.jpeg" width="859" height="480" alt="Click Generate Template" />
+  </Step>
+
+  <Step title="Select Asset Types to Include" title-type="p">
+    Check the boxes next to each **asset type** you want to import — for example, piping, pressure vessels, heat exchangers, or storage tanks. Only the types you select will have dedicated sheets and column formatting in the generated template.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/c7442c4f-c9de-4b04-b497-8ed772803bb2/user_cropped_screenshot_ac56f6e87546463d9b9ace28cae03434_text_export.jpeg" width="860" height="480" alt="Check asset type boxes" />
+  </Step>
+
+  <Step title="Set the Maximum Row Count per Asset Type" title-type="p">
+    For each selected asset type, choose the **maximum number of rows** you plan to import in a single batch. This number determines how many rows are pre-formatted with data validation in the template. Set this to match or slightly exceed your expected record count — rows beyond this limit will not have validation applied.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/9cdbf966-f2ee-47af-8190-95a46bb260a6/user_cropped_screenshot_0a50845e25874e0984fd7fe9c7703d98_text_export.jpeg" width="859" height="480" alt="Set maximum row count" />
+  </Step>
+
+  <Step title="Click Generate Excel Template" title-type="p">
+    Click **Generate Excel Template** to build the file based on your selections. SHIELD will compile the template with the correct headers, sheet tabs, and pre-applied validation for each asset type.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/3093097a-d39f-4c7d-a799-494bfbc268e9/user_cropped_screenshot_7019e34fa0c046c1973e2d47f0d09aff_text_export.jpeg" width="859" height="481" alt="Click Generate Excel Template" />
+  </Step>
+
+  <Step title="Open the Downloaded Template File" title-type="p">
+    The template will download automatically to your browser's default download location. Locate the file and open it in Microsoft Excel to begin populating your asset data.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/8929a405-0dc5-4693-bcf0-c850ed152a78/user_cropped_screenshot_5756f9be67504798a8b59a54afeb2a0c_text_export.jpeg" width="859" height="481" alt="Open the downloaded template file" />
+  </Step>
+
+  <Step title="Enable Editing in Excel" title-type="p">
+    When the file opens, Excel may display a **Protected View** banner. Click **Enable Editing** to unlock the file for data entry. This is required before you can enter asset data into the template.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2022-12-29/307e8260-75fa-419d-970c-5367f567fb9e/user_cropped_screenshot_718256053fd049aa9c8bc876de13a39a_text_export.jpeg" width="860" height="480" alt="Click Enable Editing in Excel" />
+  </Step>
+</Steps>
+
+---
+
+<Callout kind="warning" collapsed="false">
+  Do not add, remove, or rename column headers in the template. SHIELD's import process maps data by column name — any changes will cause import errors or misaligned data.
+</Callout>
+
+---
+
+## Troubleshooting
+
+| Symptom                           | Cause                                     | Fix                                                                                  |
+| --------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------ |
+| Template downloads but won't open | File blocked by browser or antivirus      | Check your downloads folder and allow the file if prompted by your security software |
+| Asset type missing from template  | Type was not checked during configuration | Regenerate the template and select the missing asset type                            |
+| Enable Editing not visible        | File already in editing mode              | No action needed — you can begin entering data directly                              |
+

@@ -1,0 +1,101 @@
+---
+title: Create Components
+description: >-
+  Add components to an asset in SHIELD to define the physical elements used for
+  corrosion rate analysis, remaining life calculations, and inspection planning.
+---
+## Overview
+
+Components represent the individual physical elements of an asset — such as pipe segments, shell courses, or nozzles — that are tracked for wall thickness, corrosion rate, and remaining life. Each component requires material and dimensional data so SHIELD can calculate the **minimum required wall thickness** automatically on save.
+
+<Callout kind="tip" collapsed="false">
+  Component types available depend on the asset type selected. Ensure you are working on the correct asset before adding components — the available options will differ between piping, pressure vessels, storage tanks, and other equipment classes.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset" title-type="p">
+    Go to the **Assets** module and open the asset you want to add components to. Confirm you are on the correct asset and that your site and scope filters are set appropriately.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/b9e6af9b-d522-4156-8f3f-91b9b60e2e2b/user_cropped_screenshot_8c0fcb0e8f6143dbbcdae220fcc229bc_text_export.jpeg" width="859" height="480" alt="Navigate to the asset" />
+  </Step>
+
+  <Step title="Click the Edit Button on the Components Header" title-type="p">
+    Locate the **Components** section on the asset record and click its **edit button** to enter components editing mode. This unlocks the components table for new entries and modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/e52725ac-8370-4111-8708-20f94955f047/user_cropped_screenshot_d6a2e28301fe4c1ea8086f2489743e86_text_export.jpeg" width="860" height="481" alt="Click the edit button on the Components header" />
+  </Step>
+
+  <Step title="Click the Add Icon on the Components Table Header" title-type="p">
+    Click the **Add icon** in the components table header to open a new component entry row. Each click adds one new component — repeat this step for each component you need to add to the asset.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/9cf692c1-29ea-42e3-9c17-6f131331dcf8/user_cropped_screenshot_aada7db8e8744d0fa788ecc7441a4617_text_export.jpeg" width="859" height="480" alt="Click the Add icon on the Components table header" />
+  </Step>
+
+  <Step title="Enter the Component Name and Select the Component Type" title-type="p">
+    Type a descriptive **component name** (e.g., *"Shell Course 1"*, *"Inlet Nozzle N1"*) and select the appropriate **component type** from the dropdown. Component types are filtered based on the asset type — only valid types for the current asset class will be available.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/7b1f3f1a-6bf9-45d3-a2f0-6687312d9dfb/user_cropped_screenshot_0e730f3eb10d4968b5c46df6b62c5a5a_text_export.jpeg" width="860" height="481" alt="Enter component name and select component type" />
+  </Step>
+
+  <Step title="Select the Material Specification" title-type="p">
+    Choose the **material specification** for the component from the dropdown list — for example, *SA-106 Gr. B* for carbon steel piping. The material spec is used in minimum wall thickness calculations, so accuracy here is essential.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/bc3b882f-f3f1-4aa2-b137-4db8e4735eeb/user_cropped_screenshot_e211d47b66b44c57941100d021fab9c1_text_export.jpeg" width="860" height="481" alt="Select material specification" />
+  </Step>
+
+  <Step title="Enter the Diameter" title-type="p">
+    Enter the **outside or nominal diameter** of the component in the appropriate unit of measure. This value is used alongside wall thickness and material data in corrosion rate and remaining life calculations.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/9a7138b2-207c-4269-95ba-88768c1beb11/user_cropped_screenshot_060a325b4a744de0982f66d4da23d118_text_export.jpeg" width="859" height="481" alt="Enter the component diameter" />
+  </Step>
+
+  <Step title="Enter the Nominal Thickness" title-type="p">
+    Enter the **nominal (original design) wall thickness** of the component. This is the baseline thickness from which corrosion loss and remaining life are measured over time.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/8fd604ee-5331-4f92-ae36-48aa226e56dd/user_cropped_screenshot_de74b588731245bc90fbb1217b462467_text_export.jpeg" width="860" height="481" alt="Enter the nominal wall thickness" />
+  </Step>
+
+  <Step title="Enter the Joint or Weld Efficiency" title-type="p">
+    Enter the **joint or weld efficiency factor** applicable to this component (e.g., *1.0* for seamless, *0.85* for ERW). This value is factored into the minimum required wall thickness calculation per applicable design code.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/98748cc8-7f6a-4f0b-8b4f-0bbf92cbc5d6/screenshot_0a76aba264af4fae88c83cf28c70f073_text_export.jpeg" width="860" height="481" alt="Enter joint or weld efficiency" />
+  </Step>
+
+  <Step title="Save and Review the Calculated Minimum Thickness" title-type="p">
+    Click **Save**. Once all required fields are complete, SHIELD will automatically calculate the **minimum required wall thickness** for the component and display it on the record.
+
+    If the calculated minimum does not reflect your engineering requirements — for example, if a higher corrosion allowance applies — enter an override value in the **User Min Wall** field before or after saving.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-16/b5b9f6f9-5c0d-4820-923b-b4c151cf385c/user_cropped_screenshot_1e373553dc754d5ca7245120d6ab9c98_text_export.jpeg" width="860" height="481" alt="Save and review the calculated minimum wall thickness" />
+  </Step>
+</Steps>
+
+---
+
+## Field Reference
+
+| Field                       | Description                                        | Required   |
+| --------------------------- | -------------------------------------------------- | ---------- |
+| **Component Name**          | Descriptive identifier for the component           | ✅ Yes      |
+| **Component Type**          | Physical classification — filtered by asset type   | ✅ Yes      |
+| **Material Spec**           | Design material specification (e.g., SA-106 Gr. B) | ✅ Yes      |
+| **Diameter**                | Outside or nominal diameter in configured units    | ✅ Yes      |
+| **Nominal Thickness**       | Original design wall thickness                     | ✅ Yes      |
+| **Joint / Weld Efficiency** | Weld joint factor per design code (0.0–1.0)        | ✅ Yes      |
+| **User Min Wall**           | Engineering override for minimum wall thickness    | ⬜ Optional |
+
+---
+
+## Troubleshooting
+
+| Symptom                                      | Cause                                                 | Fix                                                                                      |
+| -------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Component type not available in dropdown     | Asset type does not support that component class      | Verify the correct asset type is assigned to the asset                                   |
+| Minimum thickness not calculating after save | One or more required fields are incomplete            | Check all required fields are populated — all must be present for the calculation to run |
+| Material spec not in the list                | Spec not configured in your company's SHIELD database | Contact your administrator to add the material specification to the system lookup data   |
+| User Min Wall not accepting input            | Field may be locked until initial save completes      | Save the component first, then re-open to enter the override value                       |
+

@@ -1,0 +1,46 @@
+---
+title: Remove Asset Attachment
+description: Remove a file attachment from an asset record in SHIELD.
+---
+## Overview
+
+This guide covers removing a file attachment link from an asset record. Removing an attachment **only unlinks the file from the asset in SHIELD** — the original file in SharePoint is not deleted.
+
+<Callout kind="warning" collapsed="false">
+  Removing an attachment cannot be undone. If the file needs to be re-associated with the asset after removal, you will need to re-attach it manually using [Attach File to Assets](/shield-attach-file-to-assets) or [Upload Asset File Attachment](/shield-upload-asset-attachment).
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Open the Asset Info Edit Panel" title-type="p">
+    Navigate to the asset with the attachment you want to remove. Click the **asset info edit button** to open the asset detail and editing panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/e260b7d6-4b9a-48c6-b482-773616aa2ff4/user_cropped_screenshot_eb52427382bd4e5980a568392b488262_text_export.jpeg" width="859" height="480" alt="Open the asset info edit panel" />
+  </Step>
+
+  <Step title="Click the Red Trash Icon Next to the Attachment" title-type="p">
+    Scroll to the attachments section at the bottom of the panel. Locate the attachment you want to remove and click the **red trash icon** next to it. The attachment will be marked for removal — it is not yet deleted until the asset record is saved in the next step.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/cf4e5b43-79db-4948-ace0-837f9a67a9e2/user_cropped_screenshot_86730773a2bf42fa9bc0d0683043e817_text_export.jpeg" width="860" height="481" alt="Click the red trash icon next to the attachment" />
+  </Step>
+
+  <Step title="Click Save to Finalize the Removal" title-type="p">
+    Click the main **Save** button to write the change to the asset record. The attachment will be removed from the asset and will no longer appear in the attachments list.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-01-03/3f4d258a-bb80-48a5-9805-3ac292fbc851/user_cropped_screenshot_7b12623f243a4a83bc100e1140f0aff2_text_export.jpeg" width="860" height="481" alt="Click Save to finalize the removal" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                              | Cause                                | Fix                                                                                                       |
+| ------------------------------------ | ------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Trash icon not visible               | Not hovering over the attachment row | Move the cursor directly over the row to reveal action icons                                              |
+| Attachment still showing after save  | Page not refreshed after save        | Refresh the asset record to confirm the removal                                                           |
+| Need to restore a removed attachment | Removal cannot be undone in SHIELD   | Re-attach the file from SharePoint using the [Attach File to Assets](/shield-attach-file-to-assets) guide |
+
