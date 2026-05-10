@@ -1,0 +1,61 @@
+---
+title: Delete CML
+description: >-
+  Permanently remove a Corrosion Measurement Location (CML) and all its
+  associated thickness history from an asset record in SHIELD.
+---
+## Overview
+
+Use this guide to delete a CML that is no longer needed. Deletion is permanent and removes the CML record along with **all historical thickness readings** associated with it. This directly affects the corrosion rate and remaining life calculations for the parent component.
+
+<Callout kind="warning" collapsed="false">
+  **Deleting a CML cannot be undone.** All thickness measurement history recorded against this CML will be permanently deleted. This data cannot be recovered after confirmation.
+
+  If you need to retain the measurement history, consider [editing the CML](/shield-edit-cml) to update its details rather than deleting it. If the CML needs to be moved to a different component, reassign it via [Edit CML](/shield-edit-cml) before proceeding.
+</Callout>
+
+---
+
+## Before You Delete
+
+| Check                                                  | Action if True                                           |
+| ------------------------------------------------------ | -------------------------------------------------------- |
+| CML has historical thickness readings you need to keep | Do not delete — edit or reassign the CML instead         |
+| CML is referenced in open inspection tasks             | Close or reassign those tasks before deleting            |
+| Deletion is needed to correct a data entry error       | Confirm no valid readings are attached before proceeding |
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset and Open CML Editing Mode" title-type="p">
+    Go to the asset containing the CML you want to delete. Click the **edit icon on the CMLs header** to enter CML editing mode and unlock the table.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/c6c0e562-dccc-431e-ab19-b76a835a2faa/user_cropped_screenshot_84df8cea04bc4f1d838f7ed9d712de21_text_export.jpeg" width="860" height="481" alt="Navigate to the asset and open CML editing mode" />
+  </Step>
+
+  <Step title="Click the Delete Icon for the CML" title-type="p">
+    Locate the CML you want to remove — confirm using the CML ID and description before proceeding. Click the **delete icon** for that row. A confirmation prompt will appear before the deletion is finalized.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/429a788f-17c2-43c6-bbf6-eeef5a4ade7b/user_cropped_screenshot_a6d52e6b108e4bffa72b50d9332bae28_text_export.jpeg" width="860" height="481" alt="Click the delete icon for the CML" />
+  </Step>
+
+  <Step title="Confirm the Deletion" title-type="p">
+    Review the confirmation prompt carefully. Clicking **Confirm** will permanently delete the CML and all associated thickness history. If you have not yet completed the checks above, click **Cancel** and do so before proceeding.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/d471625b-7c6f-4666-90f9-bbd3444b3100/user_cropped_screenshot_8d39ddb065d148be9ae10652c6628cae_text_export.jpeg" width="431" height="241" alt="Confirm the CML deletion" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                            | Cause                                                | Fix                                                                                         |
+| -------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Delete icon not visible                            | CML editing mode not activated                       | Click the edit icon on the CMLs section header first                                        |
+| CML still showing after deletion                   | Page not refreshed                                   | Refresh the asset record to confirm the CML has been removed                                |
+| Need to recover deleted thickness readings         | Deletion cannot be undone                            | Contact your administrator to confirm whether backup or audit log options are available     |
+| Corrosion rate changed unexpectedly after deletion | Thickness history removed from component calculation | Review remaining CML readings on the component to verify the calculated rate is still valid |
+

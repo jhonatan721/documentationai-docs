@@ -1,0 +1,54 @@
+---
+title: Edit TaskMaster Methods
+description: >-
+  Update the name or equipment type scope of an existing TaskMaster inspection
+  method in SHIELD.
+---
+## Overview
+
+Use this guide to edit an existing TaskMaster method — for example, to correct a method name, standardize terminology, or add and remove equipment type associations. Changes to a method's asset type scope take effect immediately and will update which schedules the method is available for.
+
+<Callout kind="warning" collapsed="false">
+  Changing a **method name** will update how it appears on all existing TaskMaster schedules and generated tasks that reference it. Confirm the new name aligns with your organization's standard terminology before saving.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Methods Menu and Select the Method to Edit" title-type="p">
+    Go to **Admin Settings → TaskMaster → Methods** to open the Methods list. Locate the method you want to update and click on it to open its edit form. If you need navigation help, see [Accessing TaskMaster Methods Menu](/shield-taskmaster-methods-menu).
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/5140960b-c9b9-4170-8e28-2c82f283b630/user_cropped_screenshot_a312a2169a1341b68c549f77267c5881_text_export.jpeg" width="1719" height="962" alt="Navigate to Methods menu and select the method to edit" />
+  </Step>
+
+  <Step title="Edit the Method Name if Required" title-type="p">
+    Update the method name as needed. Use your organization's standard inspection terminology — for example, *"Ultrasonic Thickness (UT)"* or *"Visual Inspection (VT)"* — to ensure consistency across schedules, tasks, and reports.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/7199d04c-8c47-4d56-aa54-bc0686d2670c/ascreenshot_a4fad087a57a4446a3d77066ccf4f68c_text_export.jpeg" width="1720" height="961" alt="Edit the method name" />
+  </Step>
+
+  <Step title="Edit Applicable Equipment and Asset Types if Required" title-type="p">
+    Add or remove **equipment and asset type** associations as needed. The method will only be available in schedule configuration for the asset types selected here. If a type is removed, the method will no longer appear as an option when scheduling inspections for that asset class.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/9b3deeed-ff8f-42eb-9e58-9d091a0c31d6/ascreenshot_626f182184b74a4b8558e196c6035909_text_export.jpeg" width="1720" height="961" alt="Edit applicable equipment and asset types" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to apply the changes. Updated method name and asset type scope take effect immediately across TaskMaster schedule configuration.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/7ed162fc-6e33-4a0b-b120-d2aa23c3b93c/ascreenshot_42c0e4a6909742b8aff17ea219c2bf75_text_export.jpeg" width="1720" height="961" alt="Click Save to save the method edits" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                                    | Cause                          | Fix                                                                           |
+| ---------------------------------------------------------- | ------------------------------ | ----------------------------------------------------------------------------- |
+| Method not visible on existing schedules after name change | Page or schedule not refreshed | Refresh the schedule view to see the updated method name                      |
+| Method missing from schedule configuration after edit      | Asset type removed during edit | Re-edit the method and re-add the required asset type                         |
+| Edit form not opening                                      | Insufficient admin permissions | Contact your SHIELD administrator to confirm you have TaskMaster admin access |
+

@@ -1,0 +1,72 @@
+---
+title: Inactivate/Activate CML History
+description: >-
+  Exclude a specific CML thickness reading from corrosion rate and remaining
+  life calculations in SHIELD without permanently deleting it.
+---
+## Overview
+
+Inactivating a CML history reading removes it from SHIELD's corrosion rate and remaining life calculations while **preserving the record** in the measurement history. This is the preferred approach when a reading is suspected to be erroneous, anomalous, or non-representative — it retains the data for audit traceability without allowing it to skew integrity calculations.
+
+<Callout kind="info" collapsed="false">
+  Inactivating a reading is **reversible**. The record remains in the CML history and can be reactivated at any time by toggling the active switch back on. This makes it a safer alternative to [deleting a CML history record](/shield-delete-cml) when you are uncertain whether the reading should be permanently removed.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the CMLs Section for the Asset" title-type="p">
+    Go to the **Assets** module and open the asset containing the CML reading you want to inactivate. Click the **edit icon on the CMLs header** to enter CML editing mode.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/7e12381a-e4fb-480c-9e27-50664d06ea06/user_cropped_screenshot_2c455a2daaa9441b8b8e4c5d98633236_text_export.jpeg" width="1146" height="640" alt="Navigate to the CMLs section for the asset" />
+  </Step>
+
+  <Step title="Expand the CML History Readings" title-type="p">
+    Click the **CML row** to expand it and reveal its measurement history. Locate the specific reading you want to inactivate — confirm the date, thickness value, and inspector to ensure you have the correct entry.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/142957c3-f065-4caf-8cef-8c6649e9f6df/user_cropped_screenshot_a43aced7da474f80a203eb60d3f13641_text_export.jpeg" width="983" height="549" alt="Expand the CML history readings" />
+  </Step>
+
+  <Step title="Click the Edit Icon for the Reading to Inactivate" title-type="p">
+    Click the **edit icon** on the specific history reading row you want to inactivate. This opens the reading's fields for editing including the active status toggle.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/1abf0815-8b59-4889-8fb0-3c7a318a6347/user_cropped_screenshot_ed1f017eb956482d963e903128d177b8_text_export.jpeg" width="860" height="481" alt="Click the edit icon for the CML reading" />
+  </Step>
+
+  <Step title="Toggle the Active Switch to Inactivate the Reading" title-type="p">
+    Click the **active toggle switch** to set the reading to inactive. The toggle will move to the off position, indicating the reading will be excluded from corrosion rate and remaining life calculations on save. The record itself is retained in the history.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/84d1f4ce-88a7-4e60-8644-e13b37e6fa7a/user_cropped_screenshot_11e1634d91634143ad233bf479926dd0_text_export.jpeg" width="860" height="481" alt="Toggle the active switch to inactivate the reading" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to apply the change. SHIELD will immediately recalculate the corrosion rate and remaining life for the parent component excluding the inactivated reading. Review the updated values to confirm they reflect the expected integrity trend.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/9599ba89-890c-4908-a22d-d31b1d3fc32e/user_cropped_screenshot_45876476001a41c3ba01def331c6212c_text_export.jpeg" width="860" height="481" alt="Click Save to apply the inactivation" />
+  </Step>
+</Steps>
+
+---
+
+## Inactivate vs. Delete
+
+| Action         | Reading Retained | Reversible | Affects Calculations                  |
+| -------------- | ---------------- | ---------- | ------------------------------------- |
+| **Inactivate** | ✅ Yes            | ✅ Yes      | Excluded from rate and remaining life |
+| **Delete**     | ❌ No             | ❌ No       | Permanently removed from all history  |
+
+Use **inactivate** when you want to exclude a reading from calculations but may need to review or restore it later. Use **delete** only when the record has no audit or historical value and should be permanently removed.
+
+---
+
+## Troubleshooting
+
+| Symptom                                     | Cause                                            | Fix                                                                                            |
+| ------------------------------------------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| Edit icon not visible on history row        | CML editing mode not activated                   | Click the edit icon on the CMLs section header first, then expand the CML row                  |
+| Active toggle not visible                   | Reading fields not fully open                    | Ensure the edit icon was clicked on the history row, not the CML row itself                    |
+| Corrosion rate unchanged after inactivation | Inactivated reading was not influencing the rate | Check whether the reading fell outside the active calculation window or was already an outlier |
+| Need to reactivate a reading                | Toggle was set to inactive in error              | Repeat this process and toggle the active switch back to on, then save                         |
+

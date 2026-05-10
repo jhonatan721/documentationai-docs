@@ -101,6 +101,42 @@
                     "group": "IDMS",
                     "pages": [
                       {
+                        "title": "View Task Master Tasks",
+                        "path": "view-task-master-tasks"
+                      },
+                      {
+                        "title": "Edit Task Master Method",
+                        "path": "edit-task-master-method"
+                      },
+                      {
+                        "title": "Add Task Master Methods",
+                        "path": "add-task-master-methods"
+                      },
+                      {
+                        "title": "View Task Master Methods",
+                        "path": "view-task-master-methods"
+                      },
+                      {
+                        "title": "Inactivate/Activate CML",
+                        "path": "inactivate/activate-cml"
+                      },
+                      {
+                        "title": "Inactivate/Activate CML History",
+                        "path": "inactivate/activate-cml-history"
+                      },
+                      {
+                        "title": "Delete CML History",
+                        "path": "delete-cml-history"
+                      },
+                      {
+                        "title": "Edit CML History",
+                        "path": "edit-cml-history"
+                      },
+                      {
+                        "title": "Add CML History",
+                        "path": "add-cml-history"
+                      },
+                      {
                         "title": "Delete CML",
                         "path": "delete-cml"
                       },
@@ -192,7 +228,12 @@
                   },
                   {
                     "group": "RBI",
-                    "pages": []
+                    "pages": [
+                      {
+                        "title": "Recalculate RBI and Tasks",
+                        "path": "recalculate-rbi-and-tasks"
+                      }
+                    ]
                   }
                 ]
               }

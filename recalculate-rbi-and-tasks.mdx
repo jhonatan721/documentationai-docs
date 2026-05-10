@@ -1,0 +1,106 @@
+---
+title: Recalculate RBI and Tasks
+description: >-
+  Trigger a recalculation of Risk-Based Inspection assessments and regenerate
+  TaskMaster tasks for a unit in SHIELD after data changes.
+---
+## Overview
+
+Recalculating RBI and tasks is necessary after changes that affect risk rankings or inspection intervals — such as new inspection data, updated process conditions, revised IOW limits, or modified equipment records. The process runs in two parts:
+
+1. **Calculate Risk Assessment** — updates the RBI risk rankings for assets in the selected scope
+
+2. **Recalculate the Unit** — regenerates TaskMaster tasks based on the updated RBI results
+
+<Callout kind="warning" collapsed="false">
+  Recalculating a unit will **regenerate inspection tasks** based on current RBI results. Existing open tasks may be updated or superseded. Review the task queue after recalculation to confirm task dates, frequencies, and assignments are correct before distributing work.
+</Callout>
+
+---
+
+## Part 1 — Calculate Risk Assessment
+
+<Steps>
+  <Step title="Navigate to RBI" title-type="p">
+    Click **RBI** in the main SHIELD navigation to open the Risk-Based Inspection module. Confirm your site and scope filters are set to the correct context before proceeding.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/849d4780-b2d5-4beb-9422-533ce27dd113/ascreenshot_84cd18b1dc3847e8a0ce38252b30f796_text_export.jpeg" width="859" height="481" alt="Click RBI in the main navigation" />
+  </Step>
+
+  <Step title="Click Calculate Risk Assessment" title-type="p">
+    Click **Calculate Risk Assessment** to initiate the risk recalculation for the assets in your current scope. This updates probability and consequence of failure values based on the latest equipment data, inspection history, and process conditions.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/07da21e0-901b-45c8-ac17-5a2af2ae962c/ascreenshot_53681ce9bbe348aab27206ec53cdfd96_text_export.jpeg" width="859" height="481" alt="Click Calculate Risk Assessment" />
+  </Step>
+
+  <Step title="Confirm the Calculation" title-type="p">
+    Click to confirm and run the risk assessment calculation. SHIELD will process the current data and update RBI risk rankings for all assets within the selected scope.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/799db4d1-50c2-4f9b-b479-582545501b4c/ascreenshot_f22a8e0948144dc2a62586681bf1ea37_text_export.jpeg" width="859" height="480" alt="Confirm the risk assessment calculation" />
+  </Step>
+</Steps>
+
+---
+
+## Part 2 — Recalculate the Unit and Regenerate Tasks
+
+<Callout kind="info" collapsed="false">
+  If the unit is already configured and up to date, Step 4 (unit selection) can be skipped — proceed directly to selecting the unit for recalculation in Step 7.
+</Callout>
+
+<Steps>
+  <Step title="Select the Unit to Recalculate (if not already set)" title-type="p">
+    If the unit scope has not yet been configured, select the **unit** you want to recalculate at this point. This ensures the task regeneration in the following steps is scoped to the correct process unit.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/a5c19cc0-0c5e-439b-b90e-3cd065da175d/ascreenshot_101f4dbec88e4e0bbafc3b7b0f22d22e_text_export.jpeg" width="859" height="481" alt="Select the unit to recalculate" />
+  </Step>
+
+  <Step title="Click Admin" title-type="p">
+    Click **Admin** in the SHIELD navigation to open the administration settings panel.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/0aec80ea-321b-4bd2-98ac-267e3669565b/ascreenshot_777ddc304ff948788a7bf7ed1739a060_text_export.jpeg" width="859" height="481" alt="Click Admin" />
+  </Step>
+
+  <Step title="Click Units" title-type="p">
+    In the Admin panel, click **Units** to access the unit management screen where recalculation is triggered.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/f488c9b6-784d-4f12-ae4a-13412c828558/ascreenshot_b76c150b814240e5ad57a6098e0edf23_text_export.jpeg" width="859" height="480" alt="Click Units in Admin" />
+  </Step>
+
+  <Step title="Select the Unit" title-type="p">
+    Locate and select the **unit** you want to recalculate from the units list. This is the process unit whose RBI-driven tasks will be regenerated.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/6c106827-57cb-4fe3-ad50-bedc56aa93a9/ascreenshot_60ebba012819402599025856532470c9_text_export.jpeg" width="859" height="481" alt="Select the unit" />
+  </Step>
+
+  <Step title="Recalculate the Unit" title-type="p">
+    Click **Recalculate** for the selected unit. SHIELD will regenerate TaskMaster tasks based on the updated RBI risk rankings. Once complete, review the task queue for the unit to verify that inspection tasks, frequencies, and due dates reflect the recalculated risk profile.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-08-22/75f00b94-60aa-4c74-ac6a-f68df43b8c5e/ascreenshot_d21e7f502be540e1825a0dd19ecb4115_text_export.jpeg" width="860" height="480" alt="Click Recalculate for the unit" />
+  </Step>
+</Steps>
+
+---
+
+## When to Recalculate
+
+| Trigger                                                    | Recalculation Needed |
+| ---------------------------------------------------------- | -------------------- |
+| New thickness readings added to CML history                | ✅ Yes                |
+| Process conditions or IOW limits updated                   | ✅ Yes                |
+| Equipment records modified (material, thickness, diameter) | ✅ Yes                |
+| New assets added to an RBI-managed unit                    | ✅ Yes                |
+| Inspection completed and results recorded                  | ✅ Yes                |
+| No data changes since last calculation                     | ❌ Not required       |
+
+---
+
+## Troubleshooting
+
+| Symptom                                         | Cause                                   | Fix                                                                                  |
+| ----------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------ |
+| Risk rankings not updating after calculation    | Scope or unit filter not set correctly  | Confirm the correct site, area, and unit are selected before running the calculation |
+| Tasks not regenerating after unit recalculation | RBI calculation not completed first     | Always run Calculate Risk Assessment (Part 1) before recalculating the unit          |
+| Unexpected task changes after recalculation     | RBI risk rankings changed significantly | Review updated risk data on affected assets to confirm changes are expected          |
+| Recalculate button not available                | Insufficient admin permissions          | Contact your SHIELD administrator to confirm you have unit recalculation access      |
+

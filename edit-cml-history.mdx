@@ -1,0 +1,49 @@
+---
+title: Edit CML History
+description: >-
+  Correct or update an existing thickness measurement reading in a CML's history
+  in SHIELD.
+---
+## Overview
+
+Use this guide to edit an existing CML history reading — for example, to correct a transcription error, update the inspection date, change the inspector, or revise measurement method details. Any change to the **measured thickness** or **inspection date** will trigger a recalculation of the CML's corrosion rate and remaining life.
+
+<Callout kind="warning" collapsed="false">
+  Editing a thickness reading or inspection date will update the CML's **corrosion rate and remaining life calculations** immediately on save. If the reading being corrected is part of a long history, verify that the recalculated values remain consistent with expected integrity trends before closing the record.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the CML History Reading and Click the Edit Icon" title-type="p">
+    Go to the asset, open CML editing mode by clicking the **edit icon on the CMLs header**, then click the CML row to expand its history. Locate the specific reading you want to correct and click its **edit icon** to open the fields for editing.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/0daea0f1-571e-49a6-8233-5e12aed722e4/user_cropped_screenshot_8b0f9d0f3ead42cc87240acd4f7ba6ef_text_export.jpeg" width="983" height="549" alt="Navigate to the CML history reading and click the edit icon" />
+  </Step>
+
+  <Step title="Update the Reading Data" title-type="p">
+    Edit the fields that require correction — such as inspection date, inspector, measured thickness, measurement method, or device information. Confirm the corrected values against your source data (field sheets, inspection reports) before saving to ensure the history record is accurate.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/d638c0a9-329a-465c-84ec-2e4fa31d90fe/user_cropped_screenshot_cbccefe0d5c04afaa3c8cca61ec00dc0_text_export.jpeg" width="1028" height="574" alt="Edit the CML history reading data" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to write the corrected reading to the CML history. SHIELD will immediately recalculate the corrosion rate and remaining life for the parent component using the updated data. Review the recalculated values to confirm they are consistent with the asset's expected integrity profile.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/e3f15ee1-96d8-4aac-8a29-8bfe75d02796/user_cropped_screenshot_ed29f9da531845db96bc13d368bfbdcc_text_export.jpeg" width="983" height="550" alt="Click Save to save the updated CML reading" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                         | Cause                                                     | Fix                                                                                                    |
+| ----------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Edit icon not visible on history row            | CML editing mode not activated                            | Click the edit icon on the CMLs section header, then expand the CML row before editing history         |
+| Corrosion rate changed unexpectedly after edit  | Thickness or date correction altered the rate calculation | Review the full CML history to verify the corrected reading is consistent with surrounding data points |
+| Inspector field not showing the required person | Inspector not configured in SHIELD                        | Add the inspector under Settings → Inspectors — see [Add Inspectors](/shield-add-inspectors)           |
+| Changes not saving                              | Required field cleared during editing                     | Check for highlighted fields and restore or update the required value before saving                    |
+

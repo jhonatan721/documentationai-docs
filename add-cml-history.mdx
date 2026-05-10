@@ -1,0 +1,91 @@
+---
+title: Add CML History
+description: >-
+  Record a thickness measurement reading against a CML in SHIELD to build
+  corrosion history and update remaining life calculations.
+---
+## Overview
+
+CML history records store individual thickness readings taken at a Corrosion Measurement Location over time. Each reading you add contributes to the CML's measurement history, which SHIELD uses to calculate **corrosion rate** and **remaining life** for the parent component. Accurate date, inspector, measurement method, and thickness data are all essential for reliable integrity analysis.
+
+<Callout kind="tip" collapsed="false">
+  The inspector must already exist in SHIELD before they can be selected on a history record. If the inspector is not in the dropdown, add them first under **Settings → Inspectors**. See [Add Inspectors](/shield-add-inspectors) for instructions.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset and Open CML Editing Mode" title-type="p">
+    Go to the **Assets** module and open the asset you want to add a thickness reading for. Click the **edit icon on the CMLs header** to enter CML editing mode.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/792dad4f-b148-4d43-81c5-74496b429e99/user_cropped_screenshot_93bc31820d064db6a976dca9fd4af402_text_export.jpeg" width="1696" height="947" alt="Navigate to the asset and open CML editing mode" />
+  </Step>
+
+  <Step title="Click on the CML to Expand Its History" title-type="p">
+    Locate and click the **CML row** you want to add a reading for. This expands the CML to reveal its measurement history list and the controls to add a new entry. Confirm the CML ID and description match the measurement location where the reading was taken.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/6c12b217-9f75-4669-b33d-b9e1371ad259/user_cropped_screenshot_49d79f6d91b040bab3a4e033945318a2_text_export.jpeg" width="1146" height="640" alt="Click the CML row to expand its history" />
+  </Step>
+
+  <Step title="Click the Add Icon for a New History Reading" title-type="p">
+    Click the **Add icon** in the CML history section to open a new measurement entry row. Each click adds one reading entry — use this for each individual thickness measurement taken at this CML.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/b72533ef-5dcf-4010-b254-088094a6b082/user_cropped_screenshot_4b9c3e1eadd248848954f4e1e444c7c2_text_export.jpeg" width="1376" height="769" alt="Click the Add icon for a new CML history reading" />
+  </Step>
+
+  <Step title="Enter the Inspection Date" title-type="p">
+    Enter the **date the thickness measurement was taken** in the field. Use the actual inspection date — not today's date — to ensure corrosion rate calculations and trending are accurate over time.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/a6788fb3-c52e-4e17-9ed2-81764084cf4b/user_cropped_screenshot_49e5e25daa9a411680c0c018506ad645_text_export.jpeg" width="1041" height="581" alt="Enter the inspection date" />
+  </Step>
+
+  <Step title="Select the Inspector" title-type="p">
+    Use the **inspector dropdown** to select the person who performed the measurement. Only inspectors already configured in SHIELD will appear in the list. If the required inspector is not listed, add them under **Settings → Inspectors** before continuing.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/3483bdd0-fed5-42c9-9244-ff64fbf38be3/user_cropped_screenshot_be2bf8df7e6c41608fd2558d5b258b5a_text_export.jpeg" width="1014" height="566" alt="Select the inspector from the dropdown" />
+  </Step>
+
+  <Step title="Enter the Measured Thickness" title-type="p">
+    Enter the **actual thickness reading** obtained at the CML in the configured unit of measure (typically inches or mm). SHIELD will compare this value against previous readings for the same CML to calculate the corrosion rate and flag any significant wall loss or anomalous growth.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/eccb9d7a-21ae-47fd-a82f-3cf7de02404e/user_cropped_screenshot_bb2ed51ee3ac46109863f5daac91cc6c_text_export.jpeg" width="1028" height="574" alt="Enter the measured thickness reading" />
+  </Step>
+
+  <Step title="Complete Measurement Method and Device Information" title-type="p">
+    Enter the remaining measurement details including **method** (e.g., *UT straight beam*, *RT*) and **device information** (e.g., instrument model or calibration reference). This data supports audit traceability and QA/QC verification of the reading.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/5eb715cb-9eac-4714-a581-2fbd6cfc733b/user_cropped_screenshot_1e6e81d9ecfb46bea9dc48e06bc4c706_text_export.jpeg" width="982" height="550" alt="Enter measurement method and device information" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to record the thickness reading. SHIELD will update the CML's measurement history and recalculate the corrosion rate and remaining life for the parent component using the new data point.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/52c6beb5-e146-41d0-98ed-31cc4f9296bf/user_cropped_screenshot_9de4c3f8b04d4502aa7a32a58eb5e8bf_text_export.jpeg" width="1021" height="570" alt="Click Save to record the CML history reading" />
+  </Step>
+</Steps>
+
+---
+
+## Field Reference
+
+| Field                   | Description                                     | Required |
+| ----------------------- | ----------------------------------------------- | -------- |
+| **Inspection Date**     | Date the measurement was physically taken       | ✅ Yes    |
+| **Inspector**           | Person who performed the measurement            | ✅ Yes    |
+| **Measured Thickness**  | Actual thickness reading in configured units    | ✅ Yes    |
+| **Method**              | Inspection technique (e.g., UT, RT)             | ✅ Yes    |
+| **Device / Instrument** | Equipment used — model or calibration reference | ✅ Yes    |
+
+---
+
+## Troubleshooting
+
+| Symptom                                | Cause                                                   | Fix                                                                                          |
+| -------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Inspector not in dropdown              | Inspector not yet added to SHIELD                       | Add the inspector under Settings → Inspectors — see [Add Inspectors](/shield-add-inspectors) |
+| Corrosion rate not updating after save | Only one reading exists — rate requires two data points | Add at least one prior baseline reading so SHIELD has two points to calculate rate from      |
+| Thickness reading flagged as anomalous | Large variance from previous reading                    | Verify the reading is correct; if valid, add a note to the record explaining the deviation   |
+| CML history not visible after save     | Page not refreshed                                      | Refresh the asset record to confirm the reading has been added                               |
+

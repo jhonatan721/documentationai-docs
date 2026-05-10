@@ -1,0 +1,63 @@
+---
+title: Add TaskMaster Method
+description: >-
+  Add a new inspection method to TaskMaster in SHIELD, defining its name and the
+  equipment types it applies to.
+---
+## Overview
+
+TaskMaster Methods define the inspection techniques available when building schedules and generating tasks — for example, *Ultrasonic Thickness (UT)*, *Visual Inspection*, or *Radiographic Testing (RT)*. Each method is scoped to one or more equipment or asset types, ensuring only relevant methods appear when configuring schedules for a given asset class.
+
+<Callout kind="tip" collapsed="false">
+  Before creating a new method, check the existing Methods list to avoid duplicates. Consistent method naming across your program ensures clean reporting and reliable task filtering.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Click New Method" title-type="p">
+    From the **TaskMaster Methods** screen, click **+ New Method** to open the method creation form. If you are not already on the Methods screen, navigate there via **Admin Settings → TaskMaster → Methods**. See [Accessing TaskMaster Methods Menu](/shield-taskmaster-methods-menu) for navigation steps.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/d5875fc4-c46b-4cd0-824f-19d0d221fcc7/user_cropped_screenshot_260bacb405d4480aa0f2c0a2536dfed2_text_export.jpeg" width="1720" height="961" alt="Click New Method" />
+  </Step>
+
+  <Step title="Enter the Inspection Method Name" title-type="p">
+    Type a clear, descriptive name for the method — for example, *"Ultrasonic Thickness (UT)"*, *"Visual Inspection (VT)"*, or *"Magnetic Particle Inspection (MPI)"*. Use your organization's standard terminology to ensure the method name matches what inspectors and engineers expect to see on tasks and reports.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/18a8df86-6d05-4356-9dfb-7d521f95bc65/ascreenshot_00284eef131b4cbdbb41fd353f63efa9_text_export.jpeg" width="1720" height="961" alt="Enter the inspection method name" />
+  </Step>
+
+  <Step title="Select Applicable Equipment and Asset Types" title-type="p">
+    Choose the **equipment or asset types** this method applies to — for example, piping, pressure vessels, storage tanks, or heat exchangers. The method will only appear as an option when scheduling inspections for the asset types selected here. Select all types where this method is a valid inspection technique.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/16290166-a78f-42c8-bf28-5b7050776b64/ascreenshot_0951b24afb604c34bcfd527ab665e211_text_export.jpeg" width="1720" height="961" alt="Select applicable equipment and asset types" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to add the method to the TaskMaster Methods list. The new method will be immediately available for selection when configuring TaskMaster schedules for the asset types it was scoped to.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2024-04-18/92d3dc48-22f2-4ac5-9d1e-980e87405f53/ascreenshot_cc7530a4033a4379be1765c0ec8e9772_text_export.jpeg" width="1720" height="961" alt="Click Save to add the method" />
+  </Step>
+</Steps>
+
+---
+
+## Field Reference
+
+| Field                       | Description                                          | Required |
+| --------------------------- | ---------------------------------------------------- | -------- |
+| **Method Name**             | Inspection technique name using standard terminology | ✅ Yes    |
+| **Equipment / Asset Types** | Asset classes this method is valid for               | ✅ Yes    |
+
+---
+
+## Troubleshooting
+
+| Symptom                                        | Cause                                          | Fix                                                                                                           |
+| ---------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Method not appearing in schedule configuration | Asset type not selected during method creation | Edit the method and add the missing asset type — see [Edit TaskMaster Method](/shield-edit-taskmaster-method) |
+| Duplicate method names in the list             | Method created more than once                  | Review the Methods list before creating — delete the duplicate and retain the correctly scoped record         |
+| Save button not responding                     | Required field left blank                      | Confirm both method name and at least one asset type are completed before saving                              |
+

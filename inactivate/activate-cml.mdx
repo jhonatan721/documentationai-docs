@@ -1,0 +1,76 @@
+---
+title: Activate / Inactivate CMLs
+description: >-
+  Toggle a CML between active and inactive states in SHIELD to include or
+  exclude it from inspection scheduling and corrosion calculations.
+---
+## Overview
+
+Inactivating a CML removes it from active inspection scheduling and excludes it from corrosion rate and remaining life calculations — without deleting the CML or its measurement history. This is useful when a measurement location is temporarily out of service, has been decommissioned, or is no longer representative of the asset's integrity condition.
+
+Inactive CMLs are displayed in **gray** in the CML table so they remain visible for reference but are clearly distinguished from active locations.
+
+<Callout kind="info" collapsed="false">
+  This action affects the **CML itself** — all its history readings remain intact. To inactivate a specific reading within a CML's history without inactivating the whole CML, see [Inactivate CML History](/shield-inactivate-cml-history) instead.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset" title-type="p">
+    Go to the **Assets** module and open the asset containing the CML you want to activate or inactivate. Confirm you are on the correct asset before proceeding.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/954521a8-4f62-435b-84f8-e64d94062548/user_cropped_screenshot_8a917a84e596489092cc2b04ef4a0b33_text_export.jpeg" width="859" height="480" alt="Navigate to the asset" />
+  </Step>
+
+  <Step title="Click the Edit Icon on the CMLs Header" title-type="p">
+    Click the **edit icon on the CMLs header** to enter CML editing mode and unlock the table for modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/85b38b46-09e4-4d87-ae55-2c1ff0597d3b/user_cropped_screenshot_9cdd3c27adf74f388a113e3cd5176b75_text_export.jpeg" width="1147" height="641" alt="Click the edit icon on the CMLs header" />
+  </Step>
+
+  <Step title="Click the Edit Icon for the CML" title-type="p">
+    Locate the CML you want to activate or inactivate — confirm using the CML ID and description. Click its **edit icon** to open the CML fields including the active status toggle.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/d9aa6062-a0d0-4676-9a0e-ccf5718997de/user_cropped_screenshot_52113bceb17f4180b4192e586dff1f4f_text_export.jpeg" width="983" height="549" alt="Click the edit icon for the CML" />
+  </Step>
+
+  <Step title="Toggle the Active Switch" title-type="p">
+    Click the **Active toggle switch** to change the CML's status:
+
+    - **On → Off** — inactivates the CML, removing it from scheduling and calculations
+
+    - **Off → On** — reactivates the CML, restoring it to active scheduling and calculations
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/8d34063e-b8c2-4a1b-9b19-a0bedba6027e/user_cropped_screenshot_949c0a2b003044a0b26c6e8050e9f163_text_export.jpeg" width="860" height="481" alt="Toggle the Active switch" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to apply the status change. Inactive CMLs will appear highlighted in **gray** in the CML table, distinguishing them from active measurement locations at a glance. Reactivated CMLs will return to the standard display and resume inclusion in scheduling and calculations.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-21/92d422fe-8fa3-4baf-afa2-872c978757fd/user_cropped_screenshot_1cb24297225d44f09d5256758c20c078_text_export.jpeg" width="982" height="550" alt="Click Save — inactive CMLs display in gray" />
+  </Step>
+</Steps>
+
+---
+
+## Active vs. Inactive CML Comparison
+
+| State        | Included in Scheduling | Included in Calculations | History Retained | Display  |
+| ------------ | ---------------------- | ------------------------ | ---------------- | -------- |
+| **Active**   | ✅ Yes                  | ✅ Yes                    | ✅ Yes            | Standard |
+| **Inactive** | ❌ No                   | ❌ No                     | ✅ Yes            | Gray     |
+
+---
+
+## Troubleshooting
+
+| Symptom                                              | Cause                               | Fix                                                                                        |
+| ---------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------ |
+| Edit icon not visible on CML row                     | CML editing mode not activated      | Click the edit icon on the CMLs section header first                                       |
+| Active toggle not visible                            | CML fields not open for editing     | Confirm the edit icon on the CML row was clicked, not just the row itself                  |
+| Inactive CML still appearing in inspection tasks     | Tasks generated before inactivation | Review and remove the CML from any open tasks that were created prior to the status change |
+| CML not returning to calculations after reactivation | Page not refreshed after save       | Refresh the asset record to confirm the CML is active and recalculations have applied      |
+
