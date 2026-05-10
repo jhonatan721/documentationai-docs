@@ -1,0 +1,55 @@
+---
+title: Edit CML
+description: >-
+  Update the details of an existing Corrosion Measurement Location (CML) on an
+  asset record in SHIELD.
+---
+## Overview
+
+Use this guide to edit an existing CML — for example, to correct an ID, update the description to improve field locatability, reassign it to a different component, or add contextual notes. Edits to a CML's identifying fields are reflected immediately across inspection records and reports that reference it.
+
+<Callout kind="warning" collapsed="false">
+  Changing the **component assignment** of a CML will move all associated measurement history to the newly selected component. This affects corrosion rate and remaining life calculations on both the old and new component. Confirm the reassignment is intentional before saving.
+</Callout>
+
+---
+
+## Steps
+
+<Steps>
+  <Step title="Navigate to the Asset and Open CML Editing Mode" title-type="p">
+    Go to the asset containing the CML you want to edit. Click the **edit icon on the CMLs header** to enter CML editing mode and unlock the table for modifications.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/4a8b11d3-3168-4b23-96ff-aec01151f047/user_cropped_screenshot_47be853ac0b24bfc8e4690bef181a339_text_export.jpeg" width="860" height="481" alt="Navigate to asset and open CML editing mode" />
+  </Step>
+
+  <Step title="Locate the CML and Click Its Edit Icon" title-type="p">
+    Find the CML row you want to update — use the CML ID or description to confirm you have the correct record. Click the **edit icon** for that row to open the CML's fields for editing.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/a62e0d96-fb04-46c8-bb47-b99cb22a854b/user_cropped_screenshot_2f000cb6c7a04ccf81066a4a9cf45dad_text_export.jpeg" width="860" height="481" alt="Locate the CML and click its edit icon" />
+  </Step>
+
+  <Step title="Update the CML Information" title-type="p">
+    Edit the fields that require updating — such as CML number, description, component assignment, or comments. See the [Create a CML](/shield-create-cml) field reference for a description of each field. Ensure the description remains precise enough for inspectors to locate the measurement point in the field.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/c62bd29c-931c-4b6c-8c9a-b1d44329bef6/user_cropped_screenshot_189ee99145d344549a6cd5b5998c17b9_text_export.jpeg" width="860" height="480" alt="Update the CML information" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** to write the updated CML data to the asset record. Changes will be reflected immediately in inspection records, reports, and any workflows that reference this CML.
+
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2023-02-19/8f52d6ad-ce65-47ef-ba43-038376725351/user_cropped_screenshot_fc43f52772bc4097849531ec5704b0d6_text_export.jpeg" width="860" height="481" alt="Click Save to save the updated CML" />
+  </Step>
+</Steps>
+
+---
+
+## Troubleshooting
+
+| Symptom                                                    | Cause                                      | Fix                                                                                          |
+| ---------------------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Edit icon not visible on CML row                           | CML editing mode not activated             | Click the edit icon on the CMLs section header first                                         |
+| CML ID change not reflected on inspection records          | Page not refreshed after save              | Refresh the relevant inspection records to see the updated CML ID                            |
+| Component reassignment affecting calculations unexpectedly | Measurement history moved to new component | Review corrosion rate and remaining life data on both the old and new component after saving |
+| Changes not saving                                         | Required field cleared during editing      | Check for highlighted fields and restore or update the required value before saving          |
+
