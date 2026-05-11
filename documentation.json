@@ -101,124 +101,174 @@
                     "group": "IDMS",
                     "pages": [
                       {
-                        "title": "View Task Master Tasks",
-                        "path": "view-task-master-tasks"
+                        "group": "Admin Tool",
+                        "pages": [
+                          {
+                            "group": "Units",
+                            "pages": [
+                              {
+                                "title": "Delete Units",
+                                "path": "delete-a-unit"
+                              },
+                              {
+                                "title": "Create Units",
+                                "path": "help-center/guides/setup-project"
+                              },
+                              {
+                                "title": "Edit Units",
+                                "path": "edit-units"
+                              }
+                            ]
+                          },
+                          {
+                            "group": "Task Master",
+                            "pages": [
+                              {
+                                "group": "Tasks",
+                                "pages": [
+                                  {
+                                    "title": "Edit Task Master Method",
+                                    "path": "edit-task-master-method"
+                                  },
+                                  {
+                                    "title": "View Task Master Tasks",
+                                    "path": "view-task-master-tasks"
+                                  }
+                                ]
+                              },
+                              {
+                                "group": "Methods",
+                                "pages": [
+                                  {
+                                    "title": "View Task Master Methods",
+                                    "path": "view-task-master-methods"
+                                  },
+                                  {
+                                    "title": "Add Task Master Methods",
+                                    "path": "add-task-master-methods"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "group": "Inpectors",
+                            "pages": [
+                              {
+                                "title": "Edit Inspectors",
+                                "path": "edit-inspectors"
+                              },
+                              {
+                                "title": "Add Inspectors",
+                                "path": "add-inspectors"
+                              },
+                              {
+                                "title": "Delete Inspectors",
+                                "path": "delete-inspectors"
+                              }
+                            ]
+                          }
+                        ]
                       },
                       {
-                        "title": "Edit Task Master Method",
-                        "path": "edit-task-master-method"
+                        "group": "CML Histories",
+                        "pages": [
+                          {
+                            "title": "Delete CML History",
+                            "path": "delete-cml-history"
+                          },
+                          {
+                            "title": "Edit CML History",
+                            "path": "edit-cml-history"
+                          },
+                          {
+                            "title": "Add CML History",
+                            "path": "add-cml-history"
+                          },
+                          {
+                            "title": "Inactivate/Activate CML History",
+                            "path": "inactivate/activate-cml-history"
+                          }
+                        ]
                       },
                       {
-                        "title": "Add Task Master Methods",
-                        "path": "add-task-master-methods"
+                        "group": "CMLs",
+                        "pages": [
+                          {
+                            "title": "Delete CML",
+                            "path": "delete-cml"
+                          },
+                          {
+                            "title": "Edit CML",
+                            "path": "edit-cml"
+                          },
+                          {
+                            "title": "Add CML",
+                            "path": "add-cml"
+                          },
+                          {
+                            "title": "Inactivate/Activate CML",
+                            "path": "inactivate/activate-cml"
+                          }
+                        ]
                       },
                       {
-                        "title": "View Task Master Methods",
-                        "path": "view-task-master-methods"
+                        "group": "Components",
+                        "pages": [
+                          {
+                            "title": "Edit Components",
+                            "path": "edit-components"
+                          },
+                          {
+                            "title": "Delete Components",
+                            "path": "delete-components"
+                          },
+                          {
+                            "title": "Add Components",
+                            "path": "add-components"
+                          }
+                        ]
                       },
                       {
-                        "title": "Inactivate/Activate CML",
-                        "path": "inactivate/activate-cml"
-                      },
-                      {
-                        "title": "Inactivate/Activate CML History",
-                        "path": "inactivate/activate-cml-history"
-                      },
-                      {
-                        "title": "Delete CML History",
-                        "path": "delete-cml-history"
-                      },
-                      {
-                        "title": "Edit CML History",
-                        "path": "edit-cml-history"
-                      },
-                      {
-                        "title": "Add CML History",
-                        "path": "add-cml-history"
-                      },
-                      {
-                        "title": "Delete CML",
-                        "path": "delete-cml"
-                      },
-                      {
-                        "title": "Edit CML",
-                        "path": "edit-cml"
-                      },
-                      {
-                        "title": "Add CML",
-                        "path": "add-cml"
-                      },
-                      {
-                        "title": "Delete Components",
-                        "path": "delete-components"
-                      },
-                      {
-                        "title": "Edit Components",
-                        "path": "edit-components"
-                      },
-                      {
-                        "title": "Add Components",
-                        "path": "add-components"
-                      },
-                      {
-                        "title": "Delete Inspectors",
-                        "path": "delete-inspectors"
-                      },
-                      {
-                        "title": "Edit Inspectors",
-                        "path": "edit-inspectors"
-                      },
-                      {
-                        "title": "Add Inspectors",
-                        "path": "add-inspectors"
-                      },
-                      {
-                        "title": "Remove Asset Attachment",
-                        "path": "remove-asset-attachment"
-                      },
-                      {
-                        "title": "Edit Asset File Attachment",
-                        "path": "edit-asset-file-attachment"
-                      },
-                      {
-                        "title": "View Asset File Attachment",
-                        "path": "view-asset-file-attachment"
-                      },
-                      {
-                        "title": "Attach File to Asset",
-                        "path": "attach-file-to-asset"
-                      },
-                      {
-                        "title": "Upload Asset File Attachment",
-                        "path": "upload-asset-file-attachment"
-                      },
-                      {
-                        "title": "Complete Asset Import Template",
-                        "path": "complete-asset-import-template"
-                      },
-                      {
-                        "title": "Generate Asset Import Template",
-                        "path": "generate-asset-import-template"
-                      },
-                      {
-                        "title": "Search Assets",
-                        "path": "search-assets"
-                      },
-                      {
-                        "title": "Create Units",
-                        "path": "help-center/guides/setup-project"
-                      },
-                      {
-                        "title": "Edit Units",
-                        "path": "edit-units"
-                      },
-                      {
-                        "title": "Delete Units",
-                        "path": "delete-a-unit"
-                      },
-                      {
-                        "title": "Create Assets",
-                        "path": "create-an-asset"
+                        "group": "Equipment",
+                        "pages": [
+                          {
+                            "title": "Create Assets",
+                            "path": "create-an-asset"
+                          },
+                          {
+                            "title": "Search Assets",
+                            "path": "search-assets"
+                          },
+                          {
+                            "title": "Upload Asset File Attachment",
+                            "path": "upload-asset-file-attachment"
+                          },
+                          {
+                            "title": "Attach File to Asset",
+                            "path": "attach-file-to-asset"
+                          },
+                          {
+                            "title": "View Asset File Attachment",
+                            "path": "view-asset-file-attachment"
+                          },
+                          {
+                            "title": "Edit Asset File Attachment",
+                            "path": "edit-asset-file-attachment"
+                          },
+                          {
+                            "title": "Remove Asset Attachment",
+                            "path": "remove-asset-attachment"
+                          },
+                          {
+                            "title": "Complete Asset Import Template",
+                            "path": "complete-asset-import-template"
+                          },
+                          {
+                            "title": "Generate Asset Import Template",
+                            "path": "generate-asset-import-template"
+                          }
+                        ]
                       }
                     ]
                   },
