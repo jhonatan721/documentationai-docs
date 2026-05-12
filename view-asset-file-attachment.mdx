@@ -63,28 +63,3 @@ SHIELD opens attached files in different ways depending on the file type. Unders
 
 ---
 
-## File Behavior Reference
-
-| File Format            | Opens In                   | Edits Saved To                              |
-| ---------------------- | -------------------------- | ------------------------------------------- |
-| PDF                    | New browser tab            | N/A — view only in browser                  |
-| PNG, JPG, GIF          | New browser tab            | N/A — view only in browser                  |
-| XLSX, DOCX, PPTX       | Desktop Office application | SharePoint — updates live                   |
-| DWG, and other formats | Downloaded to computer     | Local copy only — must re-attach if updated |
-
-<Callout kind="warning" collapsed="false">
-  If you download and edit a non-Office file locally, your changes are **not** automatically synced back to SHIELD or SharePoint. You must re-attach the updated file to the asset record manually.
-</Callout>
-
----
-
-## Troubleshooting
-
-| Symptom                                             | Cause                                          | Fix                                                                   |
-| --------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------------- |
-| View icon not appearing                             | Not hovering directly over the file row        | Move the cursor over the attachment row — the icon appears on hover   |
-| Browser keeps prompting permission for Office files | "Always Allow" was not selected                | Click **Always Allow** on the next prompt to suppress future requests |
-| Office file opens as read-only                      | File opened before SharePoint finished syncing | Close and reopen the file after a few seconds                         |
-| File not found or broken link                       | File was moved or deleted in SharePoint        | Contact your SharePoint administrator to restore or re-map the file   |
-| DWG file won't open after download                  | No compatible application installed locally    | Install a DWG viewer such as AutoCAD or Autodesk DWG TrueView         |
-
