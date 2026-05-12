@@ -24,28 +24,6 @@
                 "icon": "home"
               }
             ]
-          },
-          {
-            "group": "Core Concepts",
-            "icon": "layers",
-            "pages": [
-              {
-                "title": "Features",
-                "path": "features",
-                "icon": "file-text"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "icon": "code",
-        "groups": [
-          {
-            "group": "Endpoints",
-            "openapi": "api-reference/openapi.yaml",
-            "pages": []
           }
         ]
       },
@@ -77,10 +55,6 @@
               {
                 "title": "Allow Pop Ups",
                 "path": "allow-pop-ups"
-              },
-              {
-                "title": "Dashboard Not Loading",
-                "path": "help-center/troubleshooting/dashboard-not-loading"
               }
             ]
           },
@@ -288,17 +262,6 @@
             "group": "SHIELD Inspections (iOS)",
             "pages": [],
             "icon": "book-open-icon"
-          }
-        ]
-      },
-      {
-        "tab": "Changelog",
-        "icon": "clock",
-        "pages": [
-          {
-            "title": "Release History",
-            "path": "changelog",
-            "icon": "history"
           }
         ]
       }
