@@ -82,25 +82,3 @@ Recalculating RBI and tasks is necessary after changes that affect risk rankings
 
 ---
 
-## When to Recalculate
-
-| Trigger                                                    | Recalculation Needed |
-| ---------------------------------------------------------- | -------------------- |
-| New thickness readings added to CML history                | ✅ Yes                |
-| Process conditions or IOW limits updated                   | ✅ Yes                |
-| Equipment records modified (material, thickness, diameter) | ✅ Yes                |
-| New assets added to an RBI-managed unit                    | ✅ Yes                |
-| Inspection completed and results recorded                  | ✅ Yes                |
-| No data changes since last calculation                     | ❌ Not required       |
-
----
-
-## Troubleshooting
-
-| Symptom                                         | Cause                                   | Fix                                                                                  |
-| ----------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------ |
-| Risk rankings not updating after calculation    | Scope or unit filter not set correctly  | Confirm the correct site, area, and unit are selected before running the calculation |
-| Tasks not regenerating after unit recalculation | RBI calculation not completed first     | Always run Calculate Risk Assessment (Part 1) before recalculating the unit          |
-| Unexpected task changes after recalculation     | RBI risk rankings changed significantly | Review updated risk data on affected assets to confirm changes are expected          |
-| Recalculate button not available                | Insufficient admin permissions          | Contact your SHIELD administrator to confirm you have unit recalculation access      |
-
