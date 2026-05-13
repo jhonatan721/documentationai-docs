@@ -140,65 +140,6 @@
                         ]
                       },
                       {
-                        "group": "CML Histories",
-                        "pages": [
-                          {
-                            "title": "Delete CML History",
-                            "path": "delete-cml-history"
-                          },
-                          {
-                            "title": "Edit CML History",
-                            "path": "edit-cml-history"
-                          },
-                          {
-                            "title": "Add CML History",
-                            "path": "add-cml-history"
-                          },
-                          {
-                            "title": "Inactivate/Activate CML History",
-                            "path": "inactivate/activate-cml-history"
-                          }
-                        ]
-                      },
-                      {
-                        "group": "CMLs",
-                        "pages": [
-                          {
-                            "title": "Delete CML",
-                            "path": "delete-cml"
-                          },
-                          {
-                            "title": "Edit CML",
-                            "path": "edit-cml"
-                          },
-                          {
-                            "title": "Add CML",
-                            "path": "add-cml"
-                          },
-                          {
-                            "title": "Inactivate/Activate CML",
-                            "path": "inactivate/activate-cml"
-                          }
-                        ]
-                      },
-                      {
-                        "group": "Components",
-                        "pages": [
-                          {
-                            "title": "Edit Components",
-                            "path": "edit-components"
-                          },
-                          {
-                            "title": "Delete Components",
-                            "path": "delete-components"
-                          },
-                          {
-                            "title": "Add Components",
-                            "path": "add-components"
-                          }
-                        ]
-                      },
-                      {
                         "group": "Equipment",
                         "pages": [
                           {
@@ -236,6 +177,65 @@
                           {
                             "title": "Generate Asset Import Template",
                             "path": "generate-asset-import-template"
+                          }
+                        ]
+                      },
+                      {
+                        "group": "Components",
+                        "pages": [
+                          {
+                            "title": "Edit Components",
+                            "path": "edit-components"
+                          },
+                          {
+                            "title": "Delete Components",
+                            "path": "delete-components"
+                          },
+                          {
+                            "title": "Add Components",
+                            "path": "add-components"
+                          }
+                        ]
+                      },
+                      {
+                        "group": "CMLs",
+                        "pages": [
+                          {
+                            "title": "Delete CML",
+                            "path": "delete-cml"
+                          },
+                          {
+                            "title": "Edit CML",
+                            "path": "edit-cml"
+                          },
+                          {
+                            "title": "Add CML",
+                            "path": "add-cml"
+                          },
+                          {
+                            "title": "Inactivate/Activate CML",
+                            "path": "inactivate/activate-cml"
+                          }
+                        ]
+                      },
+                      {
+                        "group": "CML Histories",
+                        "pages": [
+                          {
+                            "title": "Delete CML History",
+                            "path": "delete-cml-history"
+                          },
+                          {
+                            "title": "Edit CML History",
+                            "path": "edit-cml-history"
+                          },
+                          {
+                            "title": "Add CML History",
+                            "path": "add-cml-history"
+                          },
+                          {
+                            "title": "Inactivate/Activate CML History",
+                            "path": "inactivate/activate-cml-history"
                           }
                         ]
                       }
