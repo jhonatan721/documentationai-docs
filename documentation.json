@@ -274,7 +274,7 @@
   "redirects": [
     {
       "source": "/en",
-      "destination": "/"
+      "destination": "/help-center"
     }
   ]
 }
