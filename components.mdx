@@ -1,0 +1,154 @@
+# Components
+
+Create, edit, and delete components on a SHIELD asset.
+
+## Overview
+
+A **Component** is a part of an asset (shell, head, nozzle, and so on). It holds geometry and material data and produces calculated minimum wall thicknesses.
+
+## Create a component
+
+<Steps>
+  <Step title="Open the Components editor" title-type="p">
+    On the asset page, click the pencil on the **Components** card.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409003476-a23q5mbc6r4-components-01-open-editor.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Pencil on the Components card of the DOC-TEST-TANK-1 asset page" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click + next to Components" title-type="p">
+    Click the **+** next to **Components**. The **Add/Edit Atmospheric Storage Tank Component** form opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409008263-lfyxobc012-components-02-add.png?fm=auto&auto=compress%2Cformat" width="800" height="220" alt="Plus button next to the Components heading highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Name" title-type="p">
+    Type the component **Name.** Unit and Tag are inherited from the asset.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409012065-witom7mwvt-components-03-name.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Name field filled with DOC-SHELL-1 on the Add/Edit Atmospheric Storage Tank Component form" />
+  </Step>
+
+  <Step title="Choose the Type" title-type="p">
+    Open **Type** and choose a component type.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409015508-tsz2xk7i5cb-components-04-type.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Type dropdown open with Shell (Welded 1st/2nd course) highlighted" />
+  </Step>
+
+  <Step title="Choose the Material Spec" title-type="p">
+    Open **Material Spec** and choose a specification. This walkthrough uses **A36**. **Material** auto-fills (here, **CARBON STEEL**).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409020213-nfl4t4t58q-components-05-material-spec.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Material Spec set to A36 with Material auto-filled as CARBON STEEL" />
+  </Step>
+
+  <Step title="Enter Diameter, Nom Wall, and Joint Efficiency" title-type="p">
+    Fill in **Diameter (in)**_, **Nom Wall (in)**_, and **Joint Efficiency**. **Height (in)** and **User Min Wall (in)** are optional. You can also add **Comments** or use the **Use Nominal Tolerance** toggle if needed.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409023872-h9alry5yr0h-components-06-data-fields.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Diameter, Nom Wall, and Joint Efficiency fields filled in on the component form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409027427-tbg96yboxf-components-07-save.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Save button highlighted on the Add/Edit Atmospheric Storage Tank Component form" />
+  </Step>
+
+  <Step title="Confirm the component was created" title-type="p">
+    A green message reads **"Component successfully created."** The grid shows the new row. Calculated columns such as **T Min**, **RCR**, **Ret Date**, and **Rem Life** appear in the grid; corrosion rate, retirement, and remaining life fill in after CML histories exist.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409030887-5wk4ltnumsr-components-08-created.png?fm=auto&auto=compress%2Cformat" width="800" height="180" alt="Toast Component successfully created with the new DOC-SHELL-1 row visible in the grid" />
+  </Step>
+</Steps>
+
+## Edit a component
+
+<Steps>
+  <Step title="Open the component" title-type="p">
+    Click the component row (or the pencil on the row, if shown) to open the form again.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409035460-zahrpw6i7ds-components-09-edit.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Edit form for the DOC-SHELL-1 atmospheric storage tank component" />
+  </Step>
+
+  <Step title="Update Nom Wall and Save" title-type="p">
+    Change the field you need. Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409038933-11xbswwo6zm-components-10-edit-nom-wall.png?fm=auto&auto=compress%2Cformat" width="800" height="826" alt="Nom Wall field updated to 0.375 on the component form" />
+  </Step>
+
+  <Step title="Confirm the component was saved" title-type="p">
+    A green message reads **"Component successfully saved."** The grid shows the updated Nominal Wall (**0.375 in**).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409042572-bc3ya411izj-components-11-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="180" alt="Toast Component successfully saved with the updated Nom Wall on the DOC-SHELL-1 row" />
+  </Step>
+</Steps>
+
+## Delete a component
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  Deleting the component also removes its associated histories, and you cannot undo the delete after you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Click the row trash icon" title-type="p">
+    In the Components editor, hover the component row and click the **trash** icon on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409112626-0qti1xbsiu8q-deletes-07-component-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="268" alt="Trash icon highlighted on the DOC-SHELL-1 component row" />
+  </Step>
+
+  <Step title="Confirm the delete" title-type="p">
+    In the **Delete Item** dialog, read the warning and click **Yes** only if you intend to permanently delete the component and its associated histories.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409117248-p8ulxvsdkf-deletes-08-component-confirm.png?fm=auto&auto=compress%2Cformat" width="720" height="550" alt="Delete Item dialog warning that associated histories will be deleted and the action can't be undone" />
+  </Step>
+
+  <Step title="Confirm the result" title-type="p">
+    A green message reads **"Component successfully deleted."** The component row is gone.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409121354-877e07rw8uj-deletes-09-component-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="280" alt="Toast Component successfully deleted after removing DOC-SHELL-1" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+### Required / input fields
+
+| Field              | Type     | Notes                                       |
+| ------------------ | -------- | ------------------------------------------- |
+| Name               | Text     | Required.                                   |
+| Type               | Dropdown | Component type.                             |
+| Material Spec      | Dropdown | Required. Drives **Material**.              |
+| Material           | Text     | Usually auto-filled from the material spec. |
+| Diameter (in)      | Number   | Required.                                   |
+| Height (in)        | Number   | Optional.                                   |
+| Nom Wall (in)      | Number   | Required. Feeds the CML **Nominal** value.  |
+| Joint Efficiency   | Number   | Required.                                   |
+| User Min Wall (in) | Number   | Optional override for **T Min**.            |
+| Comments           | Text     | Optional.                                   |
+
+### Calculated fields
+
+| Field                     | Notes                                                                                                          |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Pressure Min Wall         | Calculated from the component (see the field's info icon). May be blank depending on the component data.       |
+| Screen Min Wall           | Calculated from the component (see the field's info icon).                                                     |
+| T Min                     | Controlling minimum wall: **User Min Wall** if you filled it in; otherwise the greater of the calculated mins. |
+| RCR / Ret Date / Rem Life | Populate after CML histories exist; they roll up from the component's worst CML.                               |
+
+## Troubleshooting
+
+| Issue                      | Solution                                                                                                                         |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Save stays disabled        | Fill every required field (**Name**, **Material Spec**, **Diameter**, **Nom Wall**, **Joint Efficiency**).                       |
+| T Min looks wrong          | Check **Nom Wall**, **User Min Wall** (it overrides), and the calculated min-wall values on the form.                            |
+| RCR / Ret / Life are blank | Add CML histories on CMLs for this component.                                                                                    |
+| Can't delete               | Use the row trash icon, then confirm **Yes**. Remember that associated histories are deleted too and the action can't be undone. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="CMLs" href="/assets/cmls" icon="location-dot" horizontal="false">
+    Add monitoring locations on a component.
+  </Card>
+
+  <Card title="CML History" href="/assets/cml-history" icon="clock-rotate-left" horizontal="false">
+    Enter thickness readings.
+  </Card>
+</Columns>

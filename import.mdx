@@ -1,0 +1,106 @@
+# Import
+
+Import a filled Excel template into SHIELD from the Import/Export module.
+
+## Overview
+
+**Import** uploads a filled Excel template into SHIELD. After you choose the file, SHIELD shows a preview of each sheet with a count of **valid**, **existing**, and **invalid** rows. Click **Upload** to add the rows, or **Skip** to leave them out.
+
+<Callout kind="info" collapsed="false">
+  You need access to the **Import/Export** module in SHIELD. Open it from the left navigation: **Import/Export** → **Import**.
+</Callout>
+
+<Callout kind="warning" collapsed="false">
+  Importing adds records to the live system. Check the preview and the row counts before you click **Upload**.
+</Callout>
+
+## Import a filled template
+
+<Steps>
+  <Step title="Open Import" title-type="p">
+    In the left navigation, open **Import/Export** and click **Import**. The **Imports** page opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519645850-921sed8u6j-import-01-open-import.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="Import highlighted in the Import/Export menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Fill out the template" title-type="p">
+    Open the template from **Generate Template** in Excel and add one row per record. Save the file.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519649948-359cifdrsde-import-02-fill-template.png?fm=auto&auto=compress%2Cformat" width="800" height="293" alt="The ShieldTemplates.xlsx template in Excel, PROCESS_STREAMS sheet filled with one Crude Feed Stream row" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click Choose File" title-type="p">
+    Click **Choose File** and pick the filled workbook.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519653532-p4wboys80n9-import-03-choose-file.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="Choose File button highlighted on the Imports page" />
+  </Step>
+
+  <Step title="Review the preview" title-type="p">
+    A tab opens for each sheet with one row per record. SHIELD adds **CREATED BY** and **CREATED DATE**. Green rows are valid.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519657099-am140g9w6lc-import-04-preview-row.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="Valid CFS-101 Crude Feed Stream row in the import preview" />
+  </Step>
+
+  <Step title="Check the row counts" title-type="p">
+    Below the preview, check the counts. Th&#x65;**&#x20;valid row(s)**, **existing row(s)**, and **invalid row(s)**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519661137-5ufdr0dpovo-import-05-row-counts.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="Import row counts showing 1 valid, 0 existing, 0 invalid" />
+  </Step>
+
+  <Step title="Click Upload" title-type="p">
+    Click **Upload** to add the rows. **Skip** leaves the sheet out instead.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519664487-miyuyu3evil-import-06-upload.png?fm=auto&auto=compress%2Cformat" width="800" height="449" alt="Upload button highlighted under the import preview" />
+  </Step>
+
+  <Step title="Check that the row now shows as existing" title-type="p">
+    The row turns orange, and the counts change to **1 existing row(s)**. **Upload** and **Skip** stay on screen. Don't click **Upload** again.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519667973-unq7eywqayb-import-07-existing-row.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="CFS-101 row shown as existing in the import preview after Upload" />
+  </Step>
+
+  <Step title="Find the record in SHIELD" title-type="p">
+    Open the module the records belong to and the data count go up based on the imported data.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519671580-lh0tq5m4d6-import-08-stream-in-list.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="CFS-101 Crude Feed Stream row highlighted in the Process Streams list" />
+  </Step>
+
+  <Step title="Open the record" title-type="p">
+    Click the record to check its fields.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519675144-7ulxe0qkeac-import-09-stream-record.png?fm=auto&auto=compress%2Cformat" width="800" height="446" alt="Imported Crude Feed Stream record with ID, Name, and Unit highlighted" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Item            | Notes                                                        |
+| --------------- | ------------------------------------------------------------ |
+| Choose File     | Picks the Excel workbook to import.                          |
+| Sheet tabs      | One tab for each sheet in the workbook.                      |
+| valid row(s)    | Rows that pass the checks. Shown in green.                   |
+| existing row(s) | Rows that match a record already in SHIELD. Shown in orange. |
+| invalid row(s)  | Rows with a problem. Shown in red.                           |
+| Upload          | Adds the rows to SHIELD.                                     |
+| Skip            | Leaves the sheet out.                                        |
+
+## Troubleshooting
+
+| Issue                                     | Solution                                                                                                           |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| No success message after Upload           | That's expected. The row shows as **existing** once it's in SHIELD. Check the record in its module.                |
+| A row is invalid                          | Check **UNIT\_CODE**. It takes the unit's code. Export the same record type from **Export/View** to see the codes. |
+| A row shows as existing before you upload | A record with the same ID is already in SHIELD. Change the ID or leave the row out.                                |
+| The imported record isn't in the list     | Check the **Manager**, **Site**, and **Unit** filters at the top right of the module page.                         |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Generate Template" href="/import-export/generate-template" icon="file-excel" horizontal="false">
+    Download a blank template to fill in.
+  </Card>
+
+  <Card title="Export/View" href="/import-export/export-view" icon="file-export" horizontal="false">
+    Export records to check what's already in SHIELD.
+  </Card>
+</Columns>

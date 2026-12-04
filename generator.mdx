@@ -1,0 +1,69 @@
+# Generator
+
+Run the Task Master Auto Generator for a unit, asset type, or tags in SHIELD.
+
+## Overview
+
+The **Task Master Generator** page has one section, **Auto Generator**. Choose a **Unit**, an **Asset Type**, and, if needed, one or more **Tags**, then click **Generate**.
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  SHIELD only adds inspection [schedules](/task-master/schedules) for assets that match the criteria in Settings → Task Master → [Rules](/settings/task-master/rules). Set up your Rules before you generate.
+</Callout>
+
+## Open Generator
+
+<Steps>
+  <Step title="Open Task Master and select Generator" title-type="p">
+    Click the **Task Master** icon in the left sidebar, then click **Generator**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346573920-nmwgd0gfwoe-generator-01-open-generator.png?fm=auto&auto=compress%2Cformat" width="320" height="329" alt="Task Master calendar icon and the Generator row highlighted in the Task Master menu" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Run the Auto Generator
+
+<Steps>
+  <Step title="Choose the assets" title-type="p">
+    Under **Auto Generator**, choose the **Unit**. **Asset Type** is set to **All**; choose one asset type to narrow it. To run it for specific assets, choose them under **Tag**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346577803-19ec9158rjs-generator-02-choose-assets.png?fm=auto&auto=compress%2Cformat" width="800" height="133" alt="Unit, Asset Type, and Tag fields highlighted in the Auto Generator section" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click Generate" title-type="p">
+    Click **Generate**. The page shows a loading indicator while it runs.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346581766-9hka5l14bkc-generator-03-generate.png?fm=auto&auto=compress%2Cformat" width="800" height="133" alt="Generate button highlighted" />
+  </Step>
+
+  <Step title="Check the results" title-type="p">
+    New schedules appear on the [Schedules](/task-master/schedules) page, and in the **Inspection Schedule** card on each asset's page, for the assets that match the criteria in [Rules](/settings/task-master/rules).
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field      | Type         | Description                                   |
+| ---------- | ------------ | --------------------------------------------- |
+| Unit       | Dropdown     | The unit to generate for.                     |
+| Asset Type | Dropdown     | **All** by default, or one asset type.        |
+| Tag        | Multi-select | Optional. One or more assets to generate for. |
+| Generate   | Button       | Runs the Auto Generator for your choices.     |
+
+## Troubleshooting
+
+| Issue                                          | Solution                                                                                                                                                                               |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nothing seems to happen after I click Generate | The page doesn't show a message when it finishes. Check the [Schedules](/task-master/schedules) page or the asset's **Inspection Schedule** card.                                      |
+| An asset has no schedule                       | Schedules are only added for assets that match a Rule. Check that the asset matches the conditions of a Rule in [Rules](/settings/task-master/rules), and that the Rule is **Active**. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Schedules" href="/task-master/schedules" icon="calendar" horizontal="false">
+    Review the inspection schedules for your assets.
+  </Card>
+
+  <Card title="Rules in Task Master" href="/settings/task-master/rules" icon="list-check" horizontal="false">
+    Set the criteria that decide which assets get schedules.
+  </Card>
+</Columns>

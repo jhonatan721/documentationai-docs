@@ -1,0 +1,134 @@
+# CMLs
+
+Create, edit, and delete Condition Monitoring Locations on a SHIELD asset.
+
+## Overview
+
+A **CML** (Condition Monitoring Location) belongs to one **component** on the asset. It is the place you attach thickness **histories**. Nominal thickness comes from the component's **Nom Wall**. Open the CML editor from the pencil on the asset's **CMLs** card.
+
+## Create a CML
+
+<Steps>
+  <Step title="Open the CMLs editor" title-type="p">
+    On the asset page, click the pencil on the **CMLs** card.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408968043-2bd3wt1uxxq-cmls-01-open-cmls.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Pencil on the CMLs card of the DOC-TEST-TANK-1 asset page" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click + next to CMLs" title-type="p">
+    Click the **+** next to **CMLs**. The **Add CML** form opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408972478-4ufksrt7tnt-cmls-02-add.png?fm=auto&auto=compress%2Cformat" width="800" height="220" alt="Plus button next to the CMLs heading highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Component" title-type="p">
+    Open **Component** and choose the component this CML belongs to. The list shows only this asset's components.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408976683-sjo15sxiqn-cmls-03-component.png?fm=auto&auto=compress%2Cformat" width="800" height="809" alt="Component dropdown on the Add CML form with DOC-SHELL-1 selected" />
+  </Step>
+
+  <Step title="Enter CML No and CML Txt" title-type="p">
+    Type the **CML No** and **CML Txt**. **Active** is on by default. Optional fields include **Access**, **Type**, **CML Remark**, and the **Inj Point**, **Dead Leg**, and **Insulated** toggles. **Nom Thick** comes from the component's **Nom Wall** (here **0.375 in**).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408980905-wadsig1j7r-cmls-04-cml-no-txt.png?fm=auto&auto=compress%2Cformat" width="800" height="809" alt="CML No set to 1 and CML Txt set to Shell course 1 north on the Add CML form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408984324-kb91u8yi0te-cmls-05-save.png?fm=auto&auto=compress%2Cformat" width="800" height="809" alt="Save button highlighted on the Add CML form" />
+  </Step>
+
+  <Step title="Confirm the CML was created" title-type="p">
+    A green message reads **"CML successfully created."** The grid shows the new row.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408987707-hrw6rdhjcwb-cmls-06-created.png?fm=auto&auto=compress%2Cformat" width="800" height="180" alt="Toast CML successfully created with the new CML 1 row visible in the grid" />
+  </Step>
+</Steps>
+
+## Edit a CML
+
+<Steps>
+  <Step title="Open the CML" title-type="p">
+    Click the pencil at the right end of the CML row to open **Edit CML**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408991242-3wvqimxjmp8-cmls-07-edit.png?fm=auto&auto=compress%2Cformat" width="800" height="809" alt="Edit CML form for CML 1 on DOC-SHELL-1" />
+  </Step>
+
+  <Step title="Update CML Remark and Save" title-type="p">
+    Change the field you need. Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408995489-hdsf486b7x7-cmls-08-edit-remark.png?fm=auto&auto=compress%2Cformat" width="800" height="809" alt="CML Remark field filled with Doc test on the Edit CML form" />
+  </Step>
+
+  <Step title="Confirm the CML was saved" title-type="p">
+    A green message reads **"CML successfully saved."** The remark appears in the grid.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408999937-gty0cfj9kvr-cmls-09-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="212" alt="Toast CML successfully saved with the updated CML 1 row" />
+  </Step>
+</Steps>
+
+## Delete a CML
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  This action can't be undone after you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Select the CML and click the header trash" title-type="p">
+    Select the CML with its checkbox, then click the **trash** icon in the **CMLs** header (there is no per-row trash for CMLs).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409100277-zsr5n6t0as-deletes-04-cml-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="268" alt="CML row checked and the header trash icon highlighted" />
+  </Step>
+
+  <Step title="Confirm the delete" title-type="p">
+    The confirm dialog asks: _"Are you sure you want to delete the selected CMLs?"_. In the **Delete Item** dialog, click **Yes** only if you intend to permanently delete the selected CMLs.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409104791-sxvp1gw4etm-deletes-05-cml-confirm.png?fm=auto&auto=compress%2Cformat" width="720" height="550" alt="Delete Item dialog asking Are you sure you want to delete the selected CMLs?" />
+  </Step>
+
+  <Step title="Confirm the result" title-type="p">
+    The CML is gone. The editor shows **No CMLs found**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409108831-j6elxjy2bnb-deletes-06-cml-result.png?fm=auto&auto=compress%2Cformat" width="800" height="268" alt="CMLs editor showing No CMLs found after the delete" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                  | Type          | Notes                                                           |
+| -------------------------------------- | ------------- | --------------------------------------------------------------- |
+| Component                              | Dropdown      | Required. Must exist first. Lists only this asset's components. |
+| CML No                                 | Text / number | Required.                                                       |
+| CML Txt                                | Text          | Required.                                                       |
+| Nom Thick / Nominal                    | Calculated    | From the component's **Nom Wall**.                              |
+| T Min / Life / Ret / MAOP              | Calculated    | Disabled on the form; they update when histories are saved.     |
+| Active, Inj Point, Dead Leg, Insulated | Toggles       | Optional. **Active** defaults on.                               |
+| Access                                 | Dropdown      | Optional.                                                       |
+| Type                                   | Dropdown      | Optional.                                                       |
+| CML Remark                             | Text          | Optional.                                                       |
+
+<Callout kind="info" collapsed="false" icon="info" color="#f97316">
+  Grid columns also show Baseline, Last Thick, Short/Long/CR, Next Insp Date, and Remark. **Red rows** mean remaining life is negative or retirement / next-inspection dates are in the past.
+</Callout>
+
+## Troubleshooting
+
+| Issue                       | Solution                                                  |
+| --------------------------- | --------------------------------------------------------- |
+| Component dropdown is empty | Create a component on this asset first.                   |
+| Nominal looks wrong         | Edit the component's **Nom Wall**, then re-check the CML. |
+| Save disabled               | Fill **Component**, **CML No**, and **CML Txt**.          |
+| Can't find delete           | Check the row, then use the **header** trash icon.        |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="CML History" href="/assets/cml-history" icon="clock-rotate-left" horizontal="false">
+    Add thickness readings that recalculate the CML.
+  </Card>
+
+  <Card title="Components" href="/assets/components" icon="cubes" horizontal="false">
+    Manage the component a CML belongs to.
+  </Card>
+</Columns>

@@ -1,0 +1,175 @@
+# Review Multiple PIRs
+
+Open, review, and approve PIR Assessments for one or more assets in the SHIELD RBI module.
+
+## Overview
+
+**Review Multiple PIRs** opens the **PIR Assessment** for one or more assets so you can review the calculated ratings and approve your own. For each asset section, the dialog shows three columns for every **Consequence of Failure** and **Probability of Failure** rating:
+
+- **Previous Assessment**: the rating currently on record.
+- **New Assessment**: the rating from the latest [Calculate Risk Assessment](/rbi-module/calculate-risk-assessment) run.
+- **Approved Assessment**: the rating you approve. Choose **H**, **M**, **L**, or **-** (no change).
+
+<Callout kind="alert" collapsed="false" color="#f97316">
+  An asset has a PIR Assessment only after a process circuit is added on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**, and **Calculate** has been run for it. Until then, **Open Selected** shows _“No PIRs found for the selected filters.”_
+</Callout>
+
+## Open PIR Assessments
+
+<Steps>
+  <Step title="Open Review Multiple PIRs" title-type="p">
+    In the left navigation, open **RBI** and click **Review Multiple PIRs**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433290807-zq1ax43sbwg-review-multiple-pirs-01-open-review-multiple-pirs.png?fm=auto&auto=compress%2Cformat" width="320" height="355" alt="Review Multiple PIRs highlighted in the RBI menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Unit" title-type="p">
+    Set **Site**, **Unit**, and **Asset Type(s)**. Set **Start Date** and **End Date** if you want a date range.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433294246-l7a1ukkjm5-review-multiple-pirs-02-unit.png?fm=auto&auto=compress%2Cformat" width="800" height="304" alt="Unit filter set to UNIT TEST" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Check the tag" title-type="p">
+    Open **Tag** and check one or more assets. Tags are grouped by asset type.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433298094-tttw71vnmwa-review-multiple-pirs-03-tag.png?fm=auto&auto=compress%2Cformat" width="800" height="360" alt="DOC-TEST-TANK-1 checked under Tanks in the Tag list" />
+  </Step>
+
+  <Step title="Click Open Selected" title-type="p">
+    Click **Open Selected**. Click **Reset Filters** to start over.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433301608-esvhr2zhec-review-multiple-pirs-04-open-selected.png?fm=auto&auto=compress%2Cformat" width="800" height="811" alt="Open Selected button highlighted" />
+  </Step>
+
+  <Step title="Review the PIR Assessment" title-type="p">
+    The **PIR Assessment** dialog opens for the first asset. If you checked more than one asset, use the arrows and the **1 of 1** counter to move between them. The dropdown under the title picks the asset section, circuit, and material.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433305168-3363fiq2dvu-review-multiple-pirs-05-pir-dialog.png?fm=auto&auto=compress%2Cformat" width="800" height="515" alt="PIR Assessment dialog for DOC-TEST-TANK-1" />
+  </Step>
+</Steps>
+
+## Approve a PIR Assessment
+
+<Callout kind="info" collapsed="false">
+  Only the **Approved Assessment** dropdowns, **User CR (mpy)**, **Allowable Loss (in)**, and **Comments** can be edited. **User CR (mpy)** can't be edited when **Internal Corrosion Model** is **Measured CR**. **Save** stays grayed out until you change something.
+</Callout>
+
+<Callout kind="alert" collapsed="false" color="#06b6d4">
+  When you save, the approved ratings move to **Previous Assessment** and the change is written to the **Audit Log**.
+</Callout>
+
+<Steps>
+  <Step title="Approve a Consequence of Failure rating" title-type="p">
+    In the **Consequence of Failure** grid, open the **Approved Assessment** dropdown for the rating and pick **H**, **M**, **L**, or **-**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433308865-4rhss5qf2f8-review-multiple-pirs-06-cof-approved.png?fm=auto&auto=compress%2Cformat" width="800" height="498" alt="Environmental Approved Assessment dropdown with L highlighted" />
+  </Step>
+
+  <Step title="Approve a Probability of Failure rating" title-type="p">
+    In the **Probability of Failure** grid, open the **Approved Assessment** dropdown and pick a rating.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433312222-iyc5ergwf3-review-multiple-pirs-07-pof-approved.png?fm=auto&auto=compress%2Cformat" width="800" height="462" alt="Internal Corrosion Approved Assessment dropdown with M highlighted" />
+  </Step>
+
+  <Step title="Enter the Allowable Loss" title-type="p">
+    Type the **Allowable Loss (in)** if needed. The example uses **0.0500**. **Model CR (mpy)** (for example **0.2000**), **Measured CR (mpy)**, and **Expert CR (mpy)** are shown for reference.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433315817-s9lpppabmye-review-multiple-pirs-08-allowable-loss.png?fm=auto&auto=compress%2Cformat" width="800" height="245" alt="Allowable Loss set to 0.0500" />
+  </Step>
+
+  <Step title="Add an approval comment" title-type="p">
+    Under **Comments**, select the **Approved** tab and type your note.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433319218-1kir9ssvpui-review-multiple-pirs-09-comments.png?fm=auto&auto=compress%2Cformat" width="800" height="242" alt="Comments field on the Approved tab filled with Doc test approval" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433323438-mdxpxlic02p-review-multiple-pirs-10-save.png?fm=auto&auto=compress%2Cformat" width="800" height="369" alt="Save button highlighted on the PIR Assessment dialog" />
+  </Step>
+
+  <Step title="Check the saved ratings" title-type="p">
+    The approved rating moves to **Previous Assessment**, and the **Approved Assessment** dropdown goes back to **-**. **Save** is grayed out again. When you reopen the dialog, the comment shows on the **Previous** tab under **Comments**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433327038-tdeavq93f89-review-multiple-pirs-11-previous-updated.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Internal Corrosion row with Previous Assessment M and Approved Assessment reset to -" />
+  </Step>
+
+  <Step title="Check the Audit Log" title-type="p">
+    Select the **Previous** tab on the **Audit Log**. The **PIR Assessment** entry lists what you approved, followed by the **PIR RESULT**, which records who created the PIR and when.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433330668-v87kejl8qms-review-multiple-pirs-12-audit-log.png?fm=auto&auto=compress%2Cformat" width="800" height="551" alt="PIR Assessment entry with INTERNAL CORROSION set to MEDIUM highlighted in the Audit Log" />
+  </Step>
+</Steps>
+
+## Open a PIR Assessment from the asset
+
+<Callout kind="info" collapsed="false" color="#06b6d4">
+  You can also open the PIR Assessment from the asset page.
+</Callout>
+
+<Steps>
+  <Step title="Check the PIR icon" title-type="p">
+    On the asset page, point to the PIR icon in the toolbar. Before **Calculate** has been run for the asset, the icon is unavailable and the tooltip reads **PIR Assessment Unavailable - No Existing Assessments**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433335477-7fpo63e8wea-review-multiple-pirs-13-pir-icon-unavailable.png?fm=auto&auto=compress%2Cformat" width="800" height="409" alt="PIR icon with the tooltip PIR Assessment Unavailable - No Existing Assessments" />
+  </Step>
+
+  <Step title="Click the PIR icon" title-type="p">
+    After the calculation, the **Semi-Quantitative Assessments** card on the **RBI View** shows a row for each asset section, and the PIR icon is available. Click it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433339230-uks9wop7w1-review-multiple-pirs-14-pir-icon.png?fm=auto&auto=compress%2Cformat" width="800" height="267" alt="PIR icon highlighted in the asset toolbar" />
+  </Step>
+
+  <Step title="Review and approve" title-type="p">
+    The **PIR Assessment** dialog opens with a **Section** list on the left. Review and approve the ratings as described above, then click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433343631-zqskp83l5wm-review-multiple-pirs-15-pir-dialog-from-asset.png?fm=auto&auto=compress%2Cformat" width="800" height="476" alt="PIR Assessment dialog opened from the DOC-TEST-TANK-1 asset page" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                | Type              | Notes                                                                                                                                                            |
+| ---------------------------------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Site / Unit                                          | Filter            | Pick the assets' site and unit.                                                                                                                                  |
+| Start Date / End Date                                | Date filter       | Optional date range. **Clear Dates** empties it.                                                                                                                 |
+| Asset Type(s)                                        | Multi-select      | Defaults to **Piping, Pipeline, Atm Tank, Pressure Vessel, PSV**.                                                                                                |
+| Tag                                                  | Multi-select tree | Assets grouped by type.                                                                                                                                          |
+| Reset Filters / Open Selected                        | Button            | Clear the filters, or open the PIR Assessment for the checked tags.                                                                                              |
+| Section dropdown                                     | Dropdown          | Asset section, circuit, and material.                                                                                                                            |
+| Consequence of Failure rows                          | Grid              | **Environmental**, **Location**, **Financial**, **Population**, **Fluid**, **Pressure**, **Inventory**, and more, each with Previous, New, and Approved columns. |
+| Probability of Failure rows                          | Grid              | **Internal Corrosion**, **External Corrosion**, **Weld Corrosion**, **Creep**, **Erosion**, **Fatigue**, **Internal SCC**, and more.                             |
+| Approved Assessment                                  | Dropdown          | **-**, **H**, **M**, or **L**.                                                                                                                                   |
+| Internal Corrosion Model                             | Read-only         | For **Measured CR**.                                                                                                                                             |
+| User CR (mpy)                                        | Number            | Editable unless the model is **Measured CR**.                                                                                                                    |
+| Measured CR (mpy) / Expert CR (mpy) / Model CR (mpy) | Read-only         | Corrosion rates for reference.                                                                                                                                   |
+| Allowable Loss (in)                                  | Number            | Editable.                                                                                                                                                        |
+| Overall CoF / Overall PoF / Risk                     | Read-only         | Previous, New, and Approved values.                                                                                                                              |
+| Comments                                             | Text with tabs    | **Previous** shows saved comments. **Approved** takes your new comment.                                                                                          |
+| Audit Log                                            | Read-only, tabs   | **Previous**, **New**, and **Approved** calculation notes.                                                                                                       |
+
+## Troubleshooting
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433347802-7uw64k81nek-review-multiple-pirs-16-no-pirs-found-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="204" alt="Message No PIRs found for the selected filters" />
+
+| Issue                                                           | Solution                                                                                                                                                                                                                                |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **“No PIRs found for the selected filters.”**                   | Run [Calculate Risk Assessment](/rbi-module/calculate-risk-assessment) for the asset first, and check that the process circuit was added on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**. |
+| Save stays grayed out                                           | Change an Approved Assessment, User CR, Allowable Loss, or the Approved comment first.                                                                                                                                                  |
+| User CR can't be edited                                         | **Internal Corrosion Model** is **Measured CR**, so User CR isn't used.                                                                                                                                                                 |
+| No green message after Save                                     | That's expected. Check that the rating moved to **Previous Assessment** and that the **Audit Log** shows the change.                                                                                                                    |
+| Overall PoF and Risk show **-**, and Remaining Life is **0.00** | The asset has no thickness readings (CML data), so no measured corrosion rate is available. The Audit Log shows _“No Probability calculated”_ and _“Can not calculate Risk”_. Add thickness data, then calculate again.                 |
+| The PIR icon on the asset is unavailable                        | Run **Calculate** for the asset first.                                                                                                                                                                                                  |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Semi-Quantitative Assessment" href="/rbi-module/semi-quantitative-assessment" icon="table" horizontal="false">
+    See every calculated rating for an asset.
+  </Card>
+
+  <Card title="Calculate Risk Assessment" href="/rbi-module/calculate-risk-assessment" icon="calculator" horizontal="false">
+    Recalculate after you change the asset's data.
+  </Card>
+</Columns>

@@ -64,193 +64,254 @@
             "expandable": false,
             "pages": [
               {
-                "group": "Mechanical Integrity",
+                "group": "Mechanical Integrity Bot",
                 "pages": [
                   {
                     "group": "IDMS",
                     "pages": [
                       {
-                        "group": "Admin Tool",
+                        "group": "Admin Tools",
                         "pages": [
+                          {
+                            "title": "Sites",
+                            "path": "sites"
+                          },
                           {
                             "group": "Units",
                             "pages": [
                               {
-                                "title": "Delete Units",
-                                "path": "delete-a-unit"
+                                "title": "Create Unit",
+                                "path": "create-unit"
                               },
                               {
-                                "title": "Create Units",
-                                "path": "help-center/guides/setup-project"
+                                "title": "Edit Unit",
+                                "path": "edit-unit"
                               },
                               {
-                                "title": "Edit Units",
-                                "path": "edit-units"
+                                "title": "Delete Unit",
+                                "path": "delete-unit"
                               }
                             ]
                           },
                           {
-                            "group": "Task Master",
+                            "group": "Inspector Details",
                             "pages": [
                               {
-                                "group": "Tasks",
+                                "group": "Inspectors",
                                 "pages": [
                                   {
-                                    "title": "Edit Task Master Method",
-                                    "path": "edit-task-master-method"
+                                    "title": "Add Inspector",
+                                    "path": "add-inspector"
                                   },
                                   {
-                                    "title": "View Task Master Tasks",
-                                    "path": "view-task-master-tasks"
+                                    "title": "Edit Inspector",
+                                    "path": "edit-inspector"
+                                  },
+                                  {
+                                    "title": "Delete Inspector",
+                                    "path": "delete-inspector"
                                   }
                                 ]
                               },
                               {
-                                "group": "Methods",
-                                "pages": [
-                                  {
-                                    "title": "View Task Master Methods",
-                                    "path": "view-task-master-methods"
-                                  },
-                                  {
-                                    "title": "Add Task Master Methods",
-                                    "path": "add-task-master-methods"
-                                  }
-                                ]
+                                "title": "Certification",
+                                "path": "certification"
                               }
                             ]
                           },
                           {
-                            "group": "Inpectors",
+                            "group": "Task Master Admin",
                             "pages": [
                               {
-                                "title": "Edit Inspectors",
-                                "path": "edit-inspectors"
+                                "title": "Methods",
+                                "path": "methods"
                               },
                               {
-                                "title": "Add Inspectors",
-                                "path": "add-inspectors"
+                                "title": "Tasks",
+                                "path": "tasks"
                               },
                               {
-                                "title": "Delete Inspectors",
-                                "path": "delete-inspectors"
+                                "title": "Rules",
+                                "path": "rules"
+                              },
+                              {
+                                "title": "Recommendation-Conditions",
+                                "path": "recommendation-conditions"
+                              },
+                              {
+                                "title": "Recommendations-Priorities",
+                                "path": "recommendations-priorities"
                               }
                             ]
+                          },
+                          {
+                            "group": "RBI Admin",
+                            "pages": [
+                              {
+                                "title": "Risk Levels",
+                                "path": "risk-levels"
+                              },
+                              {
+                                "title": "Matrix",
+                                "path": "matrix"
+                              },
+                              {
+                                "title": "Assessment Rules",
+                                "path": "assessment-rules"
+                              }
+                            ]
+                          },
+                          {
+                            "title": "Users",
+                            "path": "users"
+                          },
+                          {
+                            "title": "Company Configuration",
+                            "path": "company-configuration"
                           }
                         ]
                       },
                       {
-                        "group": "Equipment",
+                        "group": "Assets",
                         "pages": [
                           {
                             "title": "Create Assets",
-                            "path": "create-an-asset"
+                            "path": "create-assets"
                           },
                           {
-                            "title": "Search Assets",
-                            "path": "search-assets"
+                            "title": "Asset file attachement ",
+                            "path": "asset-file-attachement"
                           },
                           {
-                            "title": "Upload Asset File Attachment",
-                            "path": "upload-asset-file-attachment"
+                            "title": "Inspection Schedules",
+                            "path": "inspection-schedules"
                           },
                           {
-                            "title": "Attach File to Asset",
-                            "path": "attach-file-to-asset"
+                            "title": "Activities Dashboard",
+                            "path": "activities-dashboard"
                           },
                           {
-                            "title": "View Asset File Attachment",
-                            "path": "view-asset-file-attachment"
+                            "title": "Recommendations Dashboard",
+                            "path": "recommendations-dashboard"
                           },
                           {
-                            "title": "Edit Asset File Attachment",
-                            "path": "edit-asset-file-attachment"
+                            "title": "Components",
+                            "path": "components"
                           },
                           {
-                            "title": "Remove Asset Attachment",
-                            "path": "remove-asset-attachment"
+                            "title": "CMLs",
+                            "path": "cmls"
                           },
                           {
-                            "title": "Complete Asset Import Template",
-                            "path": "complete-asset-import-template"
-                          },
-                          {
-                            "title": "Generate Asset Import Template",
-                            "path": "generate-asset-import-template"
+                            "title": "CML Histories",
+                            "path": "cml-histories"
                           }
                         ]
                       },
                       {
-                        "group": "Components",
+                        "group": "Task Master",
                         "pages": [
                           {
-                            "title": "Edit Components",
-                            "path": "edit-components"
+                            "title": "Schedules",
+                            "path": "schedules"
                           },
                           {
-                            "title": "Delete Components",
-                            "path": "delete-components"
+                            "title": "Activities",
+                            "path": "activities"
                           },
                           {
-                            "title": "Add Components",
-                            "path": "add-components"
+                            "title": "Recommendations",
+                            "path": "recommendations"
+                          },
+                          {
+                            "title": "Authorize Tablet Inspections",
+                            "path": "authorize-tablet-inspections"
+                          },
+                          {
+                            "title": "Generator",
+                            "path": "generator"
                           }
                         ]
                       },
                       {
-                        "group": "CMLs",
+                        "group": "RBI",
                         "pages": [
                           {
-                            "title": "Delete CML",
-                            "path": "delete-cml"
+                            "title": "Process Streams ",
+                            "path": "process-streams"
                           },
                           {
-                            "title": "Edit CML",
-                            "path": "edit-cml"
+                            "title": "Process Circuits ",
+                            "path": "process-circuits"
                           },
                           {
-                            "title": "Add CML",
-                            "path": "add-cml"
+                            "group": "Integrity Operating Windows (IOW)",
+                            "pages": [
+                              {
+                                "title": "Process Circuits IOW",
+                                "path": "process-circuits-iow"
+                              },
+                              {
+                                "title": "Process Streams IOW",
+                                "path": "process-streams-iow"
+                              }
+                            ]
                           },
                           {
-                            "title": "Inactivate/Activate CML",
-                            "path": "inactivate/activate-cml"
+                            "title": "Qualitive Assessment",
+                            "path": "qualitive-assessment"
+                          },
+                          {
+                            "title": "Calculate Risk Assessment",
+                            "path": "calculate-risk-assessment"
+                          },
+                          {
+                            "title": "Semi-Qualitive Assessment ",
+                            "path": "semi-qualitive-assessment"
+                          },
+                          {
+                            "title": "Review Multiple PIRs",
+                            "path": "review-multiple-pirs"
                           }
                         ]
                       },
                       {
-                        "group": "CML Histories",
+                        "group": "Import/Export",
                         "pages": [
                           {
-                            "title": "Delete CML History",
-                            "path": "delete-cml-history"
+                            "title": "Import",
+                            "path": "import"
                           },
                           {
-                            "title": "Edit CML History",
-                            "path": "edit-cml-history"
+                            "title": "Export/View",
+                            "path": "export/view"
                           },
                           {
-                            "title": "Add CML History",
-                            "path": "add-cml-history"
-                          },
-                          {
-                            "title": "Inactivate/Activate CML History",
-                            "path": "inactivate/activate-cml-history"
+                            "title": "Generate Template",
+                            "path": "generate-template"
                           }
                         ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "CHEMTRACK",
-                    "pages": []
-                  },
-                  {
-                    "group": "RBI",
-                    "pages": [
+                      },
                       {
-                        "title": "Recalculate RBI and Tasks",
-                        "path": "recalculate-rbi-and-tasks"
+                        "group": "Project Manager",
+                        "pages": [
+                          {
+                            "title": "Dashboard",
+                            "path": "dashboard"
+                          },
+                          {
+                            "title": "Status Details",
+                            "path": "status-details"
+                          },
+                          {
+                            "title": "Notes",
+                            "path": "notes"
+                          },
+                          {
+                            "title": "Project Builder",
+                            "path": "project-builder"
+                          }
+                        ]
                       }
                     ]
                   }

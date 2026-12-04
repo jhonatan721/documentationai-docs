@@ -1,0 +1,145 @@
+# Export/View
+
+Export SHIELD records to Excel from the Import/Export module.
+
+## Overview
+
+**Export/View** downloads SHIELD records to an Excel file. Pick a record type in the **Export to Excel** dropdown, filter by Site and Unit, and click **Get Data**. SHIELD prepares the file in the background, then **Export ready** appears at the top of the page and the file is ready to download from the **Exports** list.
+
+The example below exports the **Process Streams** for the **UNIT TEST** unit. Use your own record type, Site, and Unit.
+
+<Callout kind="info" collapsed="false">
+  You need access to the **Import/Export** module in SHIELD. Open it from the left navigation: **Import/Export** → **Export/View**.
+</Callout>
+
+## Export records to Excel
+
+<Steps>
+  <Step title="Open Export/View">
+    In the left navigation, open **Import/Export** and click **Export/View**. The **Export To Excel** page opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519602170-tsmysigw3xj-export-view-01-open-export-view.png?fm=auto&auto=compress%2Cformat" alt="Export/View highlighted in the Import/Export menu" width="800" height="400" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose what to export">
+    Open the **Export to Excel** dropdown and pick the record type. The list scrolls. The example picks **Process Streams**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519606487-upq94zwfiv-export-view-02-process-streams-option.png?fm=auto&auto=compress%2Cformat" alt="Export to Excel dropdown with Process Streams highlighted" width="800" height="446" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Set the Site and Unit(s)">
+    The filter panel opens below the dropdown. Choose the **Site**, then one or more **Unit(s)**. The example uses Site **TEST 2** and Unit **UNIT TEST**. **Show Active Units Only** is on by default, so only active units are offered.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519609884-zw2t25i5cng-export-view-03-site-unit.png?fm=auto&auto=compress%2Cformat" alt="Site set to TEST 2 and Unit(s) set to UNIT TEST on the export filters" width="800" height="446" />
+  </Step>
+
+  <Step title="Click Get Data">
+    Click **Get Data**. SHIELD queues the export and shows a message such as **“Process Streams export queued.”** **Clear Filters** resets the filters instead.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519613669-vdfsxffsrw-export-view-04-get-data.png?fm=auto&auto=compress%2Cformat" alt="Get Data button highlighted on the Export To Excel filters" width="800" height="446" />
+  </Step>
+
+  <Step title="Wait for Export ready">
+    When the file is ready, a green **Export ready** button appears at the top right of the page.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519617339-xkdcgynvw1-export-view-05-export-ready.png?fm=auto&auto=compress%2Cformat" alt="Export ready message at the top right of the Export To Excel page" width="800" height="446" />
+  </Step>
+
+  <Step title="Download the file">
+    Click **Export ready** to open the **Exports** list. The export shows as **Completed** with its record type and time, for example **Process Streams, 11/11/2026 5:02 PM**. Click the download icon on that row.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519621362-7o0l2e1zkp-export-view-06-download.png?fm=auto&auto=compress%2Cformat" alt="Download icon highlighted on the completed Process Streams export" width="800" height="446" />
+  </Step>
+
+  <Step title="Open the downloaded file">
+    The browser saves the file as **shield-export.xlsx**. Open it in Excel.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519624548-132tao0haxb-export-view-07-downloaded-file.png?fm=auto&auto=compress%2Cformat" alt="shield-export.xlsx in the browser's recent downloads" width="800" height="482" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+### Export to Excel options
+
+The dropdown lists 28 record types, in this order. The list scrolls.
+
+| #  | Option                              |
+| -- | ----------------------------------- |
+| 1  | Assets                              |
+| 2  | Asset Attachments                   |
+| 3  | Components                          |
+| 4  | CMLs                                |
+| 5  | CML Histories                       |
+| 6  | Inspection Schedules                |
+| 7  | Activities                          |
+| 8  | Recommendations                     |
+| 9  | Considerations                      |
+| 10 | Advanced Tank Methods               |
+| 11 | Process Streams                     |
+| 12 | Process Circuits                    |
+| 13 | Process Circuit Assets              |
+| 14 | Process Streams IOWs                |
+| 15 | Process Circuits IOWs               |
+| 16 | Process Circuits Corrosion          |
+| 17 | Qualitative Assessments             |
+| 18 | Semi-Quantitative Assessments       |
+| 19 | Chemtrack Samples                   |
+| 20 | Chemtrack Contaminants              |
+| 21 | Chemtrack Histories                 |
+| 22 | Units                               |
+| 23 | Export Unit                         |
+| 24 | Datalogger                          |
+| 25 | Certifications                      |
+| 26 | Inspectors                          |
+| 27 | Inspector Certifications            |
+| 28 | Inspector Certification Attachments |
+
+### Filters
+
+| Field                  | Type         | Notes                                                                        |
+| ---------------------- | ------------ | ---------------------------------------------------------------------------- |
+| Show Active Units Only | Toggle       | On by default. Limits **Unit(s)** to active units.                           |
+| Site                   | Dropdown     | The site to export from, for example **TEST 2**.                             |
+| Unit(s)                | Multi-select | One or more units, for example **UNIT TEST**. Clear the list with the **×**. |
+| Get Data               | Button       | Queues the export.                                                           |
+| Clear Filters          | Button       | Resets the filters.                                                          |
+
+### Process Streams export file
+
+**shield-export.xlsx** has one sheet, **PROCESS\_STREAMS**, with these columns. A stream with several chemicals or contaminants takes several rows; the stream fields are filled only on its first row.
+
+| Column             | Contents                                                 |
+| ------------------ | -------------------------------------------------------- |
+| UNIT\_CODE         | The unit's code, for example **UF-2** for **UNIT TEST**. |
+| STREAM\_ID         | Process Stream ID.                                       |
+| STREAM\_NAME       | Process Stream Name.                                     |
+| COMMENTS           | Comments.                                                |
+| CHEMICAL           | Substance name.                                          |
+| CHEM\_MOL\_PERCENT | MOL % of that substance.                                 |
+| CONTAMINANT        | Contaminant description.                                 |
+| CONTAM\_VALUE      | Contaminant value.                                       |
+
+<Callout kind="info" collapsed="false">
+  The export shows each unit's **code** (for example **UF-2**), not its display name. Use these codes when you fill in an import template.
+</Callout>
+
+## Troubleshooting
+
+| Issue                                    | Solution                                                                                                    |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| A unit is missing from Unit(s)           | Turn off **Show Active Units Only** to see inactive units, or check the **Site**.                           |
+| Export ready doesn't appear              | Wait a moment. The export runs in the background. Then click **Export ready** to open the **Exports** list. |
+| The file has fewer records than expected | Check the **Site** and **Unit(s)** filters. The file only has records for the units you picked.             |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Generate Template" icon="file-excel" href="/import-export/generate-template">
+    Download a blank Excel template to fill in.
+  </Card>
+
+  <Card title="Import" icon="file-import" href="/import-export/import">
+    Upload a filled template into SHIELD.
+  </Card>
+</Columns>

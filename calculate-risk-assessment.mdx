@@ -1,0 +1,94 @@
+# Calculate Risk Assessment
+
+Run the semi-quantitative RBI calculation for one or more assets in the SHIELD RBI module.
+
+## Overview
+
+**Calculate Risk Assessment** runs the semi-quantitative RBI calculation for the assets you pick. It uses the asset's data and the [Process Circuits](/rbi-module/process-circuits) and [Process Streams](/rbi-module/process-streams) linked to it to work out the **Consequence of Failure**, **Probability of Failure**, and **Risk** for each asset section. The page doesn't show results itself. You review them on [Semi-Quantitative Assessment](/rbi-module/semi-quantitative-assessment), on the asset's RBI View, and in [Review Multiple PIRs](/rbi-module/review-multiple-pirs).
+
+<Callout kind="alert" collapsed="false" color="#f97316">
+  Only assets that are linked to a process circuit get a result. Add the process circuit on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**, first.
+</Callout>
+
+## Calculate risk for an asset
+
+<Steps>
+  <Step title="Open Calculate Risk Assessment" title-type="p">
+    In the left navigation, open **RBI** and click **Calculate Risk Assessment**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433035975-lxu8yyprbrq-calculate-risk-assessment-01-open-calculate-risk-assessment.png?fm=auto&auto=compress%2Cformat" width="420" height="565" alt="Calculate Risk Assessment highlighted in the RBI menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Check the Unit" title-type="p">
+    The page opens with a default **Unit**, not the Unit filter at the top right. Change it before you pick tags.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433040525-mwtpjrrkkq-calculate-risk-assessment-02-unit-default.png?fm=auto&auto=compress%2Cformat" width="800" height="288" alt="Unit filter showing the default value Baytown" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Unit" title-type="p">
+    Open **Unit** and pick the unit the asset belongs to.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433044955-x487vpdjsq8-calculate-risk-assessment-03-unit-test.png?fm=auto&auto=compress%2Cformat" width="800" height="320" alt="Unit dropdown with UNIT TEST highlighted" />
+  </Step>
+
+  <Step title="Choose the Asset Type" title-type="p">
+    Open **Asset Type** and pick a type to narrow the tag list, or leave **All**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433048801-fzv3009f3kc-calculate-risk-assessment-04-asset-type.png?fm=auto&auto=compress%2Cformat" width="800" height="336" alt="Asset Type dropdown with Atm Tank highlighted" />
+  </Step>
+
+  <Step title="Search for the tag" title-type="p">
+    Open **Tag** and type part of the tag in the search box.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433052765-p7zzhb9gus-calculate-risk-assessment-05-tag-search.png?fm=auto&auto=compress%2Cformat" width="800" height="352" alt="Tag search box with DOC-TEST-TANK-1 typed" />
+  </Step>
+
+  <Step title="Select the tag" title-type="p">
+    Check the tag in the list. Tags are grouped by asset type. You can check more than one.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433057089-ltn2nw72rk9-calculate-risk-assessment-06-tag-selected.png?fm=auto&auto=compress%2Cformat" width="800" height="352" alt="DOC-TEST-TANK-1 checked under Tanks in the Tag list" />
+  </Step>
+
+  <Step title="Click Calculate" title-type="p">
+    Click **Calculate**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433060701-u17sud9kee-calculate-risk-assessment-07-calculate.png?fm=auto&auto=compress%2Cformat" width="800" height="288" alt="Calculate button highlighted" />
+  </Step>
+
+  <Step title="Confirm the calculation" title-type="p">
+    A green message reads **“Consequence of Failures successfully calculated”**. No results grid shows on this page. Open [Semi-Quantitative Assessment](/rbi-module/semi-quantitative-assessment) to see the results.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433064771-26yo9uop4t-calculate-risk-assessment-08-calculated-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="204" alt="Toast Consequence of Failures successfully calculated" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field      | Type              | Notes                                                                                                |
+| ---------- | ----------------- | ---------------------------------------------------------------------------------------------------- |
+| Unit       | Dropdown          | Opens with a default unit. Change it to the asset's unit.                                            |
+| Asset Type | Dropdown          | **All**, **Atm Tank**, **Piping**, **Pipeline, Pressure Vessel,** and **PSV**. Narrows the Tag list. |
+| Tag        | Multi-select tree | Search and check one or more tags, grouped by asset type.                                            |
+| Calculate  | Button            | Runs the calculation for the checked tags.                                                           |
+
+## Troubleshooting
+
+| Issue                                                                              | Solution                                                                                                                                                        |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The tag isn't in the Tag list                                                      | The **Unit** opens on a default value. Change **Unit** to the asset's unit, and check **Asset Type**.                                                           |
+| Nothing shows after Calculate                                                      | That's expected. Open [Semi-Quantitative Assessment](/rbi-module/semi-quantitative-assessment) to see the results.                                              |
+| The asset has no semi-quantitative result                                          | Add the process circuit on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**, then calculate again.                    |
+| Overall PoF and Risk show **-**, and Remaining Life is **0.00**                    | The asset has no thickness readings (CML data), so SHIELD can't work out a measured corrosion rate or remaining life. Add thickness data, then calculate again. |
+| The asset's PIR icon says **PIR Assessment Unavailable - No Existing Assessments** | Run **Calculate** for the asset first.                                                                                                                          |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Semi-Quantitative Assessment" href="/rbi-module/semi-quantitative-assessment" icon="table" horizontal="false">
+    Review the calculated results.
+  </Card>
+
+  <Card title="Review Multiple PIRs" href="/rbi-module/review-multiple-pirs" icon="list-check" horizontal="false">
+    Review and approve the assessment.
+  </Card>
+</Columns>

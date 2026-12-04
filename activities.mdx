@@ -1,0 +1,129 @@
+# Activities
+
+Record, approve, edit, and export completed inspection activities in SHIELD Task Master.
+
+## Overview
+
+An **Activity** records a completed inspection: the asset (Tag), the [Task](/settings/task-master/tasks) and [Method](/settings/task-master/methods) used, who completed it, and when. An activity can also credit other Tasks and hold the recommendations, considerations, and attachments from the inspection.
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  Once an activity is approved and saved, it updates the [schedule](/task-master/schedules) for the same Task on that asset: the schedule's **Last Done** changes to the activity's **Completed Date**. Tasks added under **Also Credits** update their schedules too.
+</Callout>
+
+## Open Activities
+
+<Steps>
+  <Step title="Open Task Master and select Activities" title-type="p">
+    Click the **Task Master** icon in the left sidebar, then click **Activities**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346504762-n26el8ljkbj-activities-01-open-activities.png?fm=auto&auto=compress%2Cformat" width="320" height="329" alt="Task Master calendar icon and the Activities row highlighted in the Task Master menu" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Add an Activity
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  To save an activity, fill in **Tag** and **Task**. **Save** stays grayed out until you do.
+</Callout>
+
+<Steps>
+  <Step title="Click New Activity" title-type="p">
+    Click **+ New Activity** in the upper-right corner. The **Add Activity** form opens on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346509116-ayed13ehvav-activities-02-new-activity.png?fm=auto&auto=compress%2Cformat" width="790" height="429" alt="New Activity button highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Fill in the required fields" title-type="p">
+    Choose the **Unit** and **Asset Type**, then choose the **Tag** and the **Task**. Choose the **Method** if needed. **Completed Date** starts with today's date and **Completed By** with your name; change them if someone else did the inspection on another day.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346512645-cpbb0cp5rso-activities-03-required-fields.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Tag and Task fields highlighted on a filled-in Add Activity form" />
+  </Step>
+
+  <Step title="Approve the activity" title-type="p">
+    When the activity is ready, click **Approve**. The activity only updates its schedule once it's approved and saved.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346516615-mq9if7a322r-activities-04-approve.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Approve button highlighted on the Add Activity form" />
+  </Step>
+
+  <Step title="Add Also Credits, Recommendations, Considerations, or Attachments" title-type="p">
+    Scroll down. Click **+** next to **Also Credits** to add another Task this activity also satisfies, next to **Recommendations** to add a recommendation (**Condition**, **Priority**, **Target Date**), or next to **Considerations** to add a consideration (**Item**, **Consideration**). Use the icons next to **Attachments** to attach files.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346520007-w9m7u0mufig-activities-05-sections.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Also Credits, Recommendations, Considerations, and Attachments headings highlighted with their add icons" />
+
+    <Callout kind="warning" collapsed="false" color="#f97316">
+      Each Task under **Also Credits** has its schedule updated by this activity. Only add the Tasks this inspection really covers.
+    </Callout>
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** at the bottom of the form.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346523335-6gpoc5t5d2i-activities-06-save.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Save button highlighted at the bottom of the Add Activity form" />
+  </Step>
+</Steps>
+
+## Edit an Activity
+
+<Steps>
+  <Step title="Click the activity's row" title-type="p">
+    Click the activity's row in the list. There's no separate Edit button.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346527474-fyo25izwvzm-activities-07-edit-activity.png?fm=auto&auto=compress%2Cformat" width="574" height="449" alt="Activity row highlighted in the list" />
+  </Step>
+
+  <Step title="Update the activity and save" title-type="p">
+    The **Edit Activity** form opens on the right. **Unit**, **Asset Type**, and **Tag** are read-only. Update the fields you need, click **Approve** if the activity isn't approved yet, then scroll down and click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346532028-vlnlovksv7t-activities-08-edit-form.png?fm=auto&auto=compress%2Cformat" width="800" height="509" alt="Edit Activity form open on the right" />
+  </Step>
+</Steps>
+
+## Export Activities
+
+Click **Filters** to narrow the list. The filters match the [Schedules](/task-master/schedules) filters, plus **Completed By** and **Completed Date From** and **To**. Then click **Export** in the upper-right corner, next to **+ New Activity**.
+
+## How It Looks on the Asset
+
+Activities also show on their asset. Open the asset from **Assets** (choose the unit, then the asset). With **IDMS View** selected, the **Activities** card at the top of the page lists the asset's activities with their **Task**, **Activity Date**, and **Approved** (**Y** or **N**).
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346536203-f5kta6zhf44-activities-09-asset-activities.png?fm=auto&auto=compress%2Cformat" width="520" height="478" alt="Activities card highlighted on the TANK-2 asset page" />
+
+## Field Reference
+
+| Field                      | Type      | Required | Description                                                                                                                    |
+| -------------------------- | --------- | -------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Unit                       | Dropdown  | Yes      | The unit the asset belongs to. Read-only when editing.                                                                         |
+| Asset Type                 | Dropdown  | Yes      | The asset type. Read-only when editing.                                                                                        |
+| Tag                        | Dropdown  | Yes      | The asset that was inspected. Read-only when editing.                                                                          |
+| Advanced Tank              | Toggle    | No       | Off by default. Shown on the Add form.                                                                                         |
+| Task                       | Dropdown  | Yes      | The [Task](/settings/task-master/tasks) that was done.                                                                         |
+| Method                     | Dropdown  | No       | The [Method](/settings/task-master/methods) that was used.                                                                     |
+| Completed Date             | Date      | No       | Starts with today's date.                                                                                                      |
+| Completed By               | Text      | No       | Starts with your name.                                                                                                         |
+| Updated Date, Updated By   | Read-only | No       | When the activity was last updated, and by whom.                                                                               |
+| Approve                    | Button    | No       | Approves the activity.                                                                                                         |
+| Approved By, Approved Date | Read-only | No       | Who approved the activity, and when.                                                                                           |
+| Also Credits               | Table     | No       | Other Tasks this activity also credits. Their schedules update too.                                                            |
+| Recommendations            | Table     | No       | **Condition**, **Priority**, and **Target Date** for each recommendation. See [Recommendations](/task-master/recommendations). |
+| Considerations             | Table     | No       | **Item** and **Consideration** for each consideration.                                                                         |
+| Attachments                | Table     | No       | **File Name** and **Description** for each attached file.                                                                      |
+
+## Troubleshooting
+
+| Issue                                       | Solution                                                                                  |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out           | Fill in **Tag** and **Task**.                                                             |
+| The schedule's Last Done didn't change      | The activity must be approved and saved, and its **Task** must match the schedule's Task. |
+| I can't change the Unit, Asset Type, or Tag | These are read-only after the activity is created.                                        |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Schedules" href="/task-master/schedules" icon="calendar" horizontal="false">
+    See the schedules your activities update.
+  </Card>
+
+  <Card title="Recommendations" href="/task-master/recommendations" icon="clipboard-list" horizontal="false">
+    Track and close the recommendations from your activities.
+  </Card>
+</Columns>

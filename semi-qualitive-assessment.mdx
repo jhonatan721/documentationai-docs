@@ -1,0 +1,82 @@
+# Semi-Quantitative Assessment
+
+Review the calculated consequence, probability, and risk ratings for each asset section in the SHIELD RBI module.
+
+## Overview
+
+**Semi-Quantitative Assessment** lists the results of [Calculate Risk Assessment](/rbi-module/calculate-risk-assessment), one row per asset section and circuit material. Each row shows the **Consequence of Failure** ratings, the **Probability of Failure** ratings for each damage mechanism, and the overall **Risk**. Ratings show as **H** (high), **M** (medium), **L** (low), or **-** (not calculated). The page is read-only. The count shows at the bottom.
+
+## Review an asset's results
+
+<Steps>
+  <Step title="Open Semi-Quantitative Assessment" title-type="p">
+    In the left navigation, open **RBI** and click **Semi-Quantitative Assessment**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433351931-d6kieout2pt-semi-quantitative-assessment-01-open-semi-quantitative-assessment.png?fm=auto&auto=compress%2Cformat" width="420" height="465" alt="Semi-Quantitative Assessment highlighted in the RBI menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Unit" title-type="p">
+    In the filter panel, set **Unit** to the asset's unit. Click **Filters** at the top right to show or hide the panel.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433355380-ykd21m8iatn-semi-quantitative-assessment-02-unit.png?fm=auto&auto=compress%2Cformat" width="800" height="288" alt="Unit filter set to UNIT TEST" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Tag" title-type="p">
+    Open **Tag** and check the asset. You can also narrow the list by **Asset Type** or by any rating filter.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433358936-og0ky5xv4cc-semi-quantitative-assessment-03-tag.png?fm=auto&auto=compress%2Cformat" width="800" height="288" alt="Tag filter set to DOC-TEST-TANK-1" />
+  </Step>
+
+  <Step title="Read the result row" title-type="p">
+    Each row shows **Tag**, **Asset Section**, **Circuit ID**, **Material**, **Remaining Life (years)**, the consequence and probability ratings, and **Risk**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433362424-4alkmxvtnhd-semi-quantitative-assessment-04-result-row.png?fm=auto&auto=compress%2Cformat" width="800" height="162" alt="DOC-TEST-TANK-1 result row highlighted" />
+  </Step>
+
+  <Step title="Open the row and read the Audit Log" title-type="p">
+    Click the row. The read-only **Semi-Quantitative Assessment** dialog shows each rating as a tile. The **Audit Log** explains how each rating was set, for example _“WATER is inert and non-flammable. Operating temperature is less than 60°C/140°F. Consequence set to LOW.”_
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433365996-5dnrsmpyt2x-semi-quantitative-assessment-05-audit-log.png?fm=auto&auto=compress%2Cformat" width="800" height="566" alt="Audit Log highlighted on the Semi-Quantitative Assessment dialog" />
+  </Step>
+
+  <Step title="Click Close" title-type="p">
+    Click **Close** to go back to the list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433370629-mr9k29yg129-semi-quantitative-assessment-06-close.png?fm=auto&auto=compress%2Cformat" width="800" height="307" alt="Close button highlighted on the Semi-Quantitative Assessment dialog" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                                                                                                                                                                           | Type              | Notes                                                    |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | -------------------------------------------------------- |
+| Unit / Asset Type / Tag                                                                                                                                                                                         | Filter            | Narrow the list to one unit, asset type, or set of tags. |
+| Environmental / Financial / Fluid / Inventory / Location / Population / Pressure / Standby / Overall CoF                                                                                                        | Filter and column | Consequence of Failure ratings.                          |
+| Internal Corrosion / External Corrosion / Weld Corrosion / Creep / Erosion / Fatigue / Internal SCC / External SCC / Fouling / Temp Embrittlement / Wet H2S / Hot H2S / Failure To Open / Leakage / Overall PoF | Filter and column | Probability of Failure ratings.                          |
+| Risk                                                                                                                                                                                                            | Filter and column | Risk of Failure.                                         |
+| Clear Filters                                                                                                                                                                                                   | Button            | Resets every filter.                                     |
+| Tag / Asset Section / Circuit ID / Material                                                                                                                                                                     | Column            | Which asset section and circuit material the row is for. |
+| Remaining Life (years)                                                                                                                                                                                          | Column            | Calculated from the corrosion rate and allowable loss.   |
+| Audit Log                                                                                                                                                                                                       | Read-only         | How each rating was calculated.                          |
+| Comments                                                                                                                                                                                                        | Read-only         | Comments on the assessment.                              |
+
+## Troubleshooting
+
+| Issue                                                           | Solution                                                                                                                                                                                                                                                          |
+| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The asset has no row                                            | Run [Calculate Risk Assessment](/rbi-module/calculate-risk-assessment) for the asset, and check that the process circuit was added on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**.                                 |
+| The ratings can't be changed                                    | This page is read-only. Approve changes in [Review Multiple PIRs](/rbi-module/review-multiple-pirs) or in the asset's page PIR.                                                                                                                                   |
+| Overall PoF and Risk show **-**, and Remaining Life is **0.00** | The asset has no thickness readings (CML data), so no measured corrosion rate is available. The Audit Log shows _“No Measured Corrosion Rate value available or Measured Corrosion Rate = 0. Remaining Life set to 0.”_ Add thickness data, then calculate again. |
+| The list is empty                                               | Check **Unit** and **Tag**, or click **Clear Filters**.                                                                                                                                                                                                           |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Review Multiple PIRs" href="/rbi-module/review-multiple-pirs" icon="list-check" horizontal="false">
+    Review and approve the assessment.
+  </Card>
+
+  <Card title="Calculate Risk Assessment" href="/rbi-module/calculate-risk-assessment" icon="calculator" horizontal="false">
+    Recalculate after you change the asset's data.
+  </Card>
+</Columns>

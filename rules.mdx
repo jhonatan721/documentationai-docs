@@ -1,0 +1,199 @@
+# Rules in Task Master
+
+Create, edit, and delete inspection Rules in SHIELD Settings.
+
+## Overview
+
+A **Rule** links a [Task](/settings/task-master/tasks) to an asset type and an inspection interval, and uses **Rule Conditions** to decide which assets the Rule applies to. For example, a Rule can apply a Task at a set interval to the assets that match the conditions you set.
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  You need access to Settings to manage Task Master. If you don't see the Settings gear in the left sidebar, contact your SHIELD administrator.
+</Callout>
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  SHIELD automatically adds inspection schedules when an asset refreshes or you click the asset's **Recalculate**, **only if the asset matches the criteria in Admin / Settings → Task Master → Rules**. Adding CMLs or readings does not guarantee a particular schedule: the applicable Rule conditions determine whether the asset qualifies. See [How Asset Records Work Together](/assets/how-asset-records-work-together).
+</Callout>
+
+## Open Rules
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  Create your [Methods](/settings/task-master/methods) and [Tasks](/settings/task-master/tasks) first. Every Rule needs a Task.
+</Callout>
+
+<Steps>
+  <Step title="Open Settings and select Rules" title-type="p">
+    Click on **Settings** -> **Task Master** -> **Rules**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793993181352-d76boye97nq-rules-01-rules-open-rules.png?fm=auto&auto=compress%2Cformat" width="320" height="520" alt="Rules highlighted in the Task Master submenu" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Create a Rule
+
+<Steps>
+  <Step title="Click New Rule" title-type="p">
+    Click **+ New Rule** in the upper-right corner. The **Add Rule** form opens on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984096227-n07r9tr6mf8-rules-02-rules-list-new-rule.png?fm=auto&auto=compress%2Cformat" width="800" height="206" alt="Empty Add Rule form with the Name field highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Name" title-type="p">
+    Type a name for the Rule in **Name**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984103497-xwz2mejp6x-rules-04-new-rule-name.png?fm=auto&auto=compress%2Cformat" width="800" height="320" alt="Name field highlighted with a name entered" />
+  </Step>
+
+  <Step title="Choose the Asset Type" title-type="p">
+    **Asset Type** defaults to **Atm Tank**. Click it to choose **Atm Tank**, **Piping**, **Pipeline**, **Pressure Vessel**, or **PSV**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984117136-bdf53hcxavn-rules-08-new-rule-asset-type.png?fm=auto&auto=compress%2Cformat" width="800" height="392" alt="Asset Type dropdown highlighted and open" />
+
+    <Callout kind="danger" collapsed="false" color="#ef4444">
+      You can't change the **Asset Type** after the Rule is saved.
+    </Callout>
+  </Step>
+
+  <Step title="Open the Task dropdown" title-type="p">
+    Click **Task** to see the list of Tasks from Task Master.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984106846-d4f0gdu66es-rules-05-new-rule-task-dropdown.png?fm=auto&auto=compress%2Cformat" width="800" height="383" alt="Task dropdown highlighted and open" />
+  </Step>
+
+  <Step title="Choose the Task" title-type="p">
+    Click the Task this Rule should apply.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984110617-m3noe9ph3nn-rules-06-new-rule-task-selected.png?fm=auto&auto=compress%2Cformat" width="800" height="383" alt="Task field highlighted with a Task selected" />
+  </Step>
+
+  <Step title="Enter the Interval" title-type="p">
+    Type the number of months in **Interval (months)**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984113836-vnt5masma9o-rules-07-new-rule-interval.png?fm=auto&auto=compress%2Cformat" width="800" height="356" alt="Interval field highlighted" />
+  </Step>
+
+  <Step title="Set up the Rule Conditions" title-type="p">
+    Under **Rule Conditions**, each group starts with one filter row and an **And**/**Or** toggle (**And** by default). Click **Add Filter** to add another row, or **Add Group** to nest a sub-group. Click a group's **X** to remove it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984120470-qgb00tr096-rules-09-new-rule-add-group.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Add Group button highlighted with a nested group added" />
+
+    <Callout kind="info" collapsed="false" color="#f97316">
+      An empty group keeps Save disabled. Add a filter to it or remove it.
+    </Callout>
+  </Step>
+
+  <Step title="Choose the condition field" title-type="p">
+    Click the first dropdown in the filter row. It defaults to **Access** and lists the asset attributes you can filter on, such as **Asset Remaining Life**, **Corrosion Allowance**, **Current Risk**, and **Tank Type**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984124257-bpxv41m23c-rules-10-new-rule-condition-field.png?fm=auto&auto=compress%2Cformat" width="800" height="367" alt="Condition field dropdown highlighted and open" />
+  </Step>
+
+  <Step title="Choose the operator" title-type="p">
+    Click the second dropdown and choose **Is equal to** or **Is not equal to**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984127603-ynpsuc10ss-rules-11-new-rule-condition-operator.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Operator dropdown highlighted and open" />
+  </Step>
+
+  <Step title="Enter the value" title-type="p">
+    Type the value to compare against in the third box. Click a row's **X** to remove it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984131723-spy3mr8yeoa-rules-12-new-rule-condition-value.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Condition value box highlighted" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Review the toggles (see the Field Reference below), then click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984135549-937fs72lq57-rules-13-new-rule-save.png?fm=auto&auto=compress%2Cformat" width="800" height="253" alt="Save button highlighted on the Add Rule form" />
+  </Step>
+
+  <Step title="Confirm the Rule was created" title-type="p">
+    A green message reads **"Rule successfully created."** and the form changes to **Edit Rule**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984138873-thk2s598dzn-rules-14-new-rule-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="200" alt="Edit Rule form with the Rule successfully created message" />
+  </Step>
+</Steps>
+
+## Edit a Rule
+
+<Steps>
+  <Step title="Select the Rule and change the details" title-type="p">
+    Click the Rule's row in the list. The **Edit Rule** form opens on the right. Update the fields you need, for example the **Name**. **Asset Type** can't be changed.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984142603-p2prybbeaoa-rules-15-edit-rule-name.png?fm=auto&auto=compress%2Cformat" width="800" height="320" alt="Name field highlighted on the Edit Rule form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984145952-jj2walywxas-rules-16-edit-rule-save.png?fm=auto&auto=compress%2Cformat" width="800" height="253" alt="Save button highlighted on the Edit Rule form" />
+  </Step>
+
+  <Step title="Confirm the update" title-type="p">
+    A green message reads **"Rule successfully updated."**
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984149648-w3owa2nlh2-rules-17-edit-rule-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="200" alt="Rules page showing the Rule successfully updated message" />
+  </Step>
+</Steps>
+
+## Delete a Rule
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  Deleting a Rule can't be undone. Make sure you've selected the right Rule before you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Hover over the Rule" title-type="p">
+    If a Rule is open, click the **X** in the upper-right corner of the form to close it. Then move your mouse over the Rule's row. A **trash can icon** appears on the right side of the row.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984153641-4o9n82ixkd4-rules-18-delete-rule-trash-icon.png?fm=auto&auto=compress%2Cformat" width="482" height="224" alt="Trash can icon highlighted on the Rule row" />
+  </Step>
+
+  <Step title="Click the trash can icon and confirm" title-type="p">
+    Click the **trash can icon**. The **Delete Item** dialog asks _"Are you sure you want to delete the rule '\<name>'?"_ Click **Yes** to delete it, or **No** to keep it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984157393-7bfonrhixvs-rules-19-delete-rule-confirm.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Yes button highlighted in the Delete Item dialog" />
+  </Step>
+
+  <Step title="Confirm the Rule was deleted" title-type="p">
+    A green message reads **"Rule successfully deleted."** and the Rule no longer appears in the list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793984161409-exp99tpo5mp-rules-20-delete-rule-result.png?fm=auto&auto=compress%2Cformat" width="800" height="200" alt="Rules list showing the Rule successfully deleted message" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                 | Type              | Required | Description                                                                                                           |
+| ------------------------------------- | ----------------- | -------- | --------------------------------------------------------------------------------------------------------------------- |
+| Name                                  | Text              | Yes      | The name of the Rule.                                                                                                 |
+| Asset Type                            | Dropdown          | Yes      | **Atm Tank** (default), **Piping**, **Pipeline**, **Pressure Vessel**, or **PSV**. Read-only after the Rule is saved. |
+| Task                                  | Dropdown          | Yes      | The Task from Task Master that the Rule applies.                                                                      |
+| Interval (months)                     | Number            | Yes      | The inspection interval for the Rule, in months.                                                                      |
+| Conditional Interval                  | Toggle            | No       | Off by default. Turns on conditional interval behavior for the Rule.                                                  |
+| Next CML Due Date                     | Toggle            | No       | Off by default. Turns on Next CML Due Date behavior for the Rule.                                                     |
+| RBI                                   | Toggle            | No       | Off by default. Marks the Rule as an RBI Rule. Shown in the **RBI** column of the list.                               |
+| Active                                | Toggle            | No       | Off by default. Shown in the **Active** column of the list.                                                           |
+| Apply API 653 Table 6.1 Safeguards    | Toggle            | No       | Off by default. Applies the API 653 Table 6.1 safeguards to the Tank's Rules only.                                    |
+| Apply Rule For Initial Inspection     | Toggle            | No       | On by default. Applies the Rule to initial inspections.                                                               |
+| Apply Rule For Subsequent Inspections | Toggle            | No       | On by default. Applies the Rule to subsequent inspections.                                                            |
+| Rule Conditions                       | Condition builder | Yes      | Groups of filters joined by **And** or **Or**. Each filter has a field (asset attribute), an operator, and a value.   |
+
+## Troubleshooting
+
+| Issue                                                 | Solution                                                                                                              |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out                     | Fill in **Name**, **Task**, and **Interval (months)**, enter a value in every condition, and remove any empty groups. |
+| I can't change the Asset Type                         | **Asset Type** is read-only after the Rule is saved. To use a different asset type, create a new Rule.                |
+| I don't see a trash can icon                          | The **trash can icon** only appears when you hover over a Rule's row. Close any open Rule first.                      |
+| The count at the bottom still includes a deleted item | The count can look out of date right after a delete. Refresh the page to update it.                                   |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Tasks in Task Master" href="/settings/task-master/tasks" icon="list-check" horizontal="false">
+    Create the Tasks your Rules apply.
+  </Card>
+
+  <Card title="Recommendation Conditions" href="/settings/task-master/recommendation-conditions" icon="clipboard-list" horizontal="false">
+    Set up conditions and their recommendations.
+  </Card>
+</Columns>

@@ -1,0 +1,106 @@
+# Recommendations
+
+Review, update, and export inspection recommendations in SHIELD Task Master.
+
+## Overview
+
+A **Recommendation** is follow-up work raised during an inspection, such as repairing coating damage. Recommendations live inside an [Activity](/task-master/activities): you add them in the activity's **Recommendations** section. The **Recommendations** page lists the recommendations from every activity so you can track and update them in one place.
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  There's no **New** button on this page. To add a recommendation, open the [Activity](/task-master/activities) and click **+** next to **Recommendations**. Conditions and priorities are set up in Settings → Task Master → [Recommendation Conditions](/settings/task-master/recommendation-conditions) and [Recommendation Priorities](/settings/task-master/recommendation-priorities).
+</Callout>
+
+## Open Recommendations
+
+<Steps>
+  <Step title="Open Task Master and select Recommendations" title-type="p">
+    Click the **Task Master** icon in the left sidebar, then click **Recommendations**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346585191-5me84qer8e7-recommendations-01-open-recommendations.png?fm=auto&auto=compress%2Cformat" width="320" height="329" alt="Task Master calendar icon and the Recommendations row highlighted in the Task Master menu" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+Click **Filters** to narrow the list, for example by **Target Date From** and **To**, **Completion Date From** and **To**, **Scorecard**, or **Priority**.
+
+## Export Recommendations
+
+<Steps>
+  <Step title="Click Export" title-type="p">
+    Set any filters you need, then click **Export** in the upper-right corner.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346588944-z830bg44wj-recommendations-02-export.png?fm=auto&auto=compress%2Cformat" width="800" height="343" alt="Export button highlighted" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Edit a Recommendation
+
+<Steps>
+  <Step title="Click the recommendation's row" title-type="p">
+    Click the recommendation's row in the list. The **Edit Recommendation** form opens on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346593447-dbm766n8zth-recommendations-03-edit-recommendation.png?fm=auto&auto=compress%2Cformat" width="574" height="449" alt="Recommendation row highlighted in the list" />
+  </Step>
+
+  <Step title="Update the recommendation" title-type="p">
+    Update the fields you need, such as **Target Date**, **Condition**, or **Priority**. **Scorecard** and **Recommendation** are read-only. See the Field Reference below for the other fields.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346597726-yk14hzb1uko-recommendations-04-update.png?fm=auto&auto=compress%2Cformat" width="800" height="509" alt="Target Date, Condition, and Priority fields highlighted on the Edit Recommendation form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Scroll down, add **Recommendation Text** or attachments if needed, then click **Save**. **Save** becomes available once you change something.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346601280-8xdlvst4g5w-recommendations-05-save.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Save button highlighted at the bottom of the Edit Recommendation form after a change" />
+  </Step>
+</Steps>
+
+## How It Looks on the Asset
+
+Recommendations also show on their asset. Open the asset from **Assets** (choose the unit, then the asset). With **IDMS View** selected, the **Recommendations** card at the top of the page lists the asset's recommendations with their **Condition**, **Scorecard**, and **Status**.
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346605552-21ksi4vh1xd-recommendations-06-asset-recommendations.png?fm=auto&auto=compress%2Cformat" width="507" height="478" alt="Recommendations card highlighted on the TANK-2 asset page" />
+
+## Field Reference
+
+| Field                       | Type      | Description                                                                                       |
+| --------------------------- | --------- | ------------------------------------------------------------------------------------------------- |
+| Target Date                 | Date      | The date the recommendation should be completed by.                                               |
+| Failure Type                | Dropdown  | The type of failure.                                                                              |
+| Lost Opportunity Cost       | Number    | The lost opportunity cost.                                                                        |
+| Recommendation Age (months) | Read-only | How old the recommendation is, in months.                                                         |
+| Component                   | Dropdown  | The component the recommendation applies to.                                                      |
+| Lost Opportunity (BTU)      | Number    | The lost opportunity, in BTU.                                                                     |
+| SD Required                 | Toggle    | Off by default.                                                                                   |
+| Eq. Failed                  | Toggle    | Off by default.                                                                                   |
+| Send to CMMS                | Toggle    | Off by default.                                                                                   |
+| CMMS Work Order Number      | Text      | The work order number in your CMMS.                                                               |
+| Condition                   | Dropdown  | The condition, from [Recommendation Conditions](/settings/task-master/recommendation-conditions). |
+| Priority                    | Dropdown  | The priority, from [Recommendation Priorities](/settings/task-master/recommendation-priorities).  |
+| Scorecard                   | Read-only | The scorecard category, for example **COATING**.                                                  |
+| Recommendation              | Read-only | The recommendation wording.                                                                       |
+| Undo Complete               | Button    | Undoes the recommendation's completion.                                                           |
+| Completed Date              | Date      | The date the recommendation was completed.                                                        |
+| Completed By                | Text      | Who completed the recommendation.                                                                 |
+| Recommendation Text         | Text      | Extra text for the recommendation.                                                                |
+| Attachments                 | Table     | **File Name** and **Description** for each attached file.                                         |
+
+## Troubleshooting
+
+| Issue                                          | Solution                                                                                                                                                                                                 |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out              | **Save** becomes available once you change a field.                                                                                                                                                      |
+| I can't find a New button                      | Recommendations are added inside an [Activity](/task-master/activities), in its **Recommendations** section.                                                                                             |
+| I can't change the Scorecard or Recommendation | These are read-only on the Edit Recommendation form.                                                                                                                                                     |
+| The Condition or Priority I need isn't listed  | Ask your SHIELD administrator to add it in [Recommendation Conditions](/settings/task-master/recommendation-conditions) or [Recommendation Priorities](/settings/task-master/recommendation-priorities). |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Activities" href="/task-master/activities" icon="clipboard-check" horizontal="false">
+    Add recommendations to an activity.
+  </Card>
+
+  <Card title="Recommendation Conditions" href="/settings/task-master/recommendation-conditions" icon="clipboard-list" horizontal="false">
+    Set up conditions and their recommendations.
+  </Card>
+</Columns>

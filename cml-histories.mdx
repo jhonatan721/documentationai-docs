@@ -1,0 +1,134 @@
+# CML History
+
+Add, edit, and delete thickness readings on a CML.
+
+## Overview
+
+A **CML History** is where you enter thickness readings. Saving a reading recalculates that CML's corrosion rate, remaining life, retirement date, next inspection date, and MAOP, and can refresh schedules on the asset. Readings are manually entered here, not on an activity.
+
+## Add a reading
+
+<Steps>
+  <Step title="Expand the CML" title-type="p">
+    In the CMLs editor, click the down arrow on the left of the CML row to expand **CML Histories**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408928988-dky6hniz4d-cml-history-01-expand.png?fm=auto&auto=compress%2Cformat" width="800" height="219" alt="Expand chevron highlighted on CML 1, with the CML Histories section open" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click + next to CML Histories" title-type="p">
+    Click the **+** next to **CML Histories**. The **Add CML History** form opens. If this is the first reading, the nested grid shows **No histories found for selected CML**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408932529-wgub6t9auqm-cml-history-02-add.png?fm=auto&auto=compress%2Cformat" width="800" height="220" alt="Plus button next to CML Histories highlighted, with no histories yet" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Inspection Date" title-type="p">
+    Fill in **Inspection Date**. Click on the calendar icon and select the date or type in the date with digits only (for example `11102026`).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408936952-0i2kbiikv22c-cml-history-03-date.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Inspection Date set to 11/10/2026 on the Add CML History form" />
+  </Step>
+
+  <Step title="Choose the Inspector" title-type="p">
+    Open **Inspector** and choose an inspector.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408940577-i2n1qloqz6k-cml-history-04-inspector.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Inspector dropdown with Beveridge, Stuart highlighted" />
+  </Step>
+
+  <Step title="Enter the Measured Thickness" title-type="p">
+    Enter **Measured Thickness (in)**, the **Thickness (in)** copies that value. Optional fields include **Technician**, **Method**, **Velocity**, **Probe ID**, **Instrument ID**, **Surface Temp (°F)**, and **Comments**. **Active** defaults on; **Verified** defaults off. **Updated By** and **Update Date** are filled by the system.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408945361-iz6z1qjk8yb-cml-history-05-thickness.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Measured Thickness set to 0.45, with Thickness copied as 0.450" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408949027-q9a9apdr7q-cml-history-06-save.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Save button highlighted on the Add CML History form" />
+  </Step>
+
+  <Step title="Confirm the reading was created" title-type="p">
+    A green message reads **"CML History successfully created."** The history row appears under the CML. In this walkthrough the reading is **0.45 in** on **11/10/2026**. Because that thickness is below this CML's **T Min** of **0.5 in**, remaining life is negative (about **−109 yrs**), retirement and next-inspection dates fall in the past, and the CML row turns **red**. That is expected math — see [How Asset Records Work Together](/assets/how-asset-records-work-together).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408952709-w01vynlelp-cml-history-07-result.png?fm=auto&auto=compress%2Cformat" width="800" height="228" alt="Toast CML History successfully created, with the red CML row and the new 0.45 in history" />
+  </Step>
+</Steps>
+
+## Edit a reading
+
+<Steps>
+  <Step title="Open the history" title-type="p">
+    Click the pencil on the history row to open **Edit CML History**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408956264-vv4zcnehq1-cml-history-08-edit.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Edit CML History form for the reading on CML 1" />
+  </Step>
+
+  <Step title="Update Measured Thickness and Save" title-type="p">
+    Change the field you need. Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408959867-9kl5ci1ow74-cml-history-09-edit-thickness.png?fm=auto&auto=compress%2Cformat" width="800" height="774" alt="Measured Thickness updated to 0.44 on the Edit CML History form" />
+  </Step>
+
+  <Step title="Confirm the history was saved" title-type="p">
+    A green message reads **"CML History successfully saved."** The grid shows the updated thickness.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408964436-2ph7tu2r1hx-cml-history-10-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="228" alt="Toast CML History successfully saved with the updated history row" />
+  </Step>
+</Steps>
+
+## Delete a reading
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  This action can't be undone after you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Click the row trash icon" title-type="p">
+    Hover the history row and click the **trash** icon.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409088741-l2cenrb4ou-deletes-01-cml-history-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="268" alt="Trash icon highlighted on the CML History row" />
+  </Step>
+
+  <Step title="Confirm the delete" title-type="p">
+    In the **Delete Item** dialog, click **Yes** only if you intend to permanently delete the CML History.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409092114-ln7lw3dep1-deletes-02-cml-history-confirm.png?fm=auto&auto=compress%2Cformat" width="720" height="550" alt="Delete Item dialog asking Are you sure you want to delete the CML History?" />
+  </Step>
+
+  <Step title="Confirm the result" title-type="p">
+    The history row is gone. A green message may read **"CML History successfully saved."** (the wording says saved, but the history was deleted).
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409095729-ag3c00az9dm-deletes-03-cml-history-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="280" alt="Toast after deleting a CML History" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                                              | Type     | Notes                                                                   |
+| ---------------------------------------------------------------------------------- | -------- | ----------------------------------------------------------------------- |
+| Inspection Date                                                                    | Date     | Required. Enter digits only if typing (MMDDYYYY).                       |
+| Inspector                                                                          | Dropdown | Required.                                                               |
+| Measured Thickness (in)                                                            | Number   | Required.                                                               |
+| Thickness (in)                                                                     | Number   | Copies measured thickness.                                              |
+| Method                                                                             | Dropdown | NDE methods (a different list from Activity Method).                    |
+| Technician, Probe ID, Instrument ID, Velocity (in/μs), Surface Temp (°F), Comments | Optional |                                                                         |
+| Active / Verified                                                                  | Toggles  | **Active** defaults on. **Updated By** / **Update Date** are automatic. |
+
+## Troubleshooting
+
+| Issue                                                         | Solution                                                                                                          |
+| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Date won't accept input                                       | Clear the field and type digits only (MMDDYYYY).                                                                  |
+| Life is negative / dates are in the past / the CML row is red | The reading is below **T Min**. Check the measured thickness and the component's **T Min**.                       |
+| Toast says "saved" after delete                               | The toast wording still says **"CML History successfully saved."** after a delete. The history was still deleted. |
+| Next Insp Date remains after delete                           | The date may linger on the CML; re-open the CML or add a correct reading.                                         |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="CMLs" href="/assets/cmls" icon="location-dot" horizontal="false">
+    Manage the CML a reading belongs to.
+  </Card>
+
+  <Card title="How Asset Records Work Together" href="/assets/how-asset-records-work-together" icon="diagram-project" horizontal="false">
+    See how readings roll up to components and assets.
+  </Card>
+</Columns>

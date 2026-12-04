@@ -1,0 +1,191 @@
+# Activities
+
+Create, approve, and delete inspection activities; manage Also Credits and Considerations.
+
+## Overview
+
+An **Activity** records a completed inspection for an asset + **Task** (and **Method**). It lines up with an inspection schedule by **Task**, and only **after you approve the activity and click Save**. Child grids on the activity (**Also Credits**, **Recommendations**, **Considerations**, **Attachments**) are not durable until you save the activity.
+
+## Create an activity
+
+<Steps>
+  <Step title="Open Activities for the asset" title-type="p">
+    On the asset page, click the pencil on the **Activities** card. Task Master Activities opens, filtered to the asset.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408825616-u01jbeyxlh-activities-01-open-activities.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Pencil on the Activities card of the DOC-TEST-TANK-1 asset page" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click New Activity" title-type="p">
+    Click **+ New Activity**. The **Add Activity** form opens with **Unit**, **Asset Type**, and **Tag** prefilled.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408829887-hlkjtnh513-activities-02-add.png?fm=auto&auto=compress%2Cformat" width="800" height="246" alt="New Activity button highlighted on Task Master Activities" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Task" title-type="p">
+    Open **Task** and select the inspection task. This walkthrough uses **API 653 External Visual Inspection**. Leave **Advanced Tank** off unless you need it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408833489-h0zc6cdv4dm-activities-03-task.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Task dropdown with API 653 External Visual Inspection highlighted" />
+  </Step>
+
+  <Step title="Choose the Method" title-type="p">
+    Open **Method** and select the method. Activity Method is a different list from CML-history Method.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408837676-0dl72ghp3rnt-activities-04-method.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Method set to External Visual Inspection Checklist on the Add Activity form" />
+  </Step>
+
+  <Step title="Set the Completed Date" title-type="p">
+    Enter **Completed Date** (or pick it from the calendar). **Completed By** prefills with the current user.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408841912-fdn6p0vv3yt-activities-05-completed-date.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Completed Date calendar with November 10, 2026 selected" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Scroll to the bottom of the form. The **Also Credits**, **Recommendations**, **Considerations**, and **Attachments** grids start empty. Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408846005-a9b8v4w5u5-activities-06-save.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Save button highlighted at the bottom of the Add Activity form" />
+  </Step>
+
+  <Step title="Confirm the activity was saved" title-type="p">
+    The form title changes to **Edit Activity**, the footer shows **1 Activity**, and **Save** is grayed out until you make another change.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408850228-yzsmunuvxgo-activities-07-edit-title.png?fm=auto&auto=compress%2Cformat" width="800" height="540" alt="Edit Activity title after the new activity is saved, with Save grayed out" />
+  </Step>
+</Steps>
+
+## Also Credits
+
+**Also Credits** lets this activity update _other_ tasks' schedules on the same asset when you later **Approve** the activity and click **Save**. Dialog Save only adds the row to the grid; you still need to save the activity.
+
+<Steps>
+  <Step title="Click + next to Also Credits" title-type="p">
+    On **Edit Activity**, click **+** next to **Also Credits**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408855003-pbnut18nxrf-activities-08-also-credits.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Plus button next to Also Credits highlighted on Edit Activity" />
+  </Step>
+
+  <Step title="Select the tasks to credit" title-type="p">
+    In the **Also Credits** dialog, check the other tasks this work should credit. Click **Save** on the dialog.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408859181-3tl26i1369b-activities-09-also-credits-select.png?fm=auto&auto=compress%2Cformat" width="800" height="449" alt="Also Credits dialog with TASK 1 checked" />
+  </Step>
+
+  <Step title="Save the activity" title-type="p">
+    **TASK 1** appears in the Also Credits table, and the activity **Save** button turns on. Click **Save** on the activity so the credit is kept.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408863016-x5p4ps9edv7-activities-10-also-credits-row.png?fm=auto&auto=compress%2Cformat" width="800" height="530" alt="TASK 1 row in the Also Credits table, with activity Save available" />
+  </Step>
+</Steps>
+
+## Considerations
+
+<Steps>
+  <Step title="Add a Consideration" title-type="p">
+    On **Edit Activity**, click **+** next to **Considerations**. The **Add Consideration** dialog opens. **Item** is required (Save stays disabled until it is filled).
+  </Step>
+
+  <Step title="Fill Item and Save" title-type="p">
+    Enter **Item** (and optional Consideration text or attachments), click **Save** on the dialog, then click **Save** on the activity. Dialog Save alone is not enough — leaving the activity without saving discards the new consideration.
+  </Step>
+</Steps>
+
+## Approve and undo approval
+
+Approving is what links the activity to the matching schedule, applies **Also Credits**, and surfaces its recommendations on the asset. **Approve** alone is not enough — you must click **Save** on the activity afterward.
+
+<Steps>
+  <Step title="Click Approve" title-type="p">
+    On **Edit Activity**, click **Approve**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408867294-q32qqcfowcb-activities-11-approve.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Approve button highlighted on Edit Activity" />
+  </Step>
+
+  <Step title="Review Undo Approval and Save" title-type="p">
+    The button becomes **Undo Approval**. **Approved By** and **Approved Date** fill in. The activity **Save** button turns on — click **Save** so the approval is kept.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408870895-9vkirgnxkvg-activities-12-undo-approval.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Undo Approval button with Approved By and Approved Date filled in, and Save available" />
+
+    <Callout kind="danger" collapsed="false" color="#ef4444">
+      Changes in the child grids (Also Credits, Recommendations, Considerations) do **not** stick until you click **Save** on the activity. Leaving the activity first discards unsaved child-grid edits.
+    </Callout>
+  </Step>
+
+  <Step title="Confirm the schedule and activity cards" title-type="p">
+    Back on the asset page, the matching **Inspection Schedule** row shows **Last Done** as the activity's **Completed Date** and **Next Due** as Last Done + Interval. **Also Credits** updates the other credited tasks' schedules the same way. In this walkthrough those dates already matched the completed date, so the card looks the same as before approval.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408874461-00gn2pemeoa6-activities-13-schedule-card.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Inspection Schedule card after the activity is approved and saved" />
+
+    The **Activities** card shows the task, the activity date, and **Approved Y**. Recommendations created on the activity also appear on the **Recommendations** card after approval.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408878801-a3jiefu3vjj-activities-14-activities-card.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Activities card showing API 653 External Visual Inspection with Approved Y" />
+  </Step>
+
+  <Step title="Undo Approval if needed" title-type="p">
+    Click **Undo Approval**. Approved By / Date clear. Click **Save** on the activity to keep the change.
+  </Step>
+</Steps>
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  Recommendations created on the activity appear on the asset's Recommendations card and in Task Master Recommendations after the activity is approved and saved. See [Recommendations](/assets/recommendations).
+</Callout>
+
+## Delete an activity
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  There is no extra recovery after you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Click the row trash icon" title-type="p">
+    On Task Master Activities, hover the activity row and click the **trash** icon.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409136956-hiyo6jkylq-deletes-13-activity-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="246" alt="Trash icon highlighted on the API 653 External Visual Inspection activity row" />
+  </Step>
+
+  <Step title="Confirm the delete" title-type="p">
+    In the **Delete Item** dialog, click **Yes** only if you intend to permanently delete the activity.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409141077-2dn0ee22cx-deletes-14-activity-confirm.png?fm=auto&auto=compress%2Cformat" width="720" height="550" alt="Delete Item dialog asking Are you sure you want to delete the activity for the tag DOC-TEST-TANK-1?" />
+  </Step>
+
+  <Step title="Confirm the result" title-type="p">
+    A green message reads **"Activity successfully deleted."** The row is gone.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409145287-pjkbiuqjq4-deletes-15-activity-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="280" alt="Toast Activity successfully deleted" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                        | Type       | Notes                                                                                                       |
+| ---------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------- |
+| Unit / Asset Type / Tag      | Text       | Prefill from the asset.                                                                                     |
+| Task                         | Dropdown   | Required. Matches the schedule by Task on approval.                                                         |
+| Method                       | Dropdown   | Inspection method list.                                                                                     |
+| Completed Date               | Date       | Defaults to today. Becomes schedule Last Done on approval.                                                  |
+| Completed By                 | Text       | Prefills with the current user.                                                                             |
+| Approve / Undo Approval      | Button     | Sets or clears Approved By / Date. You must **Save** the activity after Approve or Undo Approval.           |
+| Also Credits                 | Child grid | Other tasks credited by this activity; their schedules also update when the activity is approved and saved. |
+| Recommendations              | Child grid | Findings; see [Recommendations](/assets/recommendations).                                                   |
+| Considerations               | Child grid | Item required per row.                                                                                      |
+| Attachments                  | Child grid | Optional.                                                                                                   |
+| Updated / Approved By / Date | Auto       | System-filled; Approved fields fill on Approve.                                                             |
+
+## Troubleshooting
+
+| Issue                                                       | Solution                                                                        |
+| ----------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Schedule dates didn't change after saving the activity      | Approve the activity, then Save. Unapproved activities do not update schedules. |
+| Also Credits / Recommendations / Considerations disappeared | Child-grid dialog Save is not enough — click **Save** on the activity.          |
+| Approval didn't stick                                       | After you click **Approve**, click **Save** on the activity.                    |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Inspection Schedules" href="/assets/inspection-schedules" icon="calendar-check" horizontal="false">
+    Create schedules and understand Recalculate vs approval updates.
+  </Card>
+
+  <Card title="Recommendations" href="/assets/recommendations" icon="list-check" horizontal="false">
+    Add findings inside an activity.
+  </Card>
+</Columns>

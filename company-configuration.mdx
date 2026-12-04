@@ -1,0 +1,139 @@
+# Company Configuration
+
+Reference for company-wide settings in SHIELD.
+
+## Overview
+
+**Company Configuration** holds settings that apply to your whole company in SHIELD: licensing, units of measure, document locations, inspection defaults, screen minimum wall calculations, and RBI limits. The examples below come from the PROtect LLC company.
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  You need access to Settings to open Company Configuration. Most fields may be grayed out for your account, so editing them may require administrator rights. Contact your SHIELD administrator if you need a change.
+</Callout>
+
+## Open Company Configuration
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  These settings affect calculations across your whole company. Change them carefully, and check with your team before you save.
+</Callout>
+
+<Steps>
+  <Step title="Open Settings and select Company Configuration" title-type="p">
+    Click the **Settings gear in the left sidebar** (the last icon), then click **Company Configuration**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246261055-x1abczskq8-company-configuration-01-open-company-configuration.png?fm=auto&auto=compress%2Cformat" width="320" height="516" alt="Settings gear and Company Configuration highlighted" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246265191-54ddydhqbhc-company-configuration-02-config-top.png?fm=auto&auto=compress%2Cformat" width="800" height="520" alt="Top of the Company Configuration page with Licensing, Licensed Products, Units, and Other" priority="true" fetch-priority="high" />
+
+## Licensing
+
+| Setting             | Description                          | Example    |
+| ------------------- | ------------------------------------ | ---------- |
+| License Key         | Your company's SHIELD license key.   | (hidden)   |
+| License Expiry Date | When your company's license expires. | 05/11/2076 |
+
+## Licensed Products
+
+The products your company is licensed for: **Mechanical Integrity**, **RBI**, **Chemtrack**, **Turnaround**, **Pipeline Integrity**, **Non-Destructive Testing**, and **Capital Projects**. All seven are ticked for PROtect LLC.
+
+## Units
+
+| Setting                      | Description                        | Example                             |
+| ---------------------------- | ---------------------------------- | ----------------------------------- |
+| Pressure Unit                | Unit for pressure values.          | Pounds per square inch gauge (psig) |
+| Temperature Unit             | Unit for temperature values.       | Fahrenheit (°F)                     |
+| Pressure Vessel Length Unit  | Unit for pressure vessel lengths.  | Feet (ft)                           |
+| Atmospheric Tank Length Unit | Unit for tank lengths.             | Feet (ft)                           |
+| Thickness Unit               | Unit for thickness values.         | Inch (in)                           |
+| Component Diameter Unit      | Unit for component diameters.      | Inch (in)                           |
+| Volume Unit (non-Tank)       | Unit for volumes other than tanks. | Cubic Feet (ft³)                    |
+| Tank Volume Unit             | Unit for tank volumes.             | Barrels (bbl)                       |
+| Velocity Unit                | Unit for velocities.               | Feet per second (ft/s)              |
+
+## Other
+
+| Setting                     | Description                                    | Example                  |
+| --------------------------- | ---------------------------------------------- | ------------------------ |
+| Sharepoint Site Id          | The ID of your company's SharePoint site.      | (hidden)                 |
+| Sharepoint Site URL         | The address of your SharePoint site.           | (company SharePoint URL) |
+| Logo URL                    | The address of your company logo image.        | A web address            |
+| Shield Group Id             | Your company's SHIELD group ID.                | (hidden)                 |
+| Document Library            | The document library SHIELD uses.              | Documents                |
+| Project Publish Folder Name | The folder name used when publishing projects. | project\_publish         |
+| Certification Directory     | The folder used for inspector certifications.  | Inspector Certifications |
+
+## Inspection Defaults
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246269089-i57t35sorjp-company-configuration-03-config-middle.png?fm=auto&auto=compress%2Cformat" width="320" height="609" alt="Inspection defaults and the B31.1 and B31.3 screen min wall settings, with View B31.1 Data highlighted" />
+
+| Setting                                            | Description                                             | Example |
+| -------------------------------------------------- | ------------------------------------------------------- | ------- |
+| Min Corrosion Rate (in)                            | The company-wide minimum corrosion rate.                | 0.5     |
+| Min CML Months                                     | The company-wide minimum CML interval, in months.       | 12      |
+| CML Remaining Life Caution Value in years (Yellow) | Remaining life at which a CML shows a caution (yellow). | 2       |
+| CML Remaining Life Alert Value in years (Red)      | Remaining life at which a CML shows an alert (red).     | 0       |
+| Use Nominal Tolerance                              | Turns nominal tolerance on or off.                      | Off     |
+
+Each Unit also has its own Min. CML Interval and Min. Corrosion Rate. See Create a New Unit.
+
+## Piping/Pipeline - Screen Min Wall Calculation
+
+Choose how the screen minimum wall is calculated for each piping code: **B31.1**, **B31.3**, **B31.4**, and **B31.8**. Each code has the same five options:
+
+| Option                                                    | Description                                                                      |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Configured Lookup Table                                   | Uses the lookup table for that code. Selected for all four codes in PROtect LLC. |
+| Nominal - (Percentage of Nominal)                         | Based on a percentage of nominal thickness.                                      |
+| Nominal - (Percentage of Nominal) - (Corrosion Allowance) | Based on a percentage of nominal thickness, less the corrosion allowance.        |
+| Nominal - (Fixed Number)                                  | Based on nominal thickness and a fixed number.                                   |
+| Nominal - (Fixed Number) - (Corrosion Allowance)          | Based on nominal thickness and a fixed number, less the corrosion allowance.     |
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246273218-f1jnr74alr4-company-configuration-04-config-lower.png?fm=auto&auto=compress%2Cformat" width="800" height="468" alt="B31.4 and B31.8 screen min wall settings" />
+
+Click **View B31.1 Data** (or the button for B31.3, B31.4, or B31.8) to open a read-only table with **Size (in)**, **Min Wall (Ferrous)**, and **Min Wall (Non-Ferrous)**. Click **Close** to close it.
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246276893-849sl4a7mr-company-configuration-05-config-b31-1-data.png?fm=auto&auto=compress%2Cformat" width="640" height="870" alt="B31.1 Data dialog showing Size, Min Wall Ferrous, and Min Wall Non-Ferrous" />
+
+## Pressure Vessel and Tanks - Screen Min Wall
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246280699-dzpjxabjumb-company-configuration-06-config-bottom.png?fm=auto&auto=compress%2Cformat" width="800" height="471" alt="Pressure Vessel, Tanks, and RBI settings with the Clear and Save buttons" />
+
+| Setting                                       | Description                                                          | Example                                |
+| --------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------- |
+| Pressure Vessel - Screen Min Wall Calculation | **Shield Standard Component Calculations** or **Fixed Value**.       | Shield Standard Component Calculations |
+| Fixed Screen Min Wall (in)                    | The fixed screen minimum wall used when **Fixed Value** is selected. | (blank)                                |
+| Tanks - Screen Min Wall (in)                  | The screen minimum wall for tanks.                                   | 0.5                                    |
+
+## RBI
+
+| Setting                              | Description                                                  | Example                |
+| ------------------------------------ | ------------------------------------------------------------ | ---------------------- |
+| Low Pressure Limit (psig)            | The low pressure limit used by RBI.                          | 2                      |
+| High Pressure Limit (psig)           | The high pressure limit used by RBI.                         | 4                      |
+| Internal Corrosion Rate              | **Highest Corrosion Rate** or **Individual Corrosion Rate**. | Highest Corrosion Rate |
+| Remaining Life (Years) - Lower Limit | The lower remaining-life limit used by RBI.                  | 4                      |
+| Remaining Life (Years) - Upper Limit | The upper remaining-life limit used by RBI.                  | 8                      |
+
+## Save or Clear Changes
+
+The **Clear** and **Save** buttons at the bottom of the page stay disabled until you change something. Click **Save** to apply your changes.
+
+## Troubleshooting
+
+| Issue                                 | Solution                                                                     |
+| ------------------------------------- | ---------------------------------------------------------------------------- |
+| The fields are grayed out             | Editing may require administrator rights. Contact your SHIELD administrator. |
+| **Save** and **Clear** are grayed out | They turn on only after you change a setting.                                |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Create a New Unit" href="/settings/units/create-units" icon="plus" horizontal="false">
+    Set Min. CML Interval and Min. Corrosion Rate for each Unit.
+  </Card>
+
+  <Card title="RBI: Risk Levels, Matrix, and Assessment Rules" href="/settings/rbi" icon="chart-line" horizontal="false">
+    View your RBI reference data.
+  </Card>
+</Columns>

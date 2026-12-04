@@ -1,0 +1,129 @@
+# Schedules
+
+View, filter, add, edit, and export inspection schedules in SHIELD Task Master.
+
+## Overview
+
+The **Task Master Inspection Schedules** page lists the inspection schedules for your assets. Each schedule ties a [Task](/settings/task-master/tasks) and its [Method](/settings/task-master/methods) to one asset (Tag), with an interval and the dates the inspection was last done and is next due.
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  SHIELD adds schedules automatically when an asset refreshes, when you click the asset's **Recalculate**, and on other triggers, **only if the asset matches the criteria in Settings → Task Master → [Rules](/settings/task-master/rules)**. When an [Activity](/task-master/activities) for the same Task is approved and saved, the schedule's **Last Done** changes to the activity's completed date.
+</Callout>
+
+## Open Schedules
+
+<Steps>
+  <Step title="Open Task Master and select Schedules" title-type="p">
+    Click the **Task Master** icon in the left sidebar, then click **Schedules**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346608918-xo8ucincjod-schedules-01-open-schedules.png?fm=auto&auto=compress%2Cformat" width="320" height="329" alt="Task Master calendar icon and the Schedules row highlighted in the Task Master menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Filter the list" title-type="p">
+    Click **Filters** to show or hide the filters. You can filter by **Site**, **Unit**, **Manager**, **Asset Type(s)**, **Task**, **Tag**, **Thickness Task**, **RBI Task**, **Next Due Date From** and **To**, and **Last Done Date From** and **To**. The **Show Active Units Only**, **Show Active Schedules Only**, **Show Active Assets Only**, and **Show Non-PSM Assets** checkboxes are ticked by default. Click **Clear Dates** to empty a pair of date filters.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346612319-nukn9a4xvud-schedules-02-filters.png?fm=auto&auto=compress%2Cformat" width="800" height="300" alt="Filters toggle highlighted above the expanded schedule filters" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Add a Schedule
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  To save a schedule, fill in **Tag**, **Interval (months)**, **Task**, **Method**, **Last Done**, and **Next Due**. **Save** stays grayed out until all of them are filled in.
+</Callout>
+
+<Steps>
+  <Step title="Click New Schedule" title-type="p">
+    Click **+ New Schedule** in the upper-right corner. The **Add Schedule** form opens on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346615923-ofj9tq1h0a-schedules-03-new-schedule.png?fm=auto&auto=compress%2Cformat" width="800" height="419" alt="New Schedule button highlighted" />
+  </Step>
+
+  <Step title="Fill in the required fields" title-type="p">
+    Choose the **Unit** and **Asset Type**, then choose the **Tag**. Enter the **Interval (months)**, choose the **Task** and its **Method**, and enter the **Last Done** and **Next Due** dates.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346619317-nc9vz9u8m48-schedules-04-required-fields.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Tag, Interval, Task, Method, Last Done, and Next Due fields highlighted on a filled-in Add Schedule form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Scroll down, set the toggles and **Comments** if needed (see the Field Reference below), then click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346622658-pzlax2ys3go-schedules-05-save.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Save button highlighted at the bottom of the Add Schedule form" />
+  </Step>
+</Steps>
+
+## Edit a Schedule
+
+<Steps>
+  <Step title="Click the schedule's row" title-type="p">
+    Click the schedule's row in the list. There's no separate Edit button.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346626094-ni121vuz6c-schedules-06-edit-schedule.png?fm=auto&auto=compress%2Cformat" width="574" height="449" alt="Schedule row highlighted in the list" />
+  </Step>
+
+  <Step title="Update the schedule and save" title-type="p">
+    The **Edit Schedule** form opens on the right. Fields such as **Unit**, **Asset Type**, **Tag**, **Rule**, and **Logic** are read-only. Update the fields you need, such as **Method**, **Last Done**, **Next Due**, **Recalculate**, or **Comments**. **Save** becomes available once you change something. Scroll down and click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346629509-uogkrzhodyn-schedules-07-edit-form.png?fm=auto&auto=compress%2Cformat" width="800" height="512" alt="Save button highlighted on the Edit Schedule form after a change" />
+  </Step>
+</Steps>
+
+## Export Schedules
+
+<Steps>
+  <Step title="Click Export" title-type="p">
+    Set any filters you need, then click **Export** in the upper-right corner.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346633085-734uedmz1ti-schedules-08-export.png?fm=auto&auto=compress%2Cformat" width="800" height="419" alt="Export button highlighted" />
+  </Step>
+</Steps>
+
+## How It Looks on the Asset
+
+A schedule also shows on its asset. Open the asset from **Assets** (choose the unit, then the asset). With **IDMS View** selected, the **Inspection Schedule** card at the top of the page lists the asset's schedules with their **Task**, **Last Done**, and **Next Due** dates. Use the **Active Only** toggle on the card to show only active schedules.
+
+<Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794346636935-bgqyo6ynigm-schedules-09-asset-inspection-schedule.png?fm=auto&auto=compress%2Cformat" width="800" height="482" alt="Inspection Schedule card highlighted on the TANK-2 asset page" />
+
+## Field Reference
+
+| Field                    | Type      | Required | Description                                                                                                                          |
+| ------------------------ | --------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Unit                     | Dropdown  | Yes      | The unit the asset belongs to.                                                                                                       |
+| Asset Type               | Dropdown  | Yes      | The asset type, such as **Atm Tank**.                                                                                                |
+| Tag                      | Dropdown  | Yes      | The asset the schedule is for.                                                                                                       |
+| Interval (months)        | Number    | Yes      | The inspection interval, in months.                                                                                                  |
+| Rule                     | Read-only | No       | The [Rule](/settings/task-master/rules) linked to the schedule. Shown on the Edit form.                                              |
+| Logic                    | Read-only | No       | How the interval is applied, for example **Fixed Interval (Manual)**. Shown on the Edit form.                                        |
+| Task                     | Dropdown  | Yes      | The [Task](/settings/task-master/tasks) to schedule.                                                                                 |
+| Method                   | Dropdown  | Yes      | The [Method](/settings/task-master/methods) for the Task.                                                                            |
+| Last Done                | Date      | Yes      | The date the inspection was last done.                                                                                               |
+| Next Due                 | Date      | Yes      | The date the inspection is next due.                                                                                                 |
+| Recalculate              | Button    | No       | Recalculates the schedule based on your edits. Available on the Add form once the fields are filled in; grayed out on the Edit form. |
+| Created By, Created Date | Read-only | No       | Who created the schedule, and when.                                                                                                  |
+| Updated By, Updated Date | Read-only | No       | Who last updated the schedule, and when.                                                                                             |
+| RBI Task                 | Toggle    | No       | Off by default. Shown in the **RBI** column of the list.                                                                             |
+| Active                   | Toggle    | No       | On by default.                                                                                                                       |
+| Manual Task              | Toggle    | No       | Grayed out on the form.                                                                                                              |
+| Hold Next Due Date       | Toggle    | No       | Off by default.                                                                                                                      |
+| Comments                 | Text      | No       | Free-text comments about the schedule.                                                                                               |
+
+## Troubleshooting
+
+| Issue                                                    | Solution                                                                                                                                                                                  |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out                        | On the Add form, fill in **Tag**, **Interval (months)**, **Task**, **Method**, **Last Done**, and **Next Due**. On the Edit form, **Save** becomes available once you change a field.     |
+| An asset has no schedule                                 | Schedules are only added automatically when the asset matches the criteria in [Rules](/settings/task-master/rules). Check the Rule conditions, or add the schedule with **New Schedule**. |
+| A schedule's Last Done didn't change after an inspection | The schedule updates once an [Activity](/task-master/activities) for the same Task is approved and saved.                                                                                 |
+| I can't find a schedule                                  | Check the **Filters**. The **Show Active** checkboxes hide inactive units, schedules, and assets.                                                                                         |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Activities" href="/task-master/activities" icon="clipboard-check" horizontal="false">
+    Record completed inspections and update their schedules.
+  </Card>
+
+  <Card title="Rules in Task Master" href="/settings/task-master/rules" icon="list-check" horizontal="false">
+    Set the criteria that add schedules automatically.
+  </Card>
+</Columns>

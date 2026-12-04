@@ -1,0 +1,181 @@
+# Inspection Schedules
+
+Create, edit (with Recalculate), and delete inspection schedules on a SHIELD asset.
+
+## Overview
+
+An **Inspection Schedule** belongs to an asset + a **Task**. It stores the interval, last done, and next due dates for that task. Schedules are not children of activities or CMLs. Matching happens later by **Task** when you approve an activity.
+
+## Automatically added schedules
+
+SHIELD automatically adds inspection schedules when an asset refreshes or you click the asset's **Recalculate**, **only if the asset matches the criteria in Settings → Task Master → [Rules](/settings/task-master/rules)**. Adding CMLs or readings does not guarantee a particular schedule: the applicable Rule conditions determine whether the asset qualifies.
+
+## Create a schedule
+
+<Steps>
+  <Step title="Open Schedules for the asset" title-type="p">
+    On the asset page, click the pencil on the **Inspection Schedule** card. Task Master opens with Inspection Schedules filtered to the asset.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409205661-qbp80bu8ged-schedules-01-open-editor.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Pencil on the Inspection Schedule card of the DOC-TEST-TANK-1 asset page" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click New Schedule" title-type="p">
+    Click **+ New Schedule**. The **Add Schedule** form opens with **Unit**, **Asset Type**, and **Tag** prefilled.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409210267-81odxufdy4u-schedules-02-add.png?fm=auto&auto=compress%2Cformat" width="800" height="246" alt="New Schedule button highlighted on Task Master Inspection Schedules" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Choose the Task" title-type="p">
+    Open **Task** and select the inspection task.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409213844-fxgcmh5h0s-schedules-03-task.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Task dropdown with API 653 External Visual Inspection highlighted" />
+  </Step>
+
+  <Step title="Choose the Method" title-type="p">
+    Open **Method** and select the method.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409218649-33nw3g1o0pv-schedules-04-method.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Method set to External Visual Inspection Checklist on the Add Schedule form" />
+  </Step>
+
+  <Step title="Enter the Interval" title-type="p">
+    Enter **Interval (months)**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409222537-k4ani71gbig-schedules-05-interval.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Interval set to 60 months on the Add Schedule form" />
+  </Step>
+
+  <Step title="Enter Last Done" title-type="p">
+    Enter **Last Done**. **Next Due** does **not** update on its own when you change Last Done or Interval.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409226573-482nzvhyd94-schedules-06-last-done.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Last Done set to 11/10/2026, with Next Due still empty" />
+  </Step>
+
+  <Step title="Click Recalculate" title-type="p">
+    Click **Recalculate**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409231047-zqo2g3375so-schedules-07-recalculate.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Recalculate button highlighted next to Last Done and Next Due" />
+  </Step>
+
+  <Step title="Review Next Due" title-type="p">
+    **Next Due** fills as Last Done + Interval. In this walkthrough, **11/10/2026** + 60 months becomes **11/10/2031**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409234749-x6vtlsghwwf-schedules-08-next-due.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Next Due filled with 11/10/2031 after Recalculate" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Review the toggles if needed (**RBI Task** off, **Active** on, **Hold Next Due Date** off in this walkthrough), then click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409238396-hdiblub8n9-schedules-09-save.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Save button highlighted at the bottom of the Add Schedule form" />
+  </Step>
+
+  <Step title="Confirm the new row" title-type="p">
+    The grid shows the new row: **API 653 External Visual Inspection**, Method **External Visual Inspection Checklist**, Interval **60**, Logic **Fixed Interval (Manual)**, Last Done **11/10/2026**, and Next Due **11/10/2031**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409242199-ie6eqoeyhlq-schedules-10-created-row.png?fm=auto&auto=compress%2Cformat" width="800" height="240" alt="New API 653 External Visual Inspection schedule row in the grid" />
+  </Step>
+</Steps>
+
+## Edit a schedule (Recalculate)
+
+You can change values such as **Last Done**, **Next Due**, and **Comments**. **Next Due** still does not update on its own — click **Recalculate** after you change Last Done or Interval. **Logic** and **Rule** come from the Task.
+
+<Callout kind="info" collapsed="false" color="#f97316">
+  **Logic** and **Rule** are copied from the Task. Common Logic values include **Fixed Interval (Manual)**, **Conditional Interval**, and **Next CML Due Date**. Change Logic on the Task definition, not here.
+</Callout>
+
+<Steps>
+  <Step title="Open the schedule" title-type="p">
+    Click the schedule row to open **Edit Schedule**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409246356-jodm59dlvt-schedules-11-edit.png?fm=auto&auto=compress%2Cformat" width="800" height="541" alt="Edit Schedule form for API 653 External Visual Inspection" />
+  </Step>
+
+  <Step title="Add Comments" title-type="p">
+    Optionally edit **Comments**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409250337-g6heq7tghmi-schedules-12-comments.png?fm=auto&auto=compress%2Cformat" width="800" height="539" alt="Comments field filled with Doc test on the Edit Schedule form" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**. A green message reads **"Schedule successfully updated."**
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409254655-r4i7monkov-schedules-13-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="414" alt="Toast Schedule successfully updated on the Edit Schedule form" />
+  </Step>
+
+  <Step title="Review the asset card" title-type="p">
+    Back on the asset page, the **Inspection Schedule** card lists the schedules.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409258403-o7wb3odngh-schedules-14-card-rows.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Inspection Schedule card showing the API 653 and TASK 1 rows" />
+  </Step>
+</Steps>
+
+# How approving an activity updates a schedule
+
+An unapproved activity does **not** change schedule dates. When you **Approve** an activity (and **Save** it) whose **Task** matches a schedule on the same asset:
+
+- The schedule's **Last Done** becomes the activity's **Completed Date**.
+- **Next Due** becomes Last Done + Interval.
+
+**Also Credits** also updates the schedules for other credited tasks on the same asset when the activity is approved and saved. A Task can be configured to credit other Tasks in [Task Master Tasks](/settings/task-master/tasks#task-also-credits).
+
+There is no schedule id on the activity — the link is by **Task**, including other credited tasks, and only after approval and save. See [Activities](/assets/activities).
+
+## Delete a schedule
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  There is no extra recovery after you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Click the row trash icon" title-type="p">
+    Hover the schedule row and click the **trash** icon.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409149670-jizclt67qsa-deletes-16-schedule-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="246" alt="Trash icon highlighted on the API 653 External Visual Inspection schedule row" />
+  </Step>
+
+  <Step title="Confirm the delete" title-type="p">
+    In the **Delete Item** dialog, click **Yes** only if you intend to permanently delete the schedule.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409154195-hwslkbhra5s-deletes-17-schedule-confirm.png?fm=auto&auto=compress%2Cformat" width="720" height="550" alt="Delete Item dialog asking Are you sure you want to delete the schedule for the tag DOC-TEST-TANK-1?" />
+  </Step>
+
+  <Step title="Confirm the result" title-type="p">
+    A green message reads **"Schedule successfully deleted."** The row is gone. Other schedules on the same asset remain.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794409157967-an0csz9a2jl-deletes-18-schedule-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="280" alt="Toast Schedule successfully deleted" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                | Type     | Notes                                                                                                               |
+| ---------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------- |
+| Unit / Asset Type / Tag                              | Text     | Prefill from the asset.                                                                                             |
+| Task                                                 | Dropdown | Required. Drives Logic / Rule / Manual Task.                                                                        |
+| Method                                               | Dropdown | Required.                                                                                                           |
+| Interval (months)                                    | Number   | Required.                                                                                                           |
+| Last Done                                            | Date     | Required. Editable.                                                                                                 |
+| Next Due                                             | Date     | Required. Updates only when you click **Recalculate** (or when an approved, saved activity refreshes the schedule). |
+| Rule / Logic                                         | Text     | From the Task.                                                                                                      |
+| RBI Task / Active / Manual Task / Hold Next Due Date | Toggles  | **Manual Task** comes from the Task. **Active** defaults on.                                                        |
+| Comments                                             | Text     | Optional. Editable.                                                                                                 |
+| Created / Updated By / Date                          | Auto     | Filled by the system.                                                                                               |
+
+## Troubleshooting
+
+| Issue                                                      | Solution                                                                        |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Next Due didn't change after editing Last Done or Interval | Click **Recalculate**, then Save.                                               |
+| Logic looks wrong                                          | Logic comes from the Task; edit the Task, not the schedule.                     |
+| Schedule dates didn't move after saving an activity        | Approve the activity, then Save. Unapproved activities do not update schedules. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Activities" href="/assets/activities" icon="clipboard-check" horizontal="false">
+    Record completed inspections and approve them so schedules update.
+  </Card>
+
+  <Card title="How Asset Records Work Together" href="/assets/how-asset-records-work-together" icon="diagram-project" horizontal="false">
+    See how schedules connect to activities and rules.
+  </Card>
+</Columns>

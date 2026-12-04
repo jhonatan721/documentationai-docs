@@ -1,0 +1,101 @@
+# Generate Template
+
+Generate a blank Excel import template in the SHIELD Import/Export module.
+
+## Overview
+
+**Generate Template** builds a blank Excel workbook that you fill in and bring back in with **Import**. Tick one or more record types, then click **Generate Excel Template**. The browser downloads **ShieldTemplates.xlsx** with one sheet per record type you ticked.
+
+The example below builds a **Process Streams** template.
+
+<Callout kind="info" collapsed="false">
+  You need access to the **Import/Export** module in SHIELD. Open it from the left navigation: **Import/Export** → **Generate Template**.
+</Callout>
+
+## Generate an Excel template
+
+<Steps>
+  <Step title="Open Generate Template">
+    In the left navigation, open **Import/Export** and click **Generate Template**. The **Generate Excel Templates/View** page opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519628467-npbxnq2b7e-generate-template-01-open-generate-template.png?fm=auto&auto=compress%2Cformat" alt="Generate Template highlighted in the Import/Export menu" width="800" height="446" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Tick the record types">
+    Tick each record type you want a sheet for. The example ticks **Process Streams** under **RBI**. **Generate Excel Template** stays grayed out until at least one box is ticked.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519632929-f8fkm1af8js-generate-template-02-process-streams-checkbox.png?fm=auto&auto=compress%2Cformat" alt="Process Streams checkbox ticked in the RBI group" width="800" height="446" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click Generate Excel Template">
+    Click **Generate Excel Template**. **Clear** unticks every box instead.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519637686-v577pks566m-generate-template-03-generate-excel-template.png?fm=auto&auto=compress%2Cformat" alt="Generate Excel Template button highlighted" width="800" height="446" />
+  </Step>
+
+  <Step title="Open the downloaded template">
+    The browser saves the file as **ShieldTemplates.xlsx**. Open it in Excel and fill it in.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519641723-mbquhu302o-generate-template-04-downloaded-template.png?fm=auto&auto=compress%2Cformat" alt="ShieldTemplates.xlsx in the browser's recent downloads" width="800" height="482" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+### Template checkboxes
+
+| Group           | Checkboxes                                                                                                                                                                                                            |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Asset           | ATM Tank, Piping, Pipeline, Pressure Vessel, PSV, Asset Attachments                                                                                                                                                   |
+| Component       | ATM Tank, Piping, Pipeline, Pressure Vessel                                                                                                                                                                           |
+| CML             | CML                                                                                                                                                                                                                   |
+| CML History     | CML History                                                                                                                                                                                                           |
+| TaskMaster      | Inspection Schedule, Activities, Recommendations, Considerations, Activity Attachments, Recommendation Attachments, Consideration Attachments, Advanced Tank Methods                                                  |
+| RBI             | Process Streams, Process Stream Chemicals, Process Stream Contaminants, Process Circuits, Process Circuit Corrosion, Process Circuit Qualitative, Process Circuit IOW, Process Stream IOW, Process Circuit Asset, PIR |
+| Project Manager | One Time Activities                                                                                                                                                                                                   |
+| Certifications  | Certifications, Inspectors, Inspector Certifications, Inspector Certification Attachments                                                                                                                             |
+| ChemTrack       | ChemTrack Samples, ChemTrack Contaminants, ChemTrack Sample Histories                                                                                                                                                 |
+
+### Buttons
+
+| Button                  | What it does                                                                     |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| Clear                   | Unticks every checkbox.                                                          |
+| Generate Excel Template | Downloads **ShieldTemplates.xlsx**. Grayed out until at least one box is ticked. |
+
+### What's in the workbook
+
+The workbook has one sheet for each record type you ticked, plus the helper sheets **LOOKUP** and **METHODS**. Excel hides the helper sheets, so you normally see only your record sheets.
+
+For **Process Streams**, the **PROCESS\_STREAMS** sheet has these columns, with one stream per row:
+
+| Column       | What to enter                                                |
+| ------------ | ------------------------------------------------------------ |
+| UNIT\_CODE   | The unit's **code**, for example **UF-2** for **UNIT TEST**. |
+| STREAM\_ID   | A short, unique Process Stream ID, for example **CFS-101**.  |
+| STREAM\_NAME | The Process Stream Name, for example **Crude Feed Stream**.  |
+| COMMENTS     | Optional notes.                                              |
+
+<Callout kind="info" collapsed="false">
+  **UNIT\_CODE** takes the unit's code, not its display name. For example, **UNIT TEST** has the code **UF-2**. Export the same record type from **Export/View** to see the codes your units use.
+</Callout>
+
+## Troubleshooting
+
+| Issue                                 | Solution                                                                                            |
+| ------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Generate Excel Template is grayed out | Tick at least one checkbox.                                                                         |
+| A sheet I need isn't in the workbook  | Tick its checkbox and generate the template again.                                                  |
+| I don't know a unit's code            | Export the same record type from **Export/View**. The **UNIT\_CODE** column shows each unit's code. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Import" icon="file-import" href="/import-export/import">
+    Upload the filled template into SHIELD.
+  </Card>
+
+  <Card title="Export/View" icon="file-export" href="/import-export/export-view">
+    Export records to see unit codes and existing data.
+  </Card>
+</Columns>

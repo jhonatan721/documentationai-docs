@@ -1,0 +1,118 @@
+# Create a New Unit
+
+A Unit is a process unit or facility area within a Site. Your equipment and inspection data are organized under Units, add a new Unit under a Site in SHIELD Settings.
+
+## Overview
+
+The Units page lists every Unit with its code, startup date, manager, and inspection settings. You can narrow the list with the **Manager** and **Site** filters at the top of the page.
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  You need access to Settings to manage Units. If you don't see the Settings gear in the left sidebar, contact your SHIELD administrator.
+</Callout>
+
+## Create a Unit
+
+<Steps>
+  <Step title="Open Settings and select Units" title-type="p">
+    Click the **Settings gear in the left sidebar** (the last icon), then click **Units** in the Settings menu.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793993148602-54lhnrg6x7y-create-units-01-open-settings-units.png?fm=auto&auto=compress%2Cformat" width="320" height="420" alt="Settings gear and Units menu item highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click New Unit" title-type="p">
+    On the Units page, click **New Unit** in the upper-right corner.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896757774-3bzoxlar005-create-units-02-units-list-new-unit.png?fm=auto&auto=compress%2Cformat" width="800" height="206" alt="New Unit button highlighted on the Units page" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Unit Name" title-type="p">
+    Click the **Unit Name** field to start. Type a name for the Unit in **Unit Name**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896765201-n0hphyi8dxe-create-units-04-new-unit-enter-name.png?fm=auto&auto=compress%2Cformat" width="800" height="342" alt="Unit Name field highlighted with a name entered" />
+  </Step>
+
+  <Step title="Enter the Unit Code" title-type="p">
+    Type the **Unit Code**. It must be exactly **4 characters**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896768461-2ije7g1z5ak-create-units-05-new-unit-enter-code.png?fm=auto&auto=compress%2Cformat" width="800" height="420" alt="Unit Code field highlighted" />
+  </Step>
+
+  <Step title="Choose the Site" title-type="p">
+    Click the **Site** dropdown, the form defaults to the first Site. Click the Site the Unit belongs to.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793997906727-irl0w345ucm-create-units-06-new-unit-select-site.png?fm=auto&auto=compress%2Cformat" width="800" height="455" alt="Site dropdown filtered with the matching option highlighted" />
+  </Step>
+
+  <Step title="Enter the Manager" title-type="p">
+    Type the name of the Unit's manager in **Manager**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896775544-b4usu05xrkt-create-units-07-new-unit-enter-manager.png?fm=auto&auto=compress%2Cformat" width="800" height="443" alt="Manager field highlighted" />
+  </Step>
+
+  <Step title="Enter the Unit Attachment Directory" title-type="p">
+    Type the folder name for this Unit's files in **Unit Attachment Directory**. Once all required fields are filled in, the **Save** button turns on.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896779271-d236l2s45tm-create-units-08-new-unit-attachment-directory.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Unit Attachment Directory field highlighted" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Fill in any optional fields you need (see the Field Reference below), then click **Save**.
+
+    <Callout kind="info" collapsed="false" color="#14b8a6">
+      Min. CML Interval and Min. Corrosion Rate feed SHIELD's inspection calculations, so set them to values that fit this Unit. Company-wide defaults are on the Company Configuration page.
+    </Callout>
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793896784317-mro1gy85n0r-create-units-09-new-unit-save.png?fm=auto&auto=compress%2Cformat" width="800" height="275" alt="Save button highlighted on the new Unit form" />
+
+    <Callout kind="info" collapsed="false" color="#f97316">
+      Double-check the Unit Code and Startup Date before you save.
+    </Callout>
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                      | Type                | Required | Description                                                                                  |
+| -------------------------- | ------------------- | -------- | -------------------------------------------------------------------------------------------- |
+| Unit Name                  | Text                | Yes      | The name of the Unit.                                                                        |
+| Unit Code                  | Text                | Yes      | A code of exactly 4 letters.                                                                 |
+| Startup Date               | Date                | No       | Pick a date from the calendar.                                                               |
+| Site                       | Searchable dropdown | Yes      | The Site the Unit belongs to, shown as the site name. Defaults to the first Site.            |
+| Baseline Risk              | Read-only           | —        | Calculated by RBI.                                                                           |
+| Current Risk               | Read-only           | —        | Calculated by RBI.                                                                           |
+| Baseline Ranks             | Read-only           | —        | Calculated by RBI.                                                                           |
+| Current Rank               | Read-only           | —        | Calculated by RBI.                                                                           |
+| RBI Rev No                 | Number              | No       | Defaults to 0.                                                                               |
+| Manager                    | Text                | Yes      | The Unit's manager.                                                                          |
+| Location                   | Dropdown            | No       | **Onshore** or **Offshore**.                                                                 |
+| RBI                        | Toggle              | No       | Off by default.                                                                              |
+| Production Rate            | Number              | No       | The Unit's production rate.                                                                  |
+| Production Value           | Number              | No       | The Unit's production value.                                                                 |
+| Min. CML Interval (months) | Number              | No       | Defaults to 12.                                                                              |
+| Min. Corrosion Rate (mpy)  | Number              | No       | Defaults to 0.5.                                                                             |
+| Use Nominal Tolerance      | Toggle              | No       | Turn on to use nominal tolerance.                                                            |
+| Comments                   | Text area           | No       | Any notes about the Unit.                                                                    |
+| Unit Document Library      | Text                | No       | The Unit's document library.                                                                 |
+| Unit Attachment Directory  | Text                | Yes      | The folder for the Unit's attachments.                                                       |
+| Active                     | Toggle              | No       | On by default.                                                                               |
+| Attachments                | Section             | No       | Upload files at the bottom of the form. Each file has a **File Name** and a **Description**. |
+
+## Troubleshooting
+
+| Issue                                  | Solution                                                                                                                      |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out      | Fill in all four required fields: **Unit Name**, **Unit Code** (4 letters), **Manager**, and **Unit Attachment Directory**.   |
+| Some characters I typed are missing    | Typing right after clicking a field can drop characters. Click the field, pause for a moment, then type.                      |
+| My new Unit doesn't appear in the list | Check the **Manager** and **Site** filters at the top of the page. Set them to **All**, or pick the ones the Unit belongs to. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Edit a Unit" href="/settings/units/edit-units" icon="pen" horizontal="false">
+    Update the details of an existing Unit.
+  </Card>
+
+  <Card title="Delete a Unit" href="/settings/units/delete-units" icon="trash" horizontal="false">
+    Remove a Unit you no longer need.
+  </Card>
+</Columns>

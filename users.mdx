@@ -1,0 +1,89 @@
+# Manage Users
+
+View users and update their roles and licensed products in SHIELD Settings.
+
+## Overview
+
+The **Users** page lists everyone who has access to SHIELD in your company. For each user you can see:
+
+| Column            | Description                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------- |
+| Name              | The user's name, with their email below it.                                                             |
+| Role              | The user's role, such as **ShieldManager** or **ShieldUser**.                                           |
+| Licensed Products | The products the user can use: **IDMS**, **RBI**, **Chemtrack**, **CP**, **NDT**, **PLI**, and **TAR**. |
+| License Status    | Whether the license is **Active**, and when it expires.                                                 |
+| Actions           | The **Edit** button.                                                                                    |
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  You need access to **Settings** to manage users. If you don't see the Settings gear in the left sidebar, contact your SHIELD administrator.
+</Callout>
+
+There's no button to invite or add users on this page. Users are added outside this page.
+
+## Open Users
+
+<Steps>
+  <Step title="Open Settings and select Users" title-type="p">
+    Click on **Settings**, then click **Users**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246241198-tzegbswv5bs-users-01-open-settings-users.png?fm=auto&auto=compress%2Cformat" width="320" height="516" alt="Settings gear and Users highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Find a user" title-type="p">
+    To find someone quickly, type a name or email in the **Search users** box in the upper-right corner.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246244982-ebkgkzbzn6q-users-02-users-search.png?fm=auto&auto=compress%2Cformat" width="800" height="326" alt="Search users box highlighted on the Users page" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Edit a User
+
+<Steps>
+  <Step title="Click Edit" title-type="p">
+    Find the user in the list and click **Edit** in the **Actions** column.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246249095-mno4whx45cf-users-03-users-list.png?fm=auto&auto=compress%2Cformat" width="800" height="326" alt="Edit button highlighted on a user row" />
+  </Step>
+
+  <Step title="Update the Role and License Expiry" title-type="p">
+    The **Edit User** dialog opens. **Name** and **Email** under **User Information** are read-only. Under **Role**, choose **ShieldAdmin**, **ShieldManager**, **ShieldUser**, or **ShieldView**. Under **Licensed Products**, update the **License Expiry** date if needed.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246253281-vumgvsro46q-users-04-edit-user-dialog.png?fm=auto&auto=compress%2Cformat" width="800" height="725" alt="Role options highlighted in the Edit User dialog" />
+  </Step>
+
+  <Step title="Choose the licensed products and save" title-type="p">
+    Scroll down and select the products the user should have: **IDMS**, **RBI**, **Chemtrack**, **Capital Projects**, **NDT**, **Pipeline Integrity**, and **Turnaround**. Each product also has a **Configure** button. Click **Save Changes** to apply, or **Cancel** to close without saving.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794246256928-vljm3y0jy-users-05-edit-user-save.png?fm=auto&auto=compress%2Cformat" width="800" height="725" alt="Save Changes button highlighted in the Edit User dialog" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                                       | Section           | Type          | Description                                                            |
+| --------------------------------------------------------------------------- | ----------------- | ------------- | ---------------------------------------------------------------------- |
+| Name                                                                        | User Information  | Read-only     | The user's name.                                                       |
+| Email                                                                       | User Information  | Read-only     | The user's email address.                                              |
+| Role                                                                        | Role              | Radio buttons | **ShieldAdmin**, **ShieldManager**, **ShieldUser**, or **ShieldView**. |
+| License Expiry                                                              | Licensed Products | Date          | When the user's license expires.                                       |
+| IDMS, RBI, Chemtrack, Capital Projects, NDT, Pipeline Integrity, Turnaround | Licensed Products | Checkboxes    | The products the user can access. Each has a **Configure** button.     |
+
+## Troubleshooting
+
+| Issue                                 | Solution                                                                              |
+| ------------------------------------- | ------------------------------------------------------------------------------------- |
+| The list shows "No users found"       | The list may briefly show this while it loads. Wait a moment for the users to appear. |
+| I can't change a user's name or email | **Name** and **Email** are read-only in the Edit User dialog.                         |
+| I can't find a button to add a user   | Users aren't added from this page. Contact your SHIELD administrator.                 |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Add a New Inspector Profile" href="/settings/inspectors/add-inspectors" icon="user-plus" horizontal="false">
+    Set up inspector profiles.
+  </Card>
+
+  <Card title="Company Configuration" href="/settings/company-configuration" icon="building" horizontal="false">
+    Review your company's licensing and settings.
+  </Card>
+</Columns>

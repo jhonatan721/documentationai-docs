@@ -1,0 +1,178 @@
+# Process Circuits
+
+Create process circuits with operating conditions, consequence inputs, and materials in the SHIELD RBI module.
+
+## Overview
+
+A **Process Circuit** groups equipment that shares the same process conditions. Each circuit uses one [Process Stream](/rbi-module/process-streams) and records operating conditions, the inputs for the **Consequence of Failure** (financial, location, and standby impact), and one or more **Materials** with their corrosion rates. You link assets to circuits by adding the process circuit on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**.
+
+## Create a process circuit
+
+<Steps>
+  <Step title="Open Process Circuits" title-type="p">
+    In the left navigation, open **RBI** and click **Process Circuits**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433068640-6l1jl10dxqm-process-circuits-01-open-process-circuits.png?fm=auto&auto=compress%2Cformat" width="420" height="465" alt="Process Circuits highlighted in the RBI menu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click New Process Circuit" title-type="p">
+    Set the **Unit** filter at the top right, then click **+ New Process Circuit**. A blank form opens with **Unit** prefilled.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433072543-s1tvokfcde7-process-circuits-02-new-process-circuit.png?fm=auto&auto=compress%2Cformat" width="800" height="249" alt="New Process Circuit button highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Circuit ID" title-type="p">
+    Type a unique ID in **Circuit ID**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433076910-85ubol7tekk-process-circuits-03-circuit-id.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Circuit ID filled with DOC-TEST-CIRCUIT" />
+  </Step>
+
+  <Step title="Choose the Stream" title-type="p">
+    Open **Stream** and pick the process stream that flows through the circuit.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433081040-pi5g56zrrpo-process-circuits-04-stream.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Stream dropdown with DOC-TEST-STREAM highlighted" />
+  </Step>
+
+  <Step title="Enter the Circuit Description" title-type="p">
+    Type a description.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433084627-5hv25iejubr-process-circuits-05-circuit-description.png?fm=auto&auto=compress%2Cformat" width="800" height="265" alt="Circuit Description filled with Documentation Test Circuit" />
+  </Step>
+
+  <Step title="Enter the Operating Pressure" title-type="p">
+    Type the pressure in **Operating Pressure (psig)**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433088340-hpydgyj6d8a-process-circuits-06-operating-pressure.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Operating Pressure filled with 150" />
+  </Step>
+
+  <Step title="Enter the Operating Temperature" title-type="p">
+    Type the temperature in **Operating Temperature (°F)**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433091787-btmlalpcfq-process-circuits-07-operating-temperature.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Operating Temperature filled with 100" />
+  </Step>
+
+  <Step title="Enter the Circuit Volume" title-type="p">
+    Type the volume in **Circuit Volume (ft3)**. Fill **Flow Rate**, **Injection Point(s)**, and **Dead Legs** if they apply.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433095100-yv36ddjfqrc-process-circuits-08-circuit-volume.png?fm=auto&auto=compress%2Cformat" width="800" height="373" alt="Circuit Volume filled with 50" />
+  </Step>
+
+  <Step title="Choose the Circuit Phase" title-type="p">
+    Open **Circuit Phase** and pick **V** (vapor), **L** (liquid), or **V/L**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433098612-vtwx9m6x1p-process-circuits-09-circuit-phase.png?fm=auto&auto=compress%2Cformat" width="800" height="409" alt="Circuit Phase dropdown with L highlighted" />
+  </Step>
+
+  <Step title="Enter the Loop and Process Descriptions" title-type="p">
+    Type the **Loop Description** and **Process Description**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433102226-0kf2zoekdehf-process-circuits-10-loop-process-description.png?fm=auto&auto=compress%2Cformat" width="800" height="264" alt="Loop Description and Process Description filled in" />
+  </Step>
+
+  <Step title="Choose the Financial impact" title-type="p">
+    Under **Consequence of Failure**, open **Financial** and pick **Low Impact**, **Medium Impact**, or **High Impact**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433106555-k7pauxcb48-process-circuits-11-financial.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Financial dropdown with Low Impact highlighted" />
+  </Step>
+
+  <Step title="Choose the Location" title-type="p">
+    Open **Location** and pick where a failure would happen.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433110412-5i49j35omi8-process-circuits-12-location.png?fm=auto&auto=compress%2Cformat" width="800" height="476" alt="Location dropdown with General Plant Area highlighted" />
+  </Step>
+
+  <Step title="Choose the Standby impact" title-type="p">
+    Open **Standby** and pick what happens to production if the circuit fails. **Use of spare/alternative/bypass**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433114910-4bafscyzhz1-process-circuits-13-standby.png?fm=auto&auto=compress%2Cformat" width="800" height="462" alt="Standby dropdown with No Impact highlighted" />
+  </Step>
+
+  <Step title="Open the Circuit Corrosion dialog" title-type="p">
+    Click **+** next to **Materials**. The **Circuit Corrosion** dialog opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433119202-fb8zg4t6d6l-process-circuits-14-circuit-corrosion-dialog.png?fm=auto&auto=compress%2Cformat" width="800" height="332" alt="Circuit Corrosion dialog open" />
+  </Step>
+
+  <Step title="Choose the Material" title-type="p">
+    Open **Material** and pick the material of construction.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433123296-xhfrbetxcph-process-circuits-15-material.png?fm=auto&auto=compress%2Cformat" width="800" height="332" alt="Material dropdown with ALLOY STEEL highlighted" />
+  </Step>
+
+  <Step title="Enter the Corrosion Description" title-type="p">
+    Type a **Corrosion Description**. Enter an **Expert Corrosion Rate** if you have one.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433128164-xkogqfedjka-process-circuits-16-corrosion-description.png?fm=auto&auto=compress%2Cformat" width="800" height="332" alt="Corrosion Description filled with General corrosion" />
+  </Step>
+
+  <Step title="Click Add" title-type="p">
+    Click **Add**. The material appears in the **Materials** grid. Repeat for each material in the circuit.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433131639-7l0whrzpx9q-process-circuits-17-add-material.png?fm=auto&auto=compress%2Cformat" width="800" height="332" alt="Add button highlighted on the Circuit Corrosion dialog" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save** on the circuit form.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433135169-u1jsxz9lse-process-circuits-18-save.png?fm=auto&auto=compress%2Cformat" width="800" height="376" alt="Save button highlighted on the Process Circuit form" />
+  </Step>
+
+  <Step title="Confirm the circuit was created" title-type="p">
+    A green message confirms it, for example **“Process Circuit Documentation Test Circuit successfully created.”**
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433139098-uosdcg4kqlo-process-circuits-19-created-toast.png?fm=auto&auto=compress%2Cformat" width="800" height="141" alt="Toast Process Circuit Documentation Test Circuit successfully created" />
+  </Step>
+
+  <Step title="Find the circuit in the list" title-type="p">
+    The new circuit appears in the list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433142448-lsu9jfw13na-process-circuits-20-circuit-in-list.png?fm=auto&auto=compress%2Cformat" width="800" height="326" alt="DOC-TEST-CIRCUIT row highlighted in the Process Circuits list" />
+  </Step>
+
+  <Step title="Review the calculated values" title-type="p">
+    The **Calculated** fields (partial pressures, water dew point, and H2S region) are read-only, and the **Materials** grid shows the material you added.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794433146020-kfmc1fy0x7q-process-circuits-21-calculated-and-materials.png?fm=auto&auto=compress%2Cformat" width="800" height="265" alt="Calculated fields and Materials grid on the saved circuit" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field                                                                                         | Type      | Notes                                                                                                                              |
+| --------------------------------------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Unit                                                                                          | Dropdown  | Prefilled from the **Unit** filter.                                                                                                |
+| Circuit ID                                                                                    | Text      | Required. Unique ID.                                                                                                               |
+| Stream                                                                                        | Dropdown  | The [Process Stream](/rbi-module/process-streams) in the circuit.                                                                  |
+| Circuit Description                                                                           | Text      | Shown next to the Circuit ID in other RBI forms.                                                                                   |
+| Operating Pressure (psig) / Operating Temperature (°F)                                        | Number    | Operating conditions.                                                                                                              |
+| Circuit Volume (ft3) / Flow Rate                                                              | Number    | Size and flow of the circuit.                                                                                                      |
+| Circuit Phase                                                                                 | Dropdown  | **V**, **L**, or **V/L**.                                                                                                          |
+| Injection Point(s) / Dead Legs                                                                | Text      | Optional.                                                                                                                          |
+| Loop Description / Process Description                                                        | Long text | Optional.                                                                                                                          |
+| Financial                                                                                     | Dropdown  | **Low Impact**, **Medium Impact**, or **High Impact**.                                                                             |
+| Location                                                                                      | Dropdown  | **Remote Area (e.g. Sump or Pit)**, **General Plant Area**, or **Enclosed space such as pump or compression building**.            |
+| Standby                                                                                       | Dropdown  | **No Impact. Use of spare/alternative/bypass**, **Operating Reduction or Reduce Throughput**, or **Plant Shutdown**.               |
+| Partial Pressure CO2 (psia) / Partial Pressure H2S (psia) / Water Dew Point (°F) / H2S Region | Read-only | Calculated by SHIELD.                                                                                                              |
+| Materials                                                                                     | Grid      | **Material**, **Corrosion Description**, **Model Corrosion Rate (mpy)**, and **Expert Corrosion Rate (mpy)**. Add rows with **+**. |
+| Created By / Created Date / Updated By / Updated Date                                         | Read-only | Filled in by SHIELD.                                                                                                               |
+
+## Troubleshooting
+
+| Issue                                                                | Solution                                                                                                               |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| The stream isn't in the Stream dropdown                              | Create the [Process Stream](/rbi-module/process-streams) first, in the same Unit.                                      |
+| Model Corrosion Rate is empty                                        | Pick a **Material** first. The rate fills in from the material.                                                        |
+| The circuit isn't in the list                                        | Check the **Manager**, **Site**, and **Unit** filters at the top right.                                                |
+| The asset's Process Circuits card says there are no process circuits | Add the process circuit on the asset's edit form, in the **Process Circuits** section under **Risk Based Inspection**. |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Process Streams" href="/rbi-module/process-streams" icon="droplet" horizontal="false">
+    Create the stream that the circuit uses.
+  </Card>
+
+  <Card title="Qualitative Assessment" href="/rbi-module/qualitative-assessment" icon="clipboard-check" horizontal="false">
+    Rate the circuit's consequence and probability.
+  </Card>
+</Columns>

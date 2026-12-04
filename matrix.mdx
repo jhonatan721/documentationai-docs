@@ -1,0 +1,101 @@
+# RBI Matrix
+
+Read the customer-specific RBI Matrix and review initial setup in SHIELD.
+
+## Overview
+
+The **RBI Matrix** combines the overall **Probability of Failure (PoF)** with the overall **Consequence of Failure (CoF)**. The risk level is the value in the cell where those two overall results meet. Overall CoF comes from the total of the consequence factors, not one factor alone.
+
+For the difference between condition ratings and matrix numbers, see [Assessment Rules](/settings/rbi-assessment-rules#what-the-condition-values-mean).
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  Only **Shield Admin&#x20;**&#x75;sers can open these RBI Settings pages and make changes. If the Settings gear or a needed control is missing, contact your SHIELD administrator.
+</Callout>
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  **Don't edit the matrix once it has been created.** After the matrix is set up and saved, leave it as it is.
+</Callout>
+
+## Steps
+
+The setup controls below describe the initial configuration. For an existing matrix, use the page to review its layout and read the grid; do not change the saved configuration.
+
+<Steps>
+  <Step title="Open Matrix" title-type="p">
+    Click on **Settings → RBI → Matrix**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003874598-ueh7ivf9ao-rbi-03-open-matrix.png?fm=auto&auto=compress%2Cformat" width="571" height="362" alt="Matrix selected in the RBI Settings submenu" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Set the layout and update the matrix" title-type="p">
+    For initial setup only, enter the approved **Number of Rows** and **Number of Columns**, then choose **x-axis** to determine what runs across the columns. Click **Update Matrix** to apply the layout before working through the labels and cells.
+
+    <Callout kind="info" collapsed="false" color="#f97316">
+      **This matrix is only an example.** SHIELD dev shows a **5 × 5** grid. Each customer's matrix is custom and is set up **on customer request**, based on their own RBI program and risk criteria. Its size, axis labels, risk levels, cell values, and colors may differ from this example.
+    </Callout>
+
+    In this example both dimensions are **5**, the x-axis is **Consequence**, and the y-axis is **Probability**. You choose only the x-axis; the other dimension becomes the y-axis. The **x-axis** dropdown lets you pick **Probability** or **Consequence**, but it's best not to change it once the matrix is set up. Switching it flips how the whole grid is read. The screenshot shows the **Probability** option in the open dropdown; the grid underneath still displays the existing **Consequence** horizontal axis before the layout is updated.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003878724-v6017g2gx7-rbi-04-matrix-layout.png?fm=auto&auto=compress%2Cformat" width="800" height="395" alt="Probability option in the x-axis dropdown and Update Matrix highlighted for initial layout setup" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Label the two axes" title-type="p">
+    Enter the labels in the numbered inputs under **x-axis: Consequence** and **y-axis: Probability**. The labels explain what each overall assessment result means on that axis; they are not the risk-level descriptions.
+
+    In this example:
+
+    - **Consequence**, left to right: **1 Insignificant**, **2 Low**, **3 Medium**, **4 High**, **5 Very High**.
+    - **Probability**, bottom to top: **1 Insignificant**, **2 Low**, **3 Medium**, **4 High**, **5 Extreme**.
+
+    Check that the text alongside the grid matches the labels your RBI program requires.
+  </Step>
+
+  <Step title="Review the risk level assigned to each cell" title-type="p">
+    For every overall Probability and overall Consequence combination, set the cell's risk level according to the approved customer matrix. Read each intersection against the **Risk Levels** list, including its color.
+
+    For example, in this dev matrix **Probability 4 High** and **Consequence 4 High** meet at risk level **2**, colored yellow for **Serious**. **Probability 5 Extreme** and **Consequence 5 Very High** meet at risk level **1**, colored red.
+
+    Use the customer's configured cell assignments; do not assume that every matrix uses the same risk formula.
+  </Step>
+
+  <Step title="Save the matrix" title-type="p">
+    Review the dimensions, axis labels, and cell assignments together, then click **Save** at the bottom right. **Update Matrix** and **Save** are separate controls; updating the layout is not the final save step.
+
+    Once the matrix is saved, don't go back and edit it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003882907-lz0nrvadi7-rbi-05-matrix-save.png?fm=auto&auto=compress%2Cformat" width="800" height="395" alt="Save button highlighted at the bottom right of the RBI Matrix" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field or control                   | Description                                                                 |
+| ---------------------------------- | --------------------------------------------------------------------------- |
+| Number of Rows / Number of Columns | The dimensions of the customer-specific grid.                               |
+| x-axis                             | Selects what runs across the columns; **Consequence** in the dev example.   |
+| Update Matrix                      | Applies the layout settings before the final save.                          |
+| Axis label inputs                  | The names attached to the numbered overall PoF and CoF positions.           |
+| Matrix cell                        | The risk level assigned to the intersection of overall PoF and overall CoF. |
+| Save                               | Saves the reviewed matrix configuration.                                    |
+
+## Troubleshooting
+
+| Issue                                          | What to check                                                                                                  |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| I cannot open Matrix or see a needed control   | Ask your SHIELD administrator to check your Settings access.                                                   |
+| My matrix differs from this guide              | The matrix is custom for each customer. Check your approved risk criteria rather than copying the dev example. |
+| I need to change an already-created matrix     | Do not edit the saved matrix. Contact SHIELD Support to review the requested change.                           |
+| I am not sure which axis is Probability        | Read the axis titles on your grid. Only the x-axis is selected; the other dimension becomes the y-axis.        |
+| I expected a different risk at an intersection | Check the overall PoF, overall CoF, axis labels, and configured cell value together.                           |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="RBI Risk Levels" href="/settings/rbi-risk-levels" icon="list" horizontal="false">
+    Review the descriptions and colors assigned to the cell values.
+  </Card>
+
+  <Card title="RBI Assessment Rules" href="/settings/rbi-assessment-rules" icon="sliders" horizontal="false">
+    Understand how conditions produce the overall assessment results.
+  </Card>
+</Columns>

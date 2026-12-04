@@ -1,0 +1,173 @@
+# Tasks in Task Master
+
+Create, edit, and delete inspection Tasks in SHIELD Settings.
+
+## Overview
+
+A **Task** is a piece of inspection work for one asset type, such as an API 570 External Visual Inspection for piping. Each **Task&#x20;**&#x68;as one or more [Methods](/settings/task-master/methods) assigned to it, with one **Method&#x20;**&#x6D;arked as the default. A Task can also credit other Tasks. Crediting other Tasks updates their schedules, so review the credit configuration when deciding which inspection work satisfies more than one Task. See [Activities](/assets/activities) for activity-level **Also Credits** and approval.
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  You need access to Settings to manage Task Master. If you don't see the Settings gear in the left sidebar, contact your SHIELD administrator.
+</Callout>
+
+## Open Tasks
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  Create your **Methods&#x20;**&#x66;irst. A **Task&#x20;**&#x6E;eeds at least one assigned **Method&#x20;**&#x62;efore you can save it.
+</Callout>
+
+<Steps>
+  <Step title="Open Settings and select Tasks" title-type="p">
+    Click on **Settings** -> **Task Master** -> **Tasks**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793993184921-gi850wobjpl-tasks-01-tasks-open-tasks.png?fm=auto&auto=compress%2Cformat" width="320" height="400" alt="Tasks menu row selected in blue and outlined in red under Settings Task Master" priority="true" fetch-priority="high" />
+  </Step>
+</Steps>
+
+## Create a Task
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  To save a new **Task** you need a **Name**, a&#x6E;**&#x20;Asset Type**, and at least one assigned **Method** as the Default.
+</Callout>
+
+<Steps>
+  <Step title="Click New Task" title-type="p">
+    Click **New Task** in the upper-right corner. The **Add Task** form opens on the right.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981153559-9phghaslgut-tasks-02-tasks-list-new-task.png?fm=auto&auto=compress%2Cformat" width="800" height="206" alt="Tasks list with the New Task button highlighted" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Enter the Name" title-type="p">
+    Click the **Name** field. Type a name for the Task.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981161297-fbqgugreol-tasks-04-new-task-name-entered.png?fm=auto&auto=compress%2Cformat" width="800" height="321" alt="Name field highlighted with a name entered" />
+  </Step>
+
+  <Step title="Choose the Asset Type" title-type="p">
+    Click **Asset Type** to see the options, choose an asset type. The **Available** Methods list fills in with the Methods that match that asset type.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981168100-yhywxemtau-tasks-06-new-task-asset-type-selected.png?fm=auto&auto=compress%2Cformat" width="800" height="385" alt="Asset Type field highlighted with Piping selected" />
+
+    <Callout kind="info" collapsed="false" color="#f97316">
+      You can't change the Asset Type after the Task is created.
+    </Callout>
+  </Step>
+
+  <Step title="Assign a Method" title-type="p">
+    In the **Available** list under **Methods**, click the **+** next to a Method. It moves to the **Assigned** list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981178127-qkg6nk60kp-tasks-09-new-task-assign-method.png?fm=auto&auto=compress%2Cformat" width="800" height="425" alt="Plus button highlighted next to an available Method" />
+  </Step>
+
+  <Step title="Select the default Method" title-type="p">
+    Click on the checkbox next to the assigned Method to make it the **Default**. The **Save** button turns on.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981181937-lozyti3r1d-tasks-10-new-task-default-method.png?fm=auto&auto=compress%2Cformat" width="800" height="354" alt="Default checkbox highlighted next to the assigned Method" />
+  </Step>
+
+  <Step title="Assign a Task to credit" title-type="p">
+    Click the **+** on a row under **Available Tasks to Credit**. The Task moves to **Assigned Tasks to Credit**.
+
+    <Callout kind="danger" collapsed="false" color="#ef4444">
+      Use **Task Also Credits** to configure other Tasks this Task credits. Crediting other Tasks updates their schedules. This is separate from the **Also Credits** picker on an individual [Activity](/assets/activities#also-credits); the Task editor uses inline lists, not a dialog or checkboxes.
+    </Callout>
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794326256793-1m5g2a5jk1r-315aa874cc00aa056f491a3608ce633152ef394ffe066c3b773ca145e53c51c4.png?fm=auto&auto=compress%2Cformat" width="800" height="148" alt="Available Tasks to Credit with the plus control highlighted" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794331704635-omz6lvrq9ji-d6e1defb765cab568e930f30d97a56f1a7feb1dfbc52b190ad1c949cecc45638.png?fm=auto&auto=compress%2Cformat" width="800" height="260" alt="Save button highlighted on the Add Task form" />
+  </Step>
+</Steps>
+
+## Edit a Task
+
+<Steps>
+  <Step title="Select the Task. Change the details" title-type="p">
+    Click the Task in the list. The **View/Edit Task** form opens on the right. Update the fields you need. **Asset Type** can't be changed.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981195793-jiqllbvi2rm-tasks-14-edit-task-name-changed.png?fm=auto&auto=compress%2Cformat" width="800" height="321" alt="Name field highlighted with the new name" />
+  </Step>
+
+  <Step title="Remove a Task from the credit list if needed" title-type="p">
+    Click the **−** on its row under **Assigned Tasks to Credit**. It returns to **Available Tasks to Credit**. This changes the selection on the form; save the Task to keep the change.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794332318112-c3uylcwpeee-Task-edit-973b1a07bc34be760bfe381998085eaf246efbeb4df157a8c28677bbb7b30682.png?fm=auto&auto=compress%2Cformat" width="800" height="226" alt="Unsaved Eddy Current Testing assignment with its minus control highlighted" />
+  </Step>
+
+  <Step title="Click Save" title-type="p">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794332313822-d8cn7gxc1x5-Task-edit-2-44f86998e5dd4a6554c2124afea70e4ddf77f8966ed24eeac9353fb80a182d78.png?fm=auto&auto=compress%2Cformat" width="800" height="260" alt="Save button highlighted on the View/Edit Task form" />
+  </Step>
+
+  <Step title="Confirm the update" title-type="p">
+    A green message reads **"Task successfully updated."**
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981203330-fdctboewc9l-tasks-16-edit-task-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="200" alt="Tasks page showing the Task successfully updated message" />
+  </Step>
+</Steps>
+
+## Delete a Task
+
+<Callout kind="danger" collapsed="false" color="#ef4444">
+  Deleting a Task can't be undone. Make sure you've selected the right Task before you confirm.
+</Callout>
+
+<Steps>
+  <Step title="Hover over the Task" title-type="p">
+    Move your mouse over the Task's row. A **trash can icon** appears on the right side of the row.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981217514-uf2dzcw4yqs-tasks-20-delete-task-trash-icon.png?fm=auto&auto=compress%2Cformat" width="483" height="224" alt="Trash can icon highlighted on the Task row" />
+  </Step>
+
+  <Step title="Click the trash can icon and confirm" title-type="p">
+    Click the **trash can icon**. A confirmation dialog asks _"Are you sure you want to delete the task '\<name>'?"_ Click **Yes** to delete it, or **No** to keep it.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981220951-cnq4pxyu2g-tasks-21-delete-task-confirm.png?fm=auto&auto=compress%2Cformat" width="600" height="420" alt="Yes button highlighted in the delete dialog" />
+  </Step>
+
+  <Step title="Confirm the Task was deleted" title-type="p">
+    A green message reads **"Task successfully deleted."** and the Task no longer appears in the list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1793981224107-lwg1ba5k6pq-tasks-22-delete-task-result.png?fm=auto&auto=compress%2Cformat" width="800" height="200" alt="Tasks page showing the Task successfully deleted message" />
+  </Step>
+</Steps>
+
+## Field Reference
+
+| Field             | Type                       | Required | Description                                                                                                                                                  |
+| ----------------- | -------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Name              | Text                       | Yes      | The name of the Task.                                                                                                                                        |
+| Asset Type        | Dropdown                   | Yes      | The asset type the Task applies to, such as **Atm Tank**, **Piping**, **Pipeline**, or **Pressure Vessel**. Read-only after the Task is created.             |
+| Task Type         | Dropdown                   | No       | **Corrosion Monitoring**, **External Visual**, **Inspection Dwg**, **Inspection Plan**, **Internal Visual**, or **Other**.                                   |
+| Thickness Task    | Checkbox                   | No       | Marks the Task as a thickness task.                                                                                                                          |
+| Methods           | Assigned / Available lists | Yes      | **Available** shows Methods that match the asset type. Click **+** to assign one; **−** removes, then select one assigned Method as the **Default**.         |
+| Task Also Credits | Assigned / Available lists | No       | **Available Task to Credit** shows Tasks that match the asset type. Click **+** to assign one; **−** removes. Crediting other Tasks updates their schedules. |
+| Certifications    | Section                    | No       | Appears after the Task is first saved.                                                                                                                       |
+
+## Troubleshooting
+
+| Issue                                           | Solution                                                                                                                                                      |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The **Save** button is grayed out               | Enter a **Name**, choose an **Asset Type**, assign a Method, and tick it as the **Default**.                                                                  |
+| No Methods show in the Available list           | Only Methods that match the Task's asset type are listed. On the [Methods](/settings/task-master/methods) page, select the asset type on the Method you need. |
+| I can't change the Asset Type                   | **Asset Type** is read-only after the Task is created. To use a different asset type, create a new Task.                                                      |
+| The Task I want to credit is missing            | Only other Tasks of the same asset type appear. Check the Task's asset type; the current Task is excluded.                                                    |
+| My credit changes disappeared                   | Click Task **Save** before closing with **X**; closing discards unsaved edits.                                                                                |
+| Save stayed enabled after I moved a credit back | The form can remain marked as changed even when the lists match their original state.                                                                         |
+| I don't see a trash can icon                    | The **trash can icon** only appears when you hover over a Task's row.                                                                                         |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Methods in Task Master" href="/settings/task-master/methods" icon="wrench" horizontal="false">
+    Set up the Methods you assign to Tasks.
+  </Card>
+
+  <Card title="Rules in Task Master" href="/settings/task-master/rules" icon="sliders" horizontal="false">
+    Set up the Rules that apply your Tasks.
+  </Card>
+</Columns>

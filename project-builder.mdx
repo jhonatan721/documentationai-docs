@@ -1,0 +1,221 @@
+# Project Builder
+
+Create a project and add activities from schedules in the SHIELD Project Manager module.
+
+## Overview
+
+**Project Builder** is where you create a project and add the work it covers. A project belongs to one Site and Unit, has start, end, and site departure dates, and collects activities from existing Task Master schedules.
+
+The **Projects** list shows each project's **Name** and **Unit** (the unit's code, for example **UF-2**). With no project open, it also shows **Manager**, **SF Job #**, **Primary DC**, **Start Date**, **End Date**, and **Status**, for example **Building**, **In Progress**, **Delivered**, or **Completed**. The count is at the bottom, for example **1 Project**.
+
+The example below creates **Unit Test Turnaround 2026** in the **UNIT TEST** unit and adds one activity from the **DOC-TEST-TANK-1** schedule. Use your own values.
+
+<Callout kind="info" collapsed="false">
+  You need access to the **Project Manager** module in SHIELD. Click the **Project Manager** icon in the left navigation, then open the **Project Builder** tab. The **Site** and **Unit** filters at the top right control which projects you see.
+</Callout>
+
+## Create a project
+
+<Steps>
+  <Step title="Open Project Manager">
+    In the left navigation, click the **Project Manager** icon. The **Dashboard** tab opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519716007-hq6qlg86dac-project-builder-01-open-project-manager.png?fm=auto&auto=compress%2Cformat" alt="Project Manager icon selected in the left navigation" width="800" height="440" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Open the Project Builder tab">
+    Click the **Project Builder** tab. Set the **Site** and **Unit** filters at the top right first so the list shows the projects you need.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519719961-3223avz30bk-project-builder-02-project-builder-tab.png?fm=auto&auto=compress%2Cformat" alt="Project Builder tab highlighted" width="800" height="446" priority="true" fetch-priority="high" />
+  </Step>
+
+  <Step title="Click New Project">
+    Click **+ New Project**. A **New Project** form opens on the right with **Status: Building**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519723826-ad3yetst4xa-project-builder-03-new-project.png?fm=auto&auto=compress%2Cformat" alt="New Project button highlighted on the Project Builder tab" width="800" height="446" />
+  </Step>
+
+  <Step title="Choose the Site">
+    Open **Site** and pick the site. The example uses **TEST 2**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519727618-2dxs2twm5so-project-builder-04-site.png?fm=auto&auto=compress%2Cformat" alt="Site dropdown with TEST 2 highlighted" width="800" height="446" />
+  </Step>
+
+  <Step title="Choose the Unit">
+    Open **Unit** and pick the unit. The example uses **UNIT TEST**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519731602-dplccc0n524-project-builder-05-unit.png?fm=auto&auto=compress%2Cformat" alt="Unit dropdown with UNIT TEST highlighted" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Project Name">
+    Type a name in **Project Name**. The example uses **Unit Test Turnaround 2026**. The form title changes to the name.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519735996-75bbdjne5s7-project-builder-06-project-name.png?fm=auto&auto=compress%2Cformat" alt="Project Name filled with Unit Test Turnaround 2026" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Start Date">
+    Pick or type the **Start Date**. The example uses **11/16/2026**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519740122-met3p0jz6lh-project-builder-07-start-date.png?fm=auto&auto=compress%2Cformat" alt="Start Date set to 11/16/2026" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the End Date">
+    Pick or type the **End Date**. The example uses **12/18/2026**. **Save** is still grayed out.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519744439-5ufv3yyyw0t-project-builder-08-end-date.png?fm=auto&auto=compress%2Cformat" alt="End Date set to 12/18/2026" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Site Departure Date">
+    Pick or type the **Site Departure Date**. The example uses **12/20/2026**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519747803-coiwp8g398c-project-builder-09-site-departure-date.png?fm=auto&auto=compress%2Cformat" alt="Site Departure Date set to 12/20/2026" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Project Attachment Directory">
+    Type the folder for project files in **Project Attachment Directory**. The example uses **/Projects/UnitTest2026**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519751383-wgxtl707u4r-project-builder-10-attachment-directory.png?fm=auto&auto=compress%2Cformat" alt="Project Attachment Directory filled with /Projects/UnitTest2026" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Project Document Library">
+    Type the library name in **Project Document Library**. The example uses **Unit Test Docs**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519755429-3ua425uydxm-project-builder-11-document-library.png?fm=auto&auto=compress%2Cformat" alt="Project Document Library filled with Unit Test Docs" width="800" height="446" />
+  </Step>
+
+  <Step title="Enter the Site Contact Email(s)">
+    Type one or more contact emails in **Site Contact Email(s)**. **Save** turns on once this last field is filled.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519760054-fcrtlu9yxxc-project-builder-12-site-contact-email.png?fm=auto&auto=compress%2Cformat" alt="Site Contact Email(s) field filled" width="800" height="446" />
+  </Step>
+
+  <Step title="Click Save">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519764097-eytzptw1zy5-project-builder-13-save-project.png?fm=auto&auto=compress%2Cformat" alt="Save button highlighted on the New Project form" width="800" height="446" />
+  </Step>
+
+  <Step title="Confirm the project">
+    The project appears in the **Projects** list with its unit code, for example **Unit Test Turnaround 2026** and **UF-2**. **Site** is now read-only on the form.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519767617-ij8etg2kmxj-project-builder-14-project-in-list.png?fm=auto&auto=compress%2Cformat" alt="Unit Test Turnaround 2026 row highlighted in the Projects list" width="800" height="446" />
+  </Step>
+</Steps>
+
+<Callout kind="info" collapsed="false">
+  **Save** stays grayed out until **Site Departure Date**, **Project Attachment Directory**, **Project Document Library**, and **Site Contact Email(s)** are all filled, along with the Site, Unit, name, and dates.
+</Callout>
+
+## Add activities from a schedule
+
+With the project open, scroll down the form to **Activity from Schedule**.
+
+<Steps>
+  <Step title="Click + next to Activity from Schedule">
+    Click **+** next to **Activity from Schedule**. The **Select Schedules** dialog opens.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519772233-ljvkly3sp9-project-builder-15-activity-from-schedule-add.png?fm=auto&auto=compress%2Cformat" alt="Plus button next to Activity from Schedule highlighted" width="800" height="446" />
+  </Step>
+
+  <Step title="Open the filters">
+    Click **Filters** in the dialog to show the schedule filters.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519776645-81b0wxwb9lx-project-builder-16-schedules-filters.png?fm=auto&auto=compress%2Cformat" alt="Filters toggle highlighted on the Select Schedules dialog" width="800" height="446" />
+  </Step>
+
+  <Step title="Review the filters">
+    **Site** and **Unit** come from the project and can't be changed here. Narrow the list with **Asset Type(s)**, **Tag**, **Thickness Task**, **Manager**, **Task**, and **RBI Task**, and with the **Show Active Units Only**, **Show Active Schedules Only**, **Show Active Assets Only**, and **Show Non-PSM Assets** checkboxes. Lower in the panel are **Next Due Date From** / **To** and **Last Done Date From** / **To**, each pair with a **Clear Dates** button, and **Reset Filters**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519783036-t95tivb46gp-project-builder-17-filter-panel.png?fm=auto&auto=compress%2Cformat" alt="Select Schedules filter panel" width="800" height="446" />
+  </Step>
+
+  <Step title="Choose the Tag">
+    Open **Tag**, search for the asset, and tick it. The example searches **DOC-TEST** and ticks **DOC-TEST-TANK-1** under **Tanks**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519787520-tjb0wsuyed-project-builder-18-tag-option.png?fm=auto&auto=compress%2Cformat" alt="Tag filter with DOC-TEST-TANK-1 option highlighted" width="800" height="446" />
+  </Step>
+
+  <Step title="Review the matching schedules">
+    With the filters set, the matching schedules list with **Unit**, **Tag**, **Task**, and **Next Due Date**. The example shows **UF-2**, **DOC-TEST-TANK-1**, **TASK 1**, **02/10/2028**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519790984-4vuv2x8z6hs-project-builder-19-schedule-row.png?fm=auto&auto=compress%2Cformat" alt="DOC-TEST-TANK-1 TASK 1 schedule row in the Select Schedules list" width="800" height="446" />
+  </Step>
+
+  <Step title="Tick the schedule">
+    Tick the checkbox on each schedule to add, or tick **Select All**. The count at the bottom right changes, for example **1 schedules assigned to project**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519795008-dxz72j4lwwo-project-builder-20-select-schedule.png?fm=auto&auto=compress%2Cformat" alt="Checkbox ticked on the DOC-TEST-TANK-1 schedule row" width="800" height="446" />
+  </Step>
+
+  <Step title="Click Add">
+    Click **Add**. **Close** leaves the dialog without adding.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519799256-zuf4zs4dpn-project-builder-21-add.png?fm=auto&auto=compress%2Cformat" alt="Add button highlighted on the Select Schedules dialog" width="800" height="446" />
+  </Step>
+
+  <Step title="Check the added activity">
+    The activity appears under **Activity from Schedule** with its **Unit**, **Tag**, and **Due Date**, and **Save** turns on.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519803407-9ljonyie3ps-project-builder-22-activity-added.png?fm=auto&auto=compress%2Cformat" alt="DOC-TEST-TANK-1 activity row under Activity from Schedule" width="800" height="446" />
+  </Step>
+
+  <Step title="Click Save">
+    Click **Save**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519807493-ed357oqs5cl-project-builder-23-save-activities.png?fm=auto&auto=compress%2Cformat" alt="Save button highlighted after adding the activity" width="800" height="446" />
+  </Step>
+
+  <Step title="Confirm the activity is saved">
+    The activity stays in the list and **Save** grays out again.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794519811895-95qkv5ljfzf-project-builder-24-activity-saved.png?fm=auto&auto=compress%2Cformat" alt="Saved DOC-TEST-TANK-1 activity under Activity from Schedule" width="800" height="446" />
+  </Step>
+</Steps>
+
+## Other sections on the form
+
+- **Inspectors/Technicians**: a table of **Name**, **Company**, **Certifications**, and **Certification No.**, with a **+** button.
+- **Attachments**: project files, with **File Name** and **Description** columns and attach and upload buttons.
+- **One Time Activities**: activities that don't come from a schedule, with **Unit**, **Tag**, **Task**, and **Due Date** columns and their own **+** and other buttons.
+- **Publish**: sits next to **Save**. This guide only saves the project and doesn't publish it.
+
+## Field Reference
+
+| Field                        | Type      | Notes                                                                                          |
+| ---------------------------- | --------- | ---------------------------------------------------------------------------------------------- |
+| Ready                        | Toggle    | Off by default.                                                                                |
+| Advanced Tank Project        | Toggle    | Off by default. Read-only after the first save.                                                |
+| Site                         | Dropdown  | Required. Read-only after the first save.                                                      |
+| Unit                         | Dropdown  | Required. The **Projects** list shows the unit's code, for example **UF-2** for **UNIT TEST**. |
+| Project Name                 | Text      | Required. Shown as the form title.                                                             |
+| Start Date                   | Date      | Required.                                                                                      |
+| End Date                     | Date      | Required.                                                                                      |
+| Site Departure Date          | Date      | Required.                                                                                      |
+| Project Attachment Directory | Text      | Required. Folder for project files.                                                            |
+| Project Document Library     | Text      | Required.                                                                                      |
+| Site Contact Email(s)        | Long text | Required. One or more emails.                                                                  |
+| Created By / Created Date    | Read-only | Filled in by SHIELD.                                                                           |
+| Updated By / Updated Date    | Read-only | Filled in by SHIELD after a change.                                                            |
+
+## Troubleshooting
+
+| Issue                            | Solution                                                                                                                                                                 |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Save stays grayed out            | Fill **Site Departure Date**, **Project Attachment Directory**, **Project Document Library**, and **Site Contact Email(s)**, along with the Site, Unit, name, and dates. |
+| The project isn't in the list    | Check the **Site** and **Unit** filters at the top right.                                                                                                                |
+| No schedules in Select Schedules | Check the **Tag**, **Asset Type(s)**, **Task**, and **Manager** filters, and the **Show Active** checkboxes.                                                             |
+| Add is grayed out                | Tick at least one schedule.                                                                                                                                              |
+| The filters are too narrow       | Click **Reset Filters** in the filter panel, or **Clear Dates** next to a date pair.                                                                                     |
+| I can't change the Site          | Site is locked after the first save. Create a new project for a different site.                                                                                          |
+
+## Next Steps
+
+<Columns cols="2">
+  <Card title="Notes" icon="note-sticky" href="/project-manager/notes">
+    Add notes to the project.
+  </Card>
+
+  <Card title="Dashboard" icon="chart-column" href="/project-manager/dashboard">
+    Track the project's progress.
+  </Card>
+</Columns>
