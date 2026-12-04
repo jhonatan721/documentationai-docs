@@ -1,137 +1,180 @@
-# Asset File Attachments
-
-Upload, attach, view, edit, and remove files on a SHIELD asset.
+---
+title: RBI Assessment Rules
+---
+Create, edit, and delete RBI assessment rules, and understand condition ratings and Non-PSV PIR inputs.
 
 ## Overview
 
-You can attach files to a SHIELD asset from the **Attachments** section at the bottom of the asset form. Use the **upload** icon to add a new file, or the **paperclip** to attach a file already available in SHIELD SharePoint. Adding, editing, or removing a row is not durable until you click **Save** on the asset form.
+An **assessment rule** tells SHIELD what probability or consequence result to give when an assessment's conditions match. For example, **WetH2S High** says that when **Wet Hydrogen Cracking = 1**, the **Probability** is **High**. The overall consequence result comes from the total of the consequence factors, not a single factor alone.
 
-## Open the Attachments section
+The menu item **Assessment Rules** opens the **Rules** page. The list shows each rule's **Name** and **Rule Type**; the supplied Add Rule screenshots show **28 Assessment Rules** at the bottom. A rule's type determines which conditions and result it uses.
+
+<Callout kind="info" collapsed="false" icon="tabler:settings" color="#06b6d4">
+  Only **Shield Admin and Manager** users can open Assessment Rules and make changes there. If the Settings gear or a needed control is missing, contact your SHIELD administrator.
+</Callout>
+
+The names, conditions, thresholds, and outputs below are examples from one environment. Use the customer's approved RBI program when defining rules.
+
+## What the condition values mean
+
+On the PIR and in Assessment Rules, damage mechanism and factor ratings use the following values:
+
+| Condition value | Meaning |
+| --------------- | ------- |
+| 1               | High    |
+| 2               | Medium  |
+| 3               | Low     |
+
+These are ratings, not arbitrary thresholds. For example, **Wet Hydrogen Cracking = 1** means the damage mechanism is rated **High**. A condition such as **Remaining Life \<= 0** instead compares an actual remaining-life value; it is not using the 1–3 rating scale.
+
+<Callout kind="warning" collapsed="false">
+  **These condition ratings are not the risk matrix.** The values **1 High, 2 Medium, and 3 Low** describe individual damage mechanism and factor ratings used in conditions. Only the overall **PoF** and overall **CoF** are placed on the matrix; individual mechanism ratings do not go directly into its cells.
+</Callout>
+
+<Callout kind="info" collapsed="false">
+  **The numbers run in opposite directions in the three-level reference.** On a PIR and in Assessment Rules, **1 = High** and **3 = Low** for a damage mechanism. In the reference's three-level matrix axes, **1 = Low, 2 = Medium, 3 = High**. The dev matrix shown on the Matrix page is a different five-level example. Read its configured axis labels and risk levels rather than treating either numbering scheme as universal.
+</Callout>
+
+## Assessment Rules vs. RBI Matrix
+
+|                  | Assessment Rules                                                                                                      | RBI Matrix                                                              |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| What it does     | Evaluates conditions to determine an overall probability or consequence result.                                       | Combines overall probability and overall consequence into a risk level. |
+| What goes in     | Damage mechanism ratings, consequence factors or their total, and other applicable conditions such as Remaining Life. | Overall PoF and overall CoF — not individual damage mechanism ratings.  |
+| What comes out   | A **PROBABILITY** or **CONSEQUENCE** result.                                                                          | The risk level in the matching matrix cell.                             |
+| Where to find it | Settings → RBI → Assessment Rules.                                                                                    | Settings → RBI → Matrix.                                                |
+
+## Open Assessment Rules
 
 <Steps>
-  <Step title="Open the asset form" title-type="p">
-    On the asset page, click the pencil on the **Info** card to open the asset form.
+  <Step title="Open the Rules page" title-type="p">
+    Click on **Settings → RBI →** **Assessment Rules**.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408883153-mja4ur09jfn-attachments-01-info-pencil.png?fm=auto&auto=compress%2Cformat" width="800" height="422" alt="Pencil on the Info card of the DOC-TEST-TANK-1 asset page" priority="true" fetch-priority="high" />
-  </Step>
-
-  <Step title="Scroll to Attachments" title-type="p">
-    Scroll to the **Attachments** section at the bottom of the form. The table lists **File Name**, **Description**, and **Attachment Type**. The paperclip and upload icons sit in the section header.
-
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408887752-vymp7kaqrye-attachments-02-upload-icon.png?fm=auto&auto=compress%2Cformat" width="800" height="224" alt="Upload icon highlighted in the Attachments section header" priority="true" fetch-priority="high" />
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003887034-k1ehgfn6lon-rbi-06-open-assessment-rules.png?fm=auto&auto=compress%2Cformat" width="734" height="809" alt="Assessment Rules selected in the RBI Settings submenu" />
   </Step>
 </Steps>
 
-## Upload a file and attach it
+## Create an assessment rule
 
 <Steps>
-  <Step title="Click the upload icon" title-type="p">
-    Click the **upload** icon next to Attachments. Choose a file from your computer. The **Upload File** dialog opens with **File Name** filled from the file you chose. Optionally enter a **File Description** and **Attachment Type**, then click **Save** on the dialog.
+  <Step title="Start a new rule" title-type="p">
+    Click **+ New Rule** at the upper right. The **Add Rule** panel opens. The supplied empty form starts with **Consequence**, an empty **Name**, and **Individual Factors** selected. **Save** is grayed out while the form is incomplete.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408891258-q4ps6w22e3l-attachments-03-upload.png?fm=auto&auto=compress%2Cformat" width="800" height="660" alt="Upload File dialog with File Name doc-test-attachment.pdf and Save highlighted" />
+    The selector at the top determines which condition fields and result the rule uses. Choose a clear **Name** that describes the condition and outcome. The examples below are alternative rule configurations, not settings to combine into one rule.
   </Step>
 
-  <Step title="Review the new row" title-type="p">
-    The file appears in the Attachments table. The form **Save** button turns on.
+  <Step title="Configure a Consequence rule with Individual Factors" title-type="p">
+    For a consequence rule, choose **Consequence** in the rule type selector. In **Name**, enter a recognizable label such as **Location High**, select **Individual Factors**, and set the applicable condition's operator and value.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408895372-zt0ab2qhb8a-attachments-04-uploaded-row.png?fm=auto&auto=compress%2Cformat" width="800" height="223" alt="Uploaded doc-test-attachment.pdf row in the Attachments table" />
+    Individual Factors lets a condition refer to a named consequence factor. The visible fields are **Financial**, **Fluid**, **Inventory**, **Location**, **Population**, **Pressure**, and **Standby**. In this example, enter **Location = 1**, then select **CONSEQUENCE = High** at the bottom. The 1 means a High Location rating; the result dropdown defines the rule's output.
+
+    This is a factor-specific condition, not a statement that the Location rating alone is the final overall CoF for every assessment. The overall CoF comes from the total of the consequence factors.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003891107-qwdgfnqvmo-rbi-07-individual-factors.png?fm=auto&auto=compress%2Cformat" width="769" height="762" alt="Location High name, Individual Factors, Location value 1, and consequence result High highlighted" />
+  </Step>
+
+  <Step title="Use Total Factors for a combined consequence threshold" title-type="p">
+    To compare the combined consequence factor total instead, select **Total Factors**. This replaces the individual lines with **Total Consequence Factors**. Enter a descriptive **Name**, choose the comparison operator, enter the approved total, and select the **CONSEQUENCE** result.
+
+    The example named **Extreme** uses **Total Consequence Factors = 8** and **CONSEQUENCE = Very High**. The rule name and the result label do not have to be the same text. Use your customer's approved thresholds rather than copying this example.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003894586-s76ibaijzl-rbi-08-total-factors.png?fm=auto&auto=compress%2Cformat" width="800" height="531" alt="Extreme name, Total Factors, total value 8, and Very High consequence result highlighted" />
+  </Step>
+
+  <Step title="Configure a Probability rule" title-type="p">
+    Select the probability rule type, enter a clear **Name**, set the applicable conditions, and choose the **PROBABILITY** result. The fields depend on whether the rule is for PSV or Non-PSV assets.
+
+    - **PSV example:** open the type selector and choose **Probability (PSV Assets)**. Enter **PoF PSV Low** as the name, set **Failure To Open = 3** and **Leakage = 3**, and select **PROBABILITY = Low**. Here 3 means a Low rating.
+    - **Non-PSV example — WetH2S High:** use the **Probability Conditions (Non-PSV Assets)** fields. Set **Wet Hydrogen Cracking = 1**, then choose **PROBABILITY = High**. The 1 means a High damage mechanism rating. Leave unrelated damage mechanisms empty when they are not part of this rule.
+
+    The screenshot illustrates the PSV configuration. The precise creation-selector label for Non-PSV rules is not shown in these screenshots.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003898282-33my9d5d3j4-rbi-09-psv-probability.png?fm=auto&auto=compress%2Cformat" width="800" height="557" alt="PSV rule type selector, PoF PSV Low name, two condition values of 3, and Low probability result highlighted" />
+  </Step>
+
+  <Step title="Save the new rule" title-type="p">
+    Review the type, name, conditions, comparison values, and selected **CONSEQUENCE** or **PROBABILITY** result. The result is the output when the conditions match, not another input condition. Click **Save** at the bottom right. The new rule appears in the Rules list.
+
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003901710-kmnk7vfukv-rbi-10-rule-save.png?fm=auto&auto=compress%2Cformat" width="800" height="550" alt="Save button highlighted on the Add Rule form" />
   </Step>
 </Steps>
 
-## Attach a file already in SHIELD
+## PIR input ratings
+
+See [RBI on an Asset (PIR)](/settings/rbi-asset-pir#non-psv-damage-mechanism-inputs) for the calculated-versus-entered damage mechanism tables, assessment detail, and Audit Log examples.
+
+## Edit an assessment rule
 
 <Steps>
-  <Step title="Click the paperclip" title-type="p">
-    Click the **paperclip** icon next to Attachments. The **Add Attachment** dialog opens. Enter the **File Name** of a file already available, and optionally a **File Description** and **Attachment Type**.
-
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408899386-1jlzy5vhcnsh-attachments-05-paperclip.png?fm=auto&auto=compress%2Cformat" width="800" height="400" alt="Paperclip icon highlighted and the Add Attachment dialog open" />
+  <Step title="Select the rule in the list" title-type="p">
+    Click the rule's row. A **View/Edit Rule** panel opens on the right. Confirm the **Name** before changing anything; the list can contain many similar probability rules.
   </Step>
 
-  <Step title="Save the dialog and review the row" title-type="p">
-    Click **Save** on the dialog. The file appears in the Attachments table. The form **Save** button turns on.
+  <Step title="Review or change the conditions and result" title-type="p">
+    Update the name, relevant comparison, value, or result as needed. Scroll inside the panel to reach all the conditions and the result at the bottom.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408895372-zt0ab2qhb8a-attachments-04-uploaded-row.png?fm=auto&auto=compress%2Cformat" width="800" height="223" alt="Attached doc-test-attachment.pdf row in the Attachments table" />
+    The supplied **Extreme Probability - Rem Life \<=0** example is a Non-PSV rule. It checks **Remaining Life \<= 0** and assigns **PROBABILITY = Extreme**. Unlike a damage mechanism rating of 1, 2, or 3, this condition compares remaining life directly.
+  </Step>
+
+  <Step title="Save your changes" title-type="p">
+    After reviewing the revised conditions and result, click **Save**. The supplied View/Edit Rule screen shows **Save** grayed out before a change; it does not mean every RBI page is view-only.
   </Step>
 </Steps>
 
-## View an attachment
-
-<Steps>
-  <Step title="Open the file" title-type="p">
-    After the asset form is saved, click the file name in the Attachments table to open the attachment.
-  </Step>
-</Steps>
-
-## Edit an attachment
-
-<Steps>
-  <Step title="Open the attachment" title-type="p">
-    Click the pencil on the attachment row, or click the row, to open **Edit Attachment**.
-  </Step>
-
-  <Step title="Update the description" title-type="p">
-    Change **File Description** or **Attachment Type** as needed. **File Name** is read-only. Click **Save** on the dialog.
-
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408910134-ul7vksr0nu-attachments-08-description.png?fm=auto&auto=compress%2Cformat" width="800" height="660" alt="File Description set to Doc test attachment on the Edit Attachment dialog" />
-  </Step>
-
-  <Step title="Save the asset form" title-type="p">
-    Click **Save** on the asset form so the change is kept.
-
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408913824-w5j8tjpxfmd-attachments-09-save.png?fm=auto&auto=compress%2Cformat" width="800" height="224" alt="Save button highlighted on the asset form after editing an attachment" />
-  </Step>
-
-  <Step title="Confirm the asset was saved" title-type="p">
-    A green message reads **"Equipment \<name> successfully saved"**. The updated row remains in the Attachments table.
-
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408917174-kvu0ibyujgh-attachments-10-saved.png?fm=auto&auto=compress%2Cformat" width="800" height="438" alt="Toast Equipment DOC-TEST-TANK-1 successfully saved, with the attachment still in the table" />
-  </Step>
-</Steps>
-
-## Remove an attachment
+## Delete an assessment rule
 
 <Callout kind="danger" collapsed="false" color="#ef4444">
-  There is no confirm dialog. Clicking the trash icon removes the row immediately. You must still click **Save** on the asset form to apply the change. Leaving the form without saving discards the removal.
+  Deleting a rule removes it from your RBI configuration. Confirm the rule name and review the effect on your RBI program before proceeding. Choose **No** if you are not certain you should remove it.
 </Callout>
 
 <Steps>
-  <Step title="Click the trash icon" title-type="p">
-    Hover the row, then click the **trash** icon.
+  <Step title="Find the rule and click its trash icon" title-type="p">
+    Locate the correct row in the Rules list and confirm its name. Click the red **trash can icon** at the right end of that row. The example shows the icon for **Extreme Probability - Rem Life \<=0**.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408921789-b75tk91p2q-attachments-11-delete.png?fm=auto&auto=compress%2Cformat" width="800" height="224" alt="Trash icon highlighted on the attachment row" />
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003905956-jgqtpl0rlep-rbi-11-delete-trash.png?fm=auto&auto=compress%2Cformat" width="800" height="318" alt="Trash icon highlighted on the Extreme Probability rule row" />
   </Step>
 
-  <Step title="Save the form" title-type="p">
-    Click **Save** on the asset form. A green message reads **"Equipment \<name> successfully saved"**. The table shows **No records available.**
+  <Step title="Confirm or cancel the deletion" title-type="p">
+    The **Delete Item** dialog names the rule being removed. Read that name carefully. Click **Yes** to delete the named rule, or **No** to keep it and cancel.
 
-    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794408925296-sewsfivcue-attachments-13-empty-table.png?fm=auto&auto=compress%2Cformat" width="800" height="438" alt="Attachments table empty after removing the file and saving the asset" />
+    <Image src="https://blob-cdn.documentation.ai/org-d8093bbe-41ed-4f43-aa4d-2c0cc382af24/doc-4feb78b2-967a-457f-949c-30086d943439/1794003909510-1erntobsqvk-rbi-12-delete-yes.png?fm=auto&auto=compress%2Cformat" width="630" height="465" alt="Yes button highlighted in the Delete Item confirmation dialog" />
   </Step>
 </Steps>
 
 ## Field Reference
 
-| Field            | Type                                    | Notes                                                                             |
-| ---------------- | --------------------------------------- | --------------------------------------------------------------------------------- |
-| File Name        | Text (read-only after choose or upload) | Set when you choose or upload the file. Shown as a link after you save the asset. |
-| File Description | Text                                    | Short description shown in the Attachments table.                                 |
-| Attachment Type  | Dropdown                                | Optional.                                                                         |
+| Field or control          | Description                                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------------------- |
+| Rule Type                 | Determines the condition set and whether the rule returns consequence or probability.       |
+| Name                      | A recognizable label for the rule; it is not the rule's output.                             |
+| Individual Factors        | Uses named consequence factors as conditions.                                               |
+| Total Factors             | Uses **Total Consequence Factors** as the condition input.                                  |
+| Comparison operator       | Compares the input with a value, such as **=** or **\<=**.                                  |
+| Condition value           | A rating, total, or other value appropriate to the selected field; not always a 1–3 rating. |
+| CONSEQUENCE / PROBABILITY | The selected output when the rule's conditions match.                                       |
+| Save                      | Creates the rule or saves edits.                                                            |
+| Trash icon                | Opens the deletion confirmation for that row's rule.                                        |
 
 ## Troubleshooting
 
-| Issue                                         | Solution                                                                                                                 |
-| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| The upload or attach dialog won't save        | Make sure a **File Name** is present. For uploads, confirm the unit has an attachment directory in **Settings → Units**. |
-| Changes to attachments are lost               | Click **Save** on the asset form after you add, edit, or remove a row.                                                   |
-| The file doesn't open when you click the name | Confirm the asset was saved, then check that you have access to the file.                                                |
+| Issue                                                 | What to check                                                                                                                             |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| I cannot open Assessment Rules or make changes        | Only Shield Admin and Manager users can open Assessment Rules and make changes there. Ask your SHIELD administrator to check your access. |
+| Save is grayed out on a new rule                      | Check the name, relevant condition values, and selected result. The supplied empty Add Rule screen has Save disabled.                     |
+| Save is grayed out on an existing rule                | The supplied View/Edit screen shows Save disabled before a change. Confirm whether you have changed a field.                              |
+| I rated a mechanism 1, but expected Low               | A mechanism or factor rating of **1 means High**. Do not substitute the separate matrix axis numbering.                                   |
+| Overall CoF does not match one consequence factor     | Overall CoF comes from the total of the consequence factors. Review the total and applicable rules.                                       |
+| The selected rule is not the one I intended to delete | Choose **No** in the Delete Item dialog, then locate the correct row.                                                                     |
 
 ## Next Steps
 
 <Columns cols="2">
-  <Card title="Create an Asset: Tank" href="/assets/create-assets-tank" icon="plus" horizontal="false">
-    Create a new Tank asset.
+  <Card title="RBI Matrix" href="/settings/rbi-matrix" icon="table-cells" horizontal="false">
+    See how the overall probability and consequence combine into risk.
   </Card>
 
-  <Card title="Edit a Unit" href="/settings/units/edit-units" icon="pen" horizontal="false">
-    Set the unit's attachment directory.
+  <Card title="RBI on an Asset (PIR)" href="/settings/rbi-asset-pir" icon="clipboard-list" horizontal="false">
+    Read an asset's factor ratings, overall results, and Audit Log.
   </Card>
 </Columns>
+

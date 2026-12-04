@@ -1,5 +1,6 @@
-# Allow Pop-ups for SHIELD
-
+---
+title: Allow Pop-ups for SHIELD
+---
 Configure your browser to allow pop-ups and redirects from SHIELD so the application loads correctly after sign-in.
 
 ## Overview
@@ -25,13 +26,13 @@ SHIELD uses pop-ups and redirects as part of its authentication flow. If your br
   <Step title="Open SHIELD" title-type="p">
     Navigate to your SHIELD URL in Chrome. You will land on the login page at a URL ending in `/#/login`.
 
-    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/40a39df9-6f42-4976-8339-0a4cff5af3d0/user_cropped_screenshot_380ada9ae2cb4601ac70d35d2e9840c4_text_export.jpeg" width="1376" height="769" alt="Open SHIELD login page" priority="true" fetch-priority="high" />
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/40a39df9-6f42-4976-8339-0a4cff5af3d0/user_cropped_screenshot_380ada9ae2cb4601ac70d35d2e9840c4_text_export.jpeg" width="1376" height="769" alt="Open SHIELD login page" />
   </Step>
 
   <Step title="Remove the Login Path from the URL" title-type="p">
     Click into the browser address bar and delete the `/#/login` portion from the end of the URL, leaving only the base domain (e.g., `https://app.shieldmi.com`).
 
-    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/cad9e060-f849-41f1-a947-70cb24d24eda/ascreenshot_a0887b07502b460c96dfc33d0704f652_text_export.jpeg" width="860" height="480" alt="Remove /#/login from the URL" priority="true" fetch-priority="high" />
+    <Image src="https://colony-recorder.s3.amazonaws.com/files/2025-11-05/cad9e060-f849-41f1-a947-70cb24d24eda/ascreenshot_a0887b07502b460c96dfc33d0704f652_text_export.jpeg" width="860" height="480" alt="Remove /#/login from the URL" />
   </Step>
 
   <Step title="Press Enter to Load the Base URL" title-type="p">
@@ -99,3 +100,4 @@ SHIELD uses pop-ups and redirects as part of its authentication flow. If your br
 | Page reloads to login but won't progress | Pop-up permission not saved    | Repeat Steps 4–6 and confirm **Done** was clicked                                         |
 | Blank screen after sign-in               | `/#/dashboard` appended to URL | Remove `/#/dashboard` from the URL and press `Enter`                                      |
 | Permission reverts after browser update  | Chrome reset site settings     | Repeat the allow step; add SHIELD to Chrome's managed exceptions                          |
+
